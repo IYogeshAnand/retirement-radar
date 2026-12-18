@@ -5,6 +5,7 @@ const fs = require("fs");
 const path = require("path");
 const { JSDOM } = require("jsdom");
 const { parsePage } = require("./parse");
+const { buildPages } = require("./build-pages");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data.json");
@@ -51,14 +52,14 @@ async function main() {
       if (!found.length) throw new Error("no items found - page layout may have changed");
       for (const x of found) x.n = firstSeen.has(x.id) ? firstSeen.get(x.id) : (old.items.length ? today : null);
       items.push(...found);
-      status.push({ key: src.key, product: src.product, family: src.family, url: src.url, count: found.length, ok: true, learnUpdated: learnUpdated(html) });
+      status.push({ key: src.key, slug: src.slug, product: src.product, full: src.full, family: src.family, url: src.url, count: found.length, ok: true, learnUpdated: learnUpdated(html) });
       console.log("ok  ", String(found.length).padStart(3), src.product);
     } catch (e) {
       // Keep yesterday's items for this page so one failure doesn't empty the site.
       const kept = old.items.filter(x => x.id.startsWith(src.key + ":"));
       items.push(...kept);
       const prev = (old.sources || []).find(s => s.key === src.key) || {};
-      status.push({ key: src.key, product: src.product, family: src.family, url: src.url, count: kept.length, ok: false, error: String(e.message || e), learnUpdated: prev.learnUpdated || null });
+      status.push({ key: src.key, slug: src.slug, product: src.product, full: src.full, family: src.family, url: src.url, count: kept.length, ok: false, error: String(e.message || e), learnUpdated: prev.learnUpdated || null });
       console.log("FAIL", src.product, "-", e.message || e);
     }
     if (!fromDir) await sleep(1500); // be polite to learn.microsoft.com
@@ -83,6 +84,7 @@ ${recent.map(x => `<item><title>${xml(x.p + ": " + x.t)}</title><link>${xml(x.u)
 </channel></rss>
 `;
   fs.writeFileSync(FEED, rss);
+  buildPages();
 
   const bad = status.filter(s => !s.ok).length;
   console.log(`\n${unique.length} items from ${sources.length - bad}/${sources.length} pages. Data ${changed ? "changed" : "unchanged"}.`);
