@@ -1,4 +1,4 @@
-// Reads every Microsoft Learn deprecation page in sources.json and writes data.json and feed.xml.
+// Reads every Microsoft Learn deprecation page in sources.json, writes data.json, then builds the pages and feed.
 // Run: node scripts/update.js            (fetches the live pages)
 //      node scripts/update.js --from dir (reads saved HTML files dir/<key>.html instead, for testing)
 const fs = require("fs");
@@ -9,7 +9,6 @@ const { buildPages } = require("./build-pages");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data.json");
-const FEED = path.join(ROOT, "feed.xml");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
 const sources = JSON.parse(fs.readFileSync(path.join(__dirname, "sources.json"), "utf8"));
 const fromDir = process.argv.includes("--from") ? process.argv[process.argv.indexOf("--from") + 1] : null;
@@ -35,7 +34,6 @@ function learnUpdated(html) {
   return m ? m[1].slice(0, 10) : null;
 }
 
-const xml = s => String(s).replace(/[<>&'"]/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c]));
 
 async function main() {
   const old = fs.existsSync(DATA) ? JSON.parse(fs.readFileSync(DATA, "utf8")) : { items: [], sources: [] };
@@ -73,17 +71,6 @@ async function main() {
   const out = { updated: changed ? today : old.updated || today, checked: today, sources: status, items: unique };
   fs.writeFileSync(DATA, JSON.stringify(out, null, 0) + "\n");
 
-  // RSS: newest additions first (items first seen most recently), then by date.
-  const recent = unique.filter(x => x.n).sort((a, b) => (b.n || "").localeCompare(a.n || "") || (b.d || "").localeCompare(a.d || "")).slice(0, 60);
-  const rss = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>Retirement Radar - Dynamics 365 and Power Platform deprecations</title>
-<link>${xml(SITE)}</link>
-<description>New deprecations and retirements from Microsoft Learn, checked every day.</description>
-${recent.map(x => `<item><title>${xml(x.p + ": " + x.t)}</title><link>${xml(x.u)}</link><guid isPermaLink="false">${xml(x.id)}</guid><pubDate>${new Date(x.n + "T06:00:00Z").toUTCString()}</pubDate><description>${xml((x.d ? "Date: " + x.d + ". " : "") + x.s)}</description></item>`).join("\n")}
-</channel></rss>
-`;
-  fs.writeFileSync(FEED, rss);
   buildPages();
 
   const bad = status.filter(s => !s.ok).length;

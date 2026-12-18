@@ -57,11 +57,11 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css"><script src="../theme.js"></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><a class="rss" href="../feed.xml">RSS feed</a></div>
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light mode</button></span></div>
   <p class="crumb"><a href="../">All products</a> / ${esc(src.family)}</p>
   <h1>${esc(src.full)} deprecations</h1>
   <p class="lede">Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
@@ -79,6 +79,77 @@ ${mine.length ? "" : `<div class="empty">No items found on the Microsoft page ri
   <p>Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
   <p>Independent project, not affiliated with Microsoft. Made by the creator of <a href="${DR}">Dr. CRM</a>. <a href="https://github.com/IYogeshAnand/retirement-radar">Source on GitHub</a>.</p>
 </div></footer>
+</body></html>
+`;
+}
+
+
+const xml = s => String(s ?? "").replace(/[<>&'"]/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c]));
+const LAUNCH = "2026-12-18"; // feed date for items that were already listed when the site started
+
+// What the feed carries: things Microsoft newly added (newest first), then what retires in the next 6 months.
+function feedItems(items, today) {
+  const soon = new Date(Date.parse(today) + 183 * 864e5).toISOString().slice(0, 10);
+  const added = items.filter(x => x.n).sort((a, b) => b.n.localeCompare(a.n));
+  const upcoming = items.filter(x => x.d && x.d >= today && x.d <= soon).sort((a, b) => a.d.localeCompare(b.d));
+  return [...new Set([...added.slice(0, 40), ...upcoming])].slice(0, 80);
+}
+const whenText = (x, today) => x.d ? (x.d >= today ? "Retiring " : "In effect since ") + fmt(x) : "No date given";
+
+function rssXml(list, data, today) {
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Retirement Radar - Dynamics 365 and Power Platform deprecations</title>
+<link>${xml(SITE)}</link>
+<atom:link href="${xml(SITE)}feed.xml" rel="self" type="application/rss+xml"/>
+<description>New deprecations and retirements from Microsoft Learn, plus everything retiring in the next 6 months. Checked every day.</description>
+<language>en</language>
+<lastBuildDate>${new Date(data.updated + "T06:00:00Z").toUTCString()}</lastBuildDate>
+${list.map(x => `<item><title>${xml(x.p + ": " + x.t)}</title><link>${xml(x.u)}</link><guid isPermaLink="false">${xml(x.id)}</guid><category>${xml(x.p)}</category><pubDate>${new Date((x.n || LAUNCH) + "T06:00:00Z").toUTCString()}</pubDate><description>${xml(whenText(x, today) + " · " + x.k + ". " + x.s)}</description></item>`).join("\n")}
+</channel></rss>
+`;
+}
+
+function rssPage(list, sources, items, today) {
+  const feed = SITE + "feed.xml";
+  const added = list.filter(x => x.n), up = list.filter(x => !x.n);
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get Dynamics 365 and Power Platform retirements by RSS, Outlook or Teams | Retirement Radar</title>
+<meta name="description" content="Free RSS feed of new Dynamics 365 and Power Platform deprecations and upcoming retirement dates. Add it to Outlook, Teams, Slack, Feedly or Power Automate.">
+<link rel="canonical" href="${SITE}rss/">
+<link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="${feed}">
+<meta property="og:title" content="Retirement Radar RSS feed"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css"><script src="../theme.js"></script>
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light mode</button></span></div>
+  <p class="crumb"><a href="../">Back to the timeline</a></p>
+  <h1>Get retirements in your feed</h1>
+  <p class="lede">One free feed with every deprecation Microsoft newly adds for Dynamics 365 and Power Platform, plus everything retiring in the next 6 months. Updated every day, so you hear about changes without checking the site.</p>
+  <div class="feedbox">
+    <b>Feed address</b>
+    <code id="feedurl">${feed}</code>
+    <button class="btn pri" type="button" id="copy">Copy feed address</button>
+    <ol>
+      <li><b>Microsoft Teams:</b> on a channel, choose <i>Manage channel → Connectors</i> (or <i>Workflows</i>), add <i>RSS</i> and paste the address. Your whole team sees new retirements.</li>
+      <li><b>Outlook (desktop):</b> right-click <i>RSS Subscriptions → Add a New RSS Feed</i> and paste the address.</li>
+      <li><b>Power Automate:</b> start a flow with <i>When a feed item is published</i> (RSS) and send yourself an email or Teams message.</li>
+      <li><b>Slack:</b> add the <i>RSS</i> app and run <code style="display:inline;padding:2px 6px;margin:0">/feed subscribe ${feed}</code></li>
+      <li><b>Feedly, Inoreader or any reader:</b> add a source and paste the address.</li>
+    </ol>
+  </div>
+</div></header>
+<main><div class="wrap">
+${section("Newly added by Microsoft", added, today)}
+${section("Retiring in the next 6 months", up, today)}
+<p class="crumb"><a href="${feed}">Open the raw feed (for feed readers)</a></p>
+</div></main>
+<section class="prods"><div class="wrap">${productLinks(sources, items, "../")}</div></section>
+<footer><div class="wrap"><p>Independent project, not affiliated with Microsoft. Titles and summaries are Microsoft's own text from Microsoft Learn.</p></div></footer>
+<script>document.getElementById("copy").onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById("feedurl").textContent.trim()).then(function(){b.textContent="Copied"})}</script>
 </body></html>
 `;
 }
@@ -110,11 +181,16 @@ function buildPages() {
   home = replaceBetween(home, "PRODS", productLinks(sources, items, ""));
   fs.writeFileSync(path.join(ROOT, "index.html"), home);
 
-  const urls = [{ loc: SITE, lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })));
+  const list = feedItems(items, today);
+  fs.writeFileSync(path.join(ROOT, "feed.xml"), rssXml(list, data, today));
+  fs.mkdirSync(path.join(ROOT, "rss"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "rss", "index.html"), rssPage(list, sources, items, today));
+
+  const urls = [{ loc: SITE, lastmod: data.updated }, { loc: SITE + "rss/", lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })));
   fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><changefreq>daily</changefreq></url>`).join("\n") + `\n</urlset>\n`);
-  console.log(`Built ${sources.length} product pages, home page list and sitemap.xml`);
+  console.log(`Built ${sources.length} product pages, home page list, RSS feed and page, sitemap.xml`);
 }
 
 if (require.main === module) buildPages();
