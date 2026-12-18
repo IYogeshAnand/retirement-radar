@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Power BI template apps for Dynamics 365 Sales are depr
+ ecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:power-bi-template-apps-for-dynamics-365-sales-are-deprecated@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+SUMMARY:Sales: Power BI template apps for Dynamics 365 Sales are deprecate
+ d
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective May 2025
+ \, Sales Analytics for Dynamics 365 Sales and Process Analytics for Dynam
+ ics 365 Sales template apps are deprecated and will no longer be availabl
+ e for download.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/depr
+ ecations-sales#power-bi-template-apps-for-dynamics-365-sales-are-deprecat
+ ed
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #power-bi-template-apps-for-dynamics-365-sales-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

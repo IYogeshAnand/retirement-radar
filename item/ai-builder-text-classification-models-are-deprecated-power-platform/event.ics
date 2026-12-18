@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: AI Builder text classification models are dep
+ recated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:ai-builder-text-classification-models-are-deprecated@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200515
+DTEND;VALUE=DATE:20200516
+SUMMARY:Power Platform: AI Builder text classification models are deprecat
+ ed
+DESCRIPTION:Deprecation. Effective April 24\, 2020\, any text classificati
+ on models created using AI Builder before this date will be deprecated. U
+ ntil May 15\, 2020\, these models will continue to function\, and Microso
+ ft will continue to provide support\, however some functionality may be d
+ isabled.\nhttps://learn.microsoft.com/en-us/power-platform/important-chan
+ ges-coming#ai-builder-text-classification-models-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#ai-builder-text-classification-models-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

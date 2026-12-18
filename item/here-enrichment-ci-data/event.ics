@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: HERE enrichment
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:here-enrichment@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240415
+DTEND;VALUE=DATE:20240416
+SUMMARY:Customer Insights - Data: HERE enrichment
+DESCRIPTION:Removal. Replaced by alternative solutions: Azure Maps enrichm
+ ent.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/dat
+ a/removed-deprecated-features-customer-insights#here-enrichment
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#here-enrichment
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

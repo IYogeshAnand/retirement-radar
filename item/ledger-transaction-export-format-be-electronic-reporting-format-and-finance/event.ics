@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "Ledger transaction export format (BE)" Electronic r
+ eporting format and respective "Ledger transaction export (BE)" model for
+  Belgium
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:ledger-transaction-export-format-be-electronic-reporting-forma
+ t-and-respective-ledger-transaction-export-be-model-for-belgium@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:Finance: "Ledger transaction export format (BE)" Electronic report
+ ing format and respective "Ledger transaction export (BE)" model for Belg
+ ium
+DESCRIPTION:Deprecation. Replaced with new ER format under "Standard Audit
+  File (SAF-T)" model.\nhttps://learn.microsoft.com/en-us/dynamics365/fina
+ nce/get-started/removed-deprecated-features-finance#ledger-transaction-ex
+ port-format-be-electronic-reporting-format-and-respective-ledger-transact
+ ion-export-be-model-for-belgium
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#ledger-transaction-export-format-be-elect
+ ronic-reporting-format-and-respective-ledger-transaction-export-be-model-
+ for-belgium
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

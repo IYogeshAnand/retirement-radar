@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Universal Resource Scheduling: Deprecated: Legacy schedule bo
+ ard control
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:urs:deprecated-legacy-schedule-board-control@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Universal Resource Scheduling: Deprecated: Legacy schedule board c
+ ontrol
+DESCRIPTION:Deprecation. Effective from 1 April 2023\, the legacy schedule
+  board control is deprecated and replaced with an updated schedule board 
+ control (located in the Resource Scheduling Controls solution).\nhttps://
+ learn.microsoft.com/en-us/dynamics365/common-scheduler/deprecations#depre
+ cated-legacy-schedule-board-control
+URL:https://learn.microsoft.com/en-us/dynamics365/common-scheduler/depreca
+ tions#deprecated-legacy-schedule-board-control
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

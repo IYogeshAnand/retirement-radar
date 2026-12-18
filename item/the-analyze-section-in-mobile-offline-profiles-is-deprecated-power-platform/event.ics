@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: The Analyze section\, in mobile offline profi
+ les is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:the-analyze-section-in-mobile-offline-profiles-is-depre
+ cated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210901
+DTEND;VALUE=DATE:20210902
+SUMMARY:Power Platform: The Analyze section\, in mobile offline profiles i
+ s deprecated
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective September 20
+ 21\, the Analyze action and the Offline profile report that is used to co
+ nfigure mobile offline profiles is deprecated. The Analyze feature is bei
+ ng removed because of Cross-Site Scripts (XSS) vulnerabilities.\nhttps://
+ learn.microsoft.com/en-us/power-platform/important-changes-coming#the-ana
+ lyze-section-in-mobile-offline-profiles-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#the-analyze-section-in-mobile-offline-profiles-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

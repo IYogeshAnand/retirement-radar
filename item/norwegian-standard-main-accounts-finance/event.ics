@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Norwegian Standard main accounts
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:norwegian-standard-main-accounts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210401
+DTEND;VALUE=DATE:20210402
+SUMMARY:Finance: Norwegian Standard main accounts
+DESCRIPTION:Deprecation. Redesign\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/finance/get-started/removed-deprecated-features-finance#norwegian-
+ standard-main-accounts
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#norwegian-standard-main-accounts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

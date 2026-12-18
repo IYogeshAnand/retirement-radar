@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of hierarchy control in model-dri
+ ven apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-hierarchy-control-in-model-driven-apps@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Power Platform: Deprecation of hierarchy control in model-driven a
+ pps
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective October 2024
+ \, the hierarchy control\, which is used to define and query hierarchical
+ ly related data in model-driven apps\, is deprecated. The control continu
+ es to work in existing apps until October 2025\, at which time it will be
+  removed from the product.\nhttps://learn.microsoft.com/en-us/power-platf
+ orm/important-changes-coming#deprecation-of-hierarchy-control-in-model-dr
+ iven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-hierarchy-control-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

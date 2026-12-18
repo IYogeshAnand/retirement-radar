@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Contracts\, Contract Line Items\, and Contr
+ act Templates entities are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:contracts-contract-line-items-and-contract-templates-
+ entities-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Customer Service: Contracts\, Contract Line Items\, and Contract T
+ emplates entities are deprecated
+DESCRIPTION:Removal. The Contracts\, Contract Line Items\, and Contract Te
+ mplates entities are deprecated and aren't supported as of April 1\, 2022
+ . This functionality is replaced with entitlements in Unified Interface. 
+ The web client was removed as on December 1\, 2020.\nhttps://learn.micros
+ oft.com/en-us/dynamics365/customer-service/deprecations-customer-service#
+ contracts-contract-line-items-and-contract-templates-entities-are-depreca
+ ted
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#contracts-contract-line-items-and-contract-templat
+ es-entities-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

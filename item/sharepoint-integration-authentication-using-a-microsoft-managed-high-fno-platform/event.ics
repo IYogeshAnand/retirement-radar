@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: SharePoint integration authent
+ ication using a Microsoft-managed high-trust connection
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:sharepoint-integration-authentication-using-a-microsoft-m
+ anaged-high-trust-connection@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:Finance & Operations platform: SharePoint integration authenticati
+ on using a Microsoft-managed high-trust connection
+DESCRIPTION:Change. The authentication mechanism used to integrate to Shar
+ ePoint is being removed.\nhttps://learn.microsoft.com/en-us/dynamics365/f
+ in-ops-core/dev-itpro/get-started/removed-deprecated-features-platform-up
+ dates#sharepoint-integration-authentication-using-a-microsoft-managed-hig
+ h-trust-connection
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#sharepoint-integr
+ ation-authentication-using-a-microsoft-managed-high-trust-connection
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

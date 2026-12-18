@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Microsoft Dynamics 365 Email Router is deprec
+ ated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:microsoft-dynamics-365-email-router-is-deprecated@retir
+ ement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210412
+DTEND;VALUE=DATE:20210413
+SUMMARY:Power Platform: Microsoft Dynamics 365 Email Router is deprecated
+DESCRIPTION:Deprecation. The Email Router was deprecated on July 17\, 2018
+  and it will no longer function starting April 12\, 2021. Although the Em
+ ail Router might still have worked with Dynamics 365 on-premises\, this c
+ onfiguration is no longer supported. All email routing functionality shou
+ ld be migrated to use server-side synchronization.\nhttps://learn.microso
+ ft.com/en-us/power-platform/important-changes-coming#microsoft-dynamics-3
+ 65-email-router-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#microsoft-dynamics-365-email-router-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 Connector is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365-connector-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240101
+DTEND;VALUE=DATE:20240102
+SUMMARY:Power Platform: Dynamics 365 Connector is deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective May 5\, 
+ 2020\, the Dynamics 365 connector used for data integrations\, flows\, Az
+ ure Logic Apps\, and canvas apps is officially deprecated. We recommend t
+ hat you don't create new connections using this connector.\nhttps://learn
+ .microsoft.com/en-us/power-platform/important-changes-coming#dynamics-365
+ -connector-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365-connector-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: G/L entry aggregations when post
+ ing invoices
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:gl-entry-aggregations-when-posting-invoices@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Business Central - Base App: G/L entry aggregations when posting i
+ nvoices
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Invoice 
+ Post. Buffer table is replaced by the use of the Invoice Posting interfac
+ e. The replacement helps resolve extensibility issues for the legacy Invo
+ ice Post. Buffer table. You can now use your own implementation of G/L in
+ voice posting.\nhttps://learn.microsoft.com/en-us/dynamics365/business-ce
+ ntral/dev-itpro/upgrade/deprecated-features-w1#gl-entry-aggregations-when
+ -posting-invoices
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#gl-entry-aggregations-when-posting-invo
+ ices
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

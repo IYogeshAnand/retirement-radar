@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Legacy third-party export connector
+ s
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:legacy-third-party-export-connectors@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Customer Insights - Data: Legacy third-party export connectors
+DESCRIPTION:Deprecation. These export connectors aren't in active developm
+ ent. Don't create new connections or export configurations that use them.
+ \nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/re
+ moved-deprecated-features-customer-insights#legacy-third-party-export-con
+ nectors
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#legacy-third-party-export-co
+ nnectors
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

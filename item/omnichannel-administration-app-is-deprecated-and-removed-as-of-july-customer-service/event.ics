@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Omnichannel Administration app is deprecate
+ d and removed as of July 2023
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:omnichannel-administration-app-is-deprecated-and-remo
+ ved-as-of-july-2023@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230701
+DTEND;VALUE=DATE:20230702
+SUMMARY:Customer Service: Omnichannel Administration app is deprecated and
+  removed as of July 2023
+DESCRIPTION:Month only (shown on the 1st). Removal. Support for the Omnich
+ annel Administration app ended on April 30\, 2022\, and the app was remov
+ ed in July 2023. We recommend that you use the Copilot Service admin cent
+ er app to configure the latest features\, such as unified routing and voi
+ ce channel. Learn more in Get started with Copilot Service admin center.\
+ nhttps://learn.microsoft.com/en-us/dynamics365/customer-service/deprecati
+ ons-customer-service#omnichannel-administration-app-is-deprecated-and-rem
+ oved-as-of-july-2023
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-administration-app-is-deprecated-and-r
+ emoved-as-of-july-2023
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

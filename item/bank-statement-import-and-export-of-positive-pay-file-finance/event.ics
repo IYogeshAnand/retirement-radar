@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Bank statement import and export of positive pay fil
+ e
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:bank-statement-import-and-export-of-positive-pay-file@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:Finance: Bank statement import and export of positive pay file
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced by improved f
+ unctionality\, import bank statements and export positive pay files.\nhtt
+ ps://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-de
+ precated-features-finance#bank-statement-import-and-export-of-positive-pa
+ y-file
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#bank-statement-import-and-export-of-posit
+ ive-pay-file
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

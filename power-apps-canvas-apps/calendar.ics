@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Apps canvas apps retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:canvas-apps:enhanced-deep-link-creation-requirement@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Canvas apps: Enhanced deep link creation requirement
+DESCRIPTION:Deprecation. Starting May 1\, 2026\, for canvas apps\, all dee
+ p links for Power Apps mobile must include the environment ID as a requir
+ ed parameter. Existing deep links without these parameters will stop work
+ ing after the deprecation date. You also need to create new shortcuts. Up
+ date your links now to avoid disruptions.\nhttps://learn.microsoft.com/en
+ -us/power-apps/maker/canvas-apps/important-changes-deprecations#enhanced-
+ deep-link-creation-requirement
+URL:https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/importa
+ nt-changes-deprecations#enhanced-deep-link-creation-requirement
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

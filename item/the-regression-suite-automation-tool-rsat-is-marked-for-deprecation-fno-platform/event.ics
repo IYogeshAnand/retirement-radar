@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: The Regression Suite Automatio
+ n Tool (RSAT) is marked for deprecation and won't be supported after May 
+ 15\, 2027.
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:the-regression-suite-automation-tool-rsat-is-marked-for-d
+ eprecation-and-wont-be-supported-after-may-15-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Finance & Operations platform: The Regression Suite Automation Too
+ l (RSAT) is marked for deprecation and won't be supported after May 15\, 
+ 2027.
+DESCRIPTION:Deprecation. This functionality is no longer supported.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-start
+ ed/removed-deprecated-features-platform-updates#the-regression-suite-auto
+ mation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-after-ma
+ y-15-2027
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-regression-su
+ ite-automation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-
+ after-may-15-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

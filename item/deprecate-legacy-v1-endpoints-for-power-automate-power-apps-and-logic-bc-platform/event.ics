@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Deprecate legacy V1 endpoints fo
+ r Power Automate\, Power Apps\, and Logic Apps in favor of newer technolo
+ gy
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:deprecate legacy v1 endpoints@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Business Central - Platform: Deprecate legacy V1 endpoints for Pow
+ er Automate\, Power Apps\, and Logic Apps in favor of newer technology
+DESCRIPTION:Month only (shown on the 1st). Removal. The legacy V1 endpoint
+ s served by our Power Automate\, Power Apps\, and Logic Apps connector ar
+ e replaced later in Business Central online in 2022. As a consequence\, s
+ witch to the most up-to-date V3 endpoints.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-p
+ latform#deprecate legacy v1 endpoints
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#deprecate legacy v1 endpoints
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Exchange Rates Adjustment report
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:exchange-rates-adjustment-report@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Business Central - Base App: Exchange Rates Adjustment report
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The legacy E
+ xchange Rates Adjustment Report is being replaced by a new capability tha
+ t increases extensibility and makes it easier to comply with local and in
+ dustry-specific requirements.\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/business-central/dev-itpro/upgrade/deprecated-features-w1#exchange-ra
+ tes-adjustment-report
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#exchange-rates-adjustment-report
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

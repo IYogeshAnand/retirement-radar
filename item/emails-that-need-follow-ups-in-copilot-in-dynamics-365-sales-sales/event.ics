@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Emails that need follow-ups in Copilot in Dynamics 365
+  Sales
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:emails-that-need-follow-ups-in-copilot-in-dynamics-365-sales@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Sales: Emails that need follow-ups in Copilot in Dynamics 365 Sale
+ s
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective Septembe
+ r 2025\, the Show emails that need follow up prompt in Copilot in Dynamic
+ s 365 Sales is deprecated region-wise. After the deprecation\, you can no
+  longer view the emails that need follow-ups in Copilot in Dynamics 365 u
+ sing this prompt.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/de
+ precations-sales#emails-that-need-follow-ups-in-copilot-in-dynamics-365-s
+ ales
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #emails-that-need-follow-ups-in-copilot-in-dynamics-365-sales
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

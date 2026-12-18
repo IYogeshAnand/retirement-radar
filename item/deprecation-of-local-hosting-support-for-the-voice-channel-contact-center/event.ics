@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Contact Center: Deprecation of local hosting support for the 
+ voice channel
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:contact-center:deprecation-of-local-hosting-support-for-the-voice-chan
+ nel@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:Contact Center: Deprecation of local hosting support for the voice
+  channel
+DESCRIPTION:Deprecation. The deprecation schedule of the local hosting cap
+ abilities for the legacy voice channel is as follows:\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact
+ -center#deprecation-of-local-hosting-support-for-the-voice-channel
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#deprecation-of-local-hosting-support-for-the
+ -voice-channel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Commerce parameters setting - Allow price adjustmen
+ ts to increase product price
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:commerce-parameters-setting---allow-price-adjustments-to-incr
+ ease-product-price@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Commerce: Commerce parameters setting - Allow price adjustments to
+  increase product price
+DESCRIPTION:Month only (shown on the 1st). Removal. We had this setting to
+  control whether the price adjustment function allows increasing the prod
+ uct price. When this parameter is turned off\, when using the price adjus
+ tment function organizations can only set a product's unit price lower th
+ an its base price and trade agreement sales price.\nhttps://learn.microso
+ ft.com/en-us/dynamics365/commerce/get-started/removed-deprecated-features
+ -commerce#commerce-parameters-setting---allow-price-adjustments-to-increa
+ se-product-price
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#commerce-parameters-setting---allow-pri
+ ce-adjustments-to-increase-product-price
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

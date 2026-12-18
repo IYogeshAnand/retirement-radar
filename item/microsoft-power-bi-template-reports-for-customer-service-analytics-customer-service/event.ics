@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Microsoft Power BI template reports for Cus
+ tomer Service Analytics and Omnichannel Insights are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:microsoft-power-bi-template-reports-for-customer-serv
+ ice-analytics-and-omnichannel-insights-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:Customer Service: Microsoft Power BI template reports for Customer
+  Service Analytics and Omnichannel Insights are deprecated
+DESCRIPTION:Deprecation. Effective November 6\, 2023\, Microsoft Power BI 
+ template reports for Customer Service Analytics dashboards and Omnichanne
+ l Insights are deprecated. We recommend that you start using the out-of-b
+ ox Omnichannel historical analytics and Customer Service historical analy
+ tics reports.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-ser
+ vice/deprecations-customer-service#microsoft-power-bi-template-reports-fo
+ r-customer-service-analytics-and-omnichannel-insights-are-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#microsoft-power-bi-template-reports-for-customer-s
+ ervice-analytics-and-omnichannel-insights-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

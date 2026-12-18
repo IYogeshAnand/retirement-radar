@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Data policy resource exemption feature
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:data-policy-resource-exemption-feature@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Power Platform: Data policy resource exemption feature
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective March 20
+ 24\, the data policy resource exemption feature is deprecated for tenants
+  that never used it. By October 2024\, the resource exemption feature wil
+ l be deprecated for all customers.\nhttps://learn.microsoft.com/en-us/pow
+ er-platform/important-changes-coming#data-policy-resource-exemption-featu
+ re
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#data-policy-resource-exemption-feature
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

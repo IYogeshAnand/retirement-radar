@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Playbooks
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:playbooks@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230701
+DTEND;VALUE=DATE:20230702
+SUMMARY:Sales: Playbooks
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective July 2023\, 
+ Microsoft deprecated the playbooks feature. You can no longer access\, cr
+ eate\, or launch playbooks. If you added playbook entries to your custom 
+ app\, remove them manually. Sequences replace playbooks. Learn more about
+  sequences.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecat
+ ions-sales#playbooks
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #playbooks
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

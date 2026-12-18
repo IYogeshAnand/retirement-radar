@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Task flows are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:task-flows-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Power Platform: Task flows are deprecated
+DESCRIPTION:Removal. Task flows are used to create a step-by-step data ent
+ ry form for common tasks\, such as after-meeting follow-ups.\nhttps://lea
+ rn.microsoft.com/en-us/power-platform/important-changes-coming#task-flows
+ -are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#task-flows-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

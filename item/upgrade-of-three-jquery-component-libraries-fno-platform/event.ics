@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Upgrade of three jQuery compon
+ ent libraries
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:upgrade-of-three-jquery-component-libraries@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210401
+DTEND;VALUE=DATE:20210402
+SUMMARY:Finance & Operations platform: Upgrade of three jQuery component l
+ ibraries
+DESCRIPTION:Month only (shown on the 1st). Change. Three jQuery component 
+ libraries are being updated for security fixes and to maintain currency.\
+ nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get
+ -started/removed-deprecated-features-platform-updates#upgrade-of-three-jq
+ uery-component-libraries
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#upgrade-of-three-
+ jquery-component-libraries
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

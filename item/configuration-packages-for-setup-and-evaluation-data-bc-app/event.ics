@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Configuration packages for setup
+  and evaluation data
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:configuration-packages-for-setup-and-evaluation-data@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Business Central - Base App: Configuration packages for setup and 
+ evaluation data
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: We've change
+ d the way we prepare databases for new evaluation and production companie
+ s. Instead of using configuration packages to add demo and setup data\, y
+ ou now use the Contoso Coffee demo data app.\nhttps://learn.microsoft.com
+ /en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features
+ -w1#configuration-packages-for-setup-and-evaluation-data
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#configuration-packages-for-setup-and-ev
+ aluation-data
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

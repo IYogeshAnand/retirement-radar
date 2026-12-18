@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamic 365 for Outlook is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamic-365-for-outlook-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200301
+DTEND;VALUE=DATE:20200302
+SUMMARY:Power Platform: Dynamic 365 for Outlook is deprecated
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective March 2020\,
+  the legacy Dynamics 365 for Outlook (also referred to as Outlook COM add
+ -in) was deprecated\, and is no longer available for customer engagement 
+ apps (Dynamics 365 Sales\, Customer Service\, Marketing\, and Field Servi
+ ce). Use the modern Dynamics 365 App for Outlook instead.\nhttps://learn.
+ microsoft.com/en-us/power-platform/important-changes-coming#dynamic-365-f
+ or-outlook-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamic-365-for-outlook-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

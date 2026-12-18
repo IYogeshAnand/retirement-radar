@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Microsoft Dataverse for Teams 
+ environments
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-microsoft-dataverse-for-teams-environmen
+ ts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Power Platform: Deprecation of Microsoft Dataverse for Teams envir
+ onments
+DESCRIPTION:Deprecation. Microsoft Dataverse for Teams environments are de
+ precated. The deprecation process happens in three phases. You can't crea
+ te new Dataverse for Teams environments starting November 15\, 2026. Exis
+ ting Dataverse for Teams environments that aren't upgraded to Dataverse a
+ re marked as suspended starting September 15\, 2027.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-mic
+ rosoft-dataverse-for-teams-environments
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-microsoft-dataverse-for-teams-environments
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

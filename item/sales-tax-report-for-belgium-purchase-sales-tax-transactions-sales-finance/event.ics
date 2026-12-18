@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Sales tax report for Belgium\, Purchase sales tax tr
+ ansactions\, Sales tax transactions re sales\, Additional sales tax repor
+ t boxes (design based on reporting codes)\, and Belgium report layout
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-belgium-purchase-sales-tax-transactions-s
+ ales-tax-transactions-re-sales-additional-sales-tax-report-boxes-design-b
+ ased-on-reporting-codes-and-belgium-report-layout@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Finance: Sales tax report for Belgium\, Purchase sales tax transac
+ tions\, Sales tax transactions re sales\, Additional sales tax report box
+ es (design based on reporting codes)\, and Belgium report layout
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT declaration (Belgium).\nhttps://learn.microsoft.com/en-
+ us/dynamics365/finance/get-started/removed-deprecated-features-finance#sa
+ les-tax-report-for-belgium-purchase-sales-tax-transactions-sales-tax-tran
+ sactions-re-sales-additional-sales-tax-report-boxes-design-based-on-repor
+ ting-codes-and-belgium-report-layout
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-belgium-purchase-sal
+ es-tax-transactions-sales-tax-transactions-re-sales-additional-sales-tax-
+ report-boxes-design-based-on-reporting-codes-and-belgium-report-layout
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

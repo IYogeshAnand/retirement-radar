@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamics 365 Finance retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland
+DESCRIPTION:Deprecation. Replaced with the new\, regulatory-required VAT d
+ eclaration with registers (JPK-V7\, VDEK).\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/finance/get-started/removed-deprecated-features-finance#
+ saf-vat-sales-and-purchase-register-jpk_vat-for-poland
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#saf-vat-sales-and-purchase-register-jpk_v
+ at-for-poland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-norway-design-based-on-reporting-codes@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Finance: Sales tax report for Norway (design based on reporting co
+ des)
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT return with direct submission to Altinn.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/finance/get-started/removed-deprecated-f
+ eatures-finance#sales-tax-report-for-norway-design-based-on-reporting-cod
+ es
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-norway-design-based-
+ on-reporting-codes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-belgium-purchase-sales-tax-transactions-s
+ ales-tax-transactions-re-sales-additional-sales-tax-report-boxes-design-b
+ ased-on-reporting-codes-and-belgium-report-layout@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Finance: Sales tax report for Belgium\, Purchase sales tax transac
+ tions\, Sales tax transactions re sales\, Additional sales tax report box
+ es (design based on reporting codes)\, and Belgium report layout
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT declaration (Belgium).\nhttps://learn.microsoft.com/en-
+ us/dynamics365/finance/get-started/removed-deprecated-features-finance#sa
+ les-tax-report-for-belgium-purchase-sales-tax-transactions-sales-tax-tran
+ sactions-re-sales-additional-sales-tax-report-boxes-design-based-on-repor
+ ting-codes-and-belgium-report-layout
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-belgium-purchase-sal
+ es-tax-transactions-sales-tax-transactions-re-sales-additional-sales-tax-
+ report-boxes-design-based-on-reporting-codes-and-belgium-report-layout
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:invoice-list-2016-hungary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Invoice list 2016 (Hungary)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#invoice-list-2016-hungary
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#invoice-list-2016-hungary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sie-export-format-se-er-format-sie-export-model-for-sweden@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: SIE export format (SE) ER format\, SIE export model for S
+ weden
+DESCRIPTION:Deprecation. Replaced by Standard Import and Export SIE TXT (S
+ E) ER format and Standard Import and Export SIE model under the Ledger ac
+ counting reports model. For more information\, see Export financial infor
+ mation (SIE).\nhttps://learn.microsoft.com/en-us/dynamics365/finance/get-
+ started/removed-deprecated-features-finance#sie-export-format-se-er-forma
+ t-sie-export-model-for-sweden
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sie-export-format-se-er-format-sie-export
+ -model-for-sweden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:italian-fiscal-journal-in-ssrs-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Italian Fiscal journal in SSRS format
+DESCRIPTION:Deprecation. Replaced with Fiscal Journal in Electronic Report
+ ing ER format. For more information\, see Fiscal Journal for Italy\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-depr
+ ecated-features-finance#italian-fiscal-journal-in-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#italian-fiscal-journal-in-ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:eu-sales-list-for-germany-in-txt-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: EU Sales list for Germany in TXT format
+DESCRIPTION:Deprecation. Replaced with EU Sales list in CSV format. For mo
+ re information\, see EU Sales list for Germany\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/finance/get-started/removed-deprecated-features-fina
+ nce#eu-sales-list-for-germany-in-txt-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#eu-sales-list-for-germany-in-txt-format
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:audit-file-nl-electronic-reporting-format-for-netherlands@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Finance: Audit file (NL) Electronic Reporting format for Netherlan
+ ds
+DESCRIPTION:Deprecation. Replaced with Audit File Financial XAF 4.0 in XML
+  (NL) ER format under the Audit file model model. For more information\, 
+ see Audit file (XML Auditfile Financieel\, XAF).\nhttps://learn.microsoft
+ .com/en-us/dynamics365/finance/get-started/removed-deprecated-features-fi
+ nance#audit-file-nl-electronic-reporting-format-for-netherlands
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#audit-file-nl-electronic-reporting-format
+ -for-netherlands
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:finance-insights-customer-payment-predictions-and-ai-enhanced-
+ cash-flow-forecasting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Finance: Finance insights: Customer payment predictions and AI-enh
+ anced cash flow forecasting
+DESCRIPTION:Removal. Finance insights is built on legacy AI Builder predic
+ tion models. Microsoft is focusing investment on analytics and agent capa
+ bilities in Dynamics 365 Finance.\nhttps://learn.microsoft.com/en-us/dyna
+ mics365/finance/get-started/removed-deprecated-features-finance#finance-i
+ nsights-customer-payment-predictions-and-ai-enhanced-cash-flow-forecastin
+ g
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#finance-insights-customer-payment-predict
+ ions-and-ai-enhanced-cash-flow-forecasting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:esterometro-formats-in-italy-customers-invoices-it-vendor-invo
+ ices-it@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Finance: Esterometro formats in Italy: Customers invoices (IT)\, V
+ endor invoices (IT)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#esterometro-formats-in-italy-customers-invoices-it-vendor-invoi
+ ces-it
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#esterometro-formats-in-italy-customers-in
+ voices-it-vendor-invoices-it
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

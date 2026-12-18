@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Regional Discovery Service is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:regional-discovery-service-is-deprecated@retirement-rad
+ ar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:Power Platform: Regional Discovery Service is deprecated
+DESCRIPTION:Deprecation. Effective March 2\, 2020\, the regional Discovery
+  Service is deprecated. Microsoft will continue to provide support\, secu
+ rity\, and other critical updates for the regional Discovery Service\, bu
+ t won't release any more functionality beyond what has already been annou
+ nced.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes
+ -coming#regional-discovery-service-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#regional-discovery-service-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

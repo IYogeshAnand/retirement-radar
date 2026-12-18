@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 for Blackberry is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365-for-blackberry-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191031
+DTEND;VALUE=DATE:20191101
+SUMMARY:Power Platform: Dynamics 365 for Blackberry is deprecated
+DESCRIPTION:Removal. As of December 3\, 2018\, Microsoft Dynamics 365 for 
+ Blackberry App is deprecated and will be removed from the iOS App Store o
+ n October 31\, 2019. The mobile app is currently available on the iOS App
+  Store and is designed for Dynamics 365 customers that utilize Blackberry
+  Mobile Application Management.\nhttps://learn.microsoft.com/en-us/power-
+ platform/important-changes-coming#dynamics-365-for-blackberry-is-deprecat
+ ed
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365-for-blackberry-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

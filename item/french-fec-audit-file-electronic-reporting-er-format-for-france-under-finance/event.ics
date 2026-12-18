@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "French FEC audit file" Electronic reporting (ER) fo
+ rmat for France under "German audit file output" format
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:french-fec-audit-file-electronic-reporting-er-format-for-franc
+ e-under-german-audit-file-output-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:Finance: "French FEC audit file" Electronic reporting (ER) format 
+ for France under "German audit file output" format
+DESCRIPTION:Deprecation. Replaced with new "FEC audit file (FR)" format\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-
+ deprecated-features-finance#french-fec-audit-file-electronic-reporting-er
+ -format-for-france-under-german-audit-file-output-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#french-fec-audit-file-electronic-reportin
+ g-er-format-for-france-under-german-audit-file-output-format
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

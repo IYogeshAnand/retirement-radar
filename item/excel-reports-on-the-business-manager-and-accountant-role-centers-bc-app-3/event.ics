@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Excel reports on the Business Ma
+ nager and Accountant role centers
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:excel-reports-on-the-business-manager-and-accountant-role-cente
+ rs-1@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Business Central - Base App: Excel reports on the Business Manager
+  and Accountant role centers
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Excel re
+ ports (Balance Sheet\, Income Statement\, Statement of Cash Flows\, State
+ ment of Retained Earnings\, VAT Collected\, Customer Statements\, Aged Ac
+ counts Payable\, and Aged Accounts Receivable) that are available from th
+ e Business Manager and Accountant role centers are being replaced by new 
+ reports.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/
+ dev-itpro/upgrade/deprecated-features-w1#excel-reports-on-the-business-ma
+ nager-and-accountant-role-centers-1
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-a
+ nd-accountant-role-centers-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

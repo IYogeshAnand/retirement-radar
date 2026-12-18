@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "RTIR Query Invoice Data Request (HU)" Electronic re
+ porting (ER) format configuration
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:rtir-query-invoice-data-request-hu-electronic-reporting-er-for
+ mat-configuration@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:Finance: "RTIR Query Invoice Data Request (HU)" Electronic reporti
+ ng (ER) format configuration
+DESCRIPTION:Deprecation. Excluded from electronic messaging processing of 
+ interoperation with Hungarian online invoicing system\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/finance/get-started/removed-deprecated-featur
+ es-finance#rtir-query-invoice-data-request-hu-electronic-reporting-er-for
+ mat-configuration
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#rtir-query-invoice-data-request-hu-electr
+ onic-reporting-er-format-configuration
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

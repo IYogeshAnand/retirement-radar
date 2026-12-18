@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Process Dialogs are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:process-dialogs-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Power Platform: Process Dialogs are deprecated
+DESCRIPTION:Removal. You can use a process dialog to create an interactive
+  step-by-step data entry form that requires user input to start and run t
+ o completion. When you start the dialog process\, a wizard-like interface
+  is presented\; users make selections or enter data as they progress thro
+ ugh each page of the wizard.\nhttps://learn.microsoft.com/en-us/power-pla
+ tform/important-changes-coming#process-dialogs-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#process-dialogs-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

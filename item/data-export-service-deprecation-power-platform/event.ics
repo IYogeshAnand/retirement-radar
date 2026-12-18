@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Data Export Service deprecation
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:data-export-service-deprecation@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221101
+DTEND;VALUE=DATE:20221102
+SUMMARY:Power Platform: Data Export Service deprecation
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective November
+  2021\, Data Export Service was deprecated. Data Export Service will cont
+ inue to work and will be fully supported until it reaches end-of-support 
+ and end-of-life in November 2022. This will impact Dynamics 365 and Power
+  Platform customers who use Data Export Service add-on from Microsoft Mar
+ ketplace.\nhttps://learn.microsoft.com/en-us/power-platform/important-cha
+ nges-coming#data-export-service-deprecation
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#data-export-service-deprecation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

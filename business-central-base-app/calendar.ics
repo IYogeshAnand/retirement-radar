@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central (Base App) retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:excel-reports-on-the-business-manager-and-accountant-role-cente
+ rs@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Excel reports on the Business Manager
+  and Accountant Role Centers
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The followin
+ g Excel reports are removed on the Business Manager and Accountant Role C
+ enters.Balance SheetIncome StatementStatement of Cash FlowStatement of Re
+ tained EarningsSales Taxes CollectedCustomer StatementsAged Accounts Paya
+ bleAged Accounts ReceivableAlthough these reports are useful to some…\n
+ https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/
+ upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-and-
+ accountant-role-centers
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-a
+ nd-accountant-role-centers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:api-v10-for-business-central-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: API (v1.0) for Business Central (remo
+ val)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: By using Bus
+ iness Central\, you can create Connect apps. Connect apps establish a poi
+ nt-to-point connection between Business Central and non-Microsoft solutio
+ ns or services by using the standard REST API to interchange data.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgra
+ de/deprecated-features-w1#api-v10-for-business-central-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#api-v10-for-business-central-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:legacy-power-bi-apps-on-marketplace-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Legacy Power BI apps on Marketplace (
+ removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: While useful
+  to show the Power BI embed capabilities in Business Central\, the follow
+ ing Power BI apps on Marketplace are replaced: Dynamics 365 Business Cent
+ ral - CRMDynamics 365 Business Central - FinanceDynamics 365 Business Cen
+ tral - Sales The apps are replaced by seven Power BI apps for finance\, s
+ ales\,…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central
+ /dev-itpro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketp
+ lace-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketplace-rem
+ oval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:intelligent-cloud-insights-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Intelligent Cloud Insights (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Intellig
+ ent Cloud Insights feature showed KPIs and insights. It's now replaced by
+  seven Power BI apps for finance\, sales\, purchasing\, inventory\, proje
+ cts\, and manufacturing. The new Power BI apps were released in version 2
+ 5.1. Learn more about the replacement features at aka.ms/bcFinanceAnalyti
+ cs.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-i
+ tpro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:legacy-reports-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Legacy reports (Removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: While useful
+  to some organizations\, many legacy reports in Business Central are hard
+  to change for end users and requires technical skills in AL and RDLC pro
+ gramming.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central
+ /dev-itpro/upgrade/deprecated-features-w1#legacy-reports-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-reports-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:subcontracting-worksheet-moved-to-the-subcontracting-app@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Subcontracting Worksheet moved to the
+  Subcontracting app
+DESCRIPTION:Month only (shown on the 1st). Removal. Moved: The following o
+ bjects in the base application are moved to the Subcontracting app\, whic
+ h ships as a separate extension:Subcontracting Worksheet page (replaced b
+ y page "Subc. Subcontracting Worksheet" in the Subcontracting app)Calcula
+ te Subcontracts report (replaced by report "Subc.\nhttps://learn.microsof
+ t.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-fea
+ tures-w1#subcontracting-worksheet-moved-to-the-subcontracting-app
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#subcontracting-worksheet-moved-to-the-s
+ ubcontracting-app
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:finance-reports-api-beta-warning@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Base App: Finance reports API (beta) (warning)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Finance 
+ reports API is marked as obsolete in 2026 release wave 2 (to be removed i
+ n 2027 release wave 1). The Finance reports API was introduced as a repor
+ ting endpoint for finance scenarios\, but the Analytics API now provides 
+ read-only endpoints optimized for analytical and reporting workloads\, in
+ cluding…\nhttps://learn.microsoft.com/en-us/dynamics365/business-centra
+ l/dev-itpro/upgrade/deprecated-features-w1#finance-reports-api-beta-warni
+ ng
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#finance-reports-api-beta-warning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:item-substitution-suggestions-with-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Business Central - Base App: Item substitution suggestions with Co
+ pilot
+DESCRIPTION:Removal. Replaced: Starting December 2\, 2026\, Copilot item s
+ ubstitution suggestions won't be available. The workflow that finds subst
+ itute items changes from Copilot-generated suggestions to modern search a
+ nd manual selection.\nhttps://learn.microsoft.com/en-us/dynamics365/busin
+ ess-central/dev-itpro/upgrade/deprecated-features-w1#item-substitution-su
+ ggestions-with-copilot
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#item-substitution-suggestions-with-copi
+ lot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:amc-fundamentals-app-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: AMC Fundamentals app (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: For years th
+ e AMC Fundamentals app has been published to Marketplace by Microsoft who
+  shared the feature ownership with AMC. AMC has improved the app and will
+  from now on take responsibility for maintaining and shipping the app.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/u
+ pgrade/deprecated-features-w1#amc-fundamentals-app-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#amc-fundamentals-app-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-30@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Peppol BIS 2.0 and Peppol BIS 2.1 are
+  replaced by Peppol BIS 3.0
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Support for 
+ Peppol BIS 2.0 and Peppol BIS 2.1 is removed in 2027 release wave 1 (vers
+ ion 29.0) and replaced by the Peppol BIS 3.0 standard.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecate
+ d-features-w1#peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-
+ 30
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#peppol-bis-20-and-peppol-bis-21-are-rep
+ laced-by-peppol-bis-30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:finance-reports-api-beta-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Finance reports API (beta) (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Finance 
+ reports API is removed in 2027 release wave 1 (version 30.0). The Finance
+  reports API was introduced as a reporting endpoint for finance scenarios
+ \, but the Analytics API now provides read-only endpoints optimized for a
+ nalytical and reporting workloads\, including Power BI apps and custom…
+ \nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpr
+ o/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

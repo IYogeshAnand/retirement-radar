@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Cards for Power Apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-cards-for-power-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:Power Platform: Deprecation of Cards for Power Apps
+DESCRIPTION:Deprecation. Effective August 29\, 2025\, Cards for Power Apps
+  will be deprecated and no longer supported. As a result\, any Cards for 
+ Power Apps that have been built and shared in Microsoft Teams won't funct
+ ion. Users won't be able to create new cards or execute existing ones.\nh
+ ttps://learn.microsoft.com/en-us/power-platform/important-changes-coming#
+ deprecation-of-cards-for-power-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-cards-for-power-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -11,6 +11,14 @@ Live site: https://iyogeshanand.github.io/retirement-radar/
 - A GitHub Action (`.github/workflows/update.yml`) runs this every day and commits the files only when something changed. GitHub Pages then serves the new data.
 - The date shown is the latest removal or end date mentioned in the item. Titles and summaries are Microsoft's own text.
 - If one page can't be read on a day, the site keeps the last good copy for that page.
+- If Microsoft moves a date, the item keeps a history and shows a "Date moved" badge.
+
+## What the site offers
+
+- Timeline, filters and search, with display settings (theme, accent colour, text size, card transparency, 6 languages)
+- A page per product and a page per item
+- RSS feed (`feed.xml`), calendar subscriptions (`calendar.ics` and one per product) and CSV downloads (`all.csv`, one per product)
+- An embeddable widget (`widget.html`, see the Embed page)
 
 No server, no database, no cost: GitHub Actions and GitHub Pages are free for public repositories.
 
@@ -18,7 +26,8 @@ No server, no database, no cost: GitHub Actions and GitHub Pages are free for pu
 
 ```
 npm install
-node scripts/update.js
+node scripts/update.js            # fetch Microsoft Learn and rebuild everything
+node scripts/update.js --offline  # rebuild pages from the saved data.json
 ```
 
 Then open `index.html` through any local web server (for example `npx serve`).

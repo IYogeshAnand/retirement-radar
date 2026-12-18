@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of support for multitenant apps w
+ ithout a service principal in the Microsoft Entra ID tenant
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-support-for-multitenant-apps-without-a-s
+ ervice-principal-in-the-microsoft-entra-id-tenant@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Power Platform: Deprecation of support for multitenant apps withou
+ t a service principal in the Microsoft Entra ID tenant
+DESCRIPTION:Month only (shown on the 1st). Removal. To boost security and 
+ system performance\, we're updating authentication protocols for multiten
+ ant apps in the Dataverse platform. Starting October 2024\, app-only toke
+ ns for apps without a service principal in the target tenant aren't suppo
+ rted.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes
+ -coming#deprecation-of-support-for-multitenant-apps-without-a-service-pri
+ ncipal-in-the-microsoft-entra-id-tenant
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-support-for-multitenant-apps-without-a-service-princip
+ al-in-the-microsoft-entra-id-tenant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

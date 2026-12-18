@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: French\, Belgian\, and Dutch fea
+ tures for reviewing G/L accounts
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:french-belgian-and-dutch-features-for-reviewing-gl-accounts@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Business Central - Base App: French\, Belgian\, and Dutch features
+  for reviewing G/L accounts
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Businesses i
+ n all countries and regions can benefit from the ability to review genera
+ l ledger entries before posting them. In a future release\, Microsoft dep
+ recates the country-specific feature and replaces it with one that's avai
+ lable in all country versions.\nhttps://learn.microsoft.com/en-us/dynamic
+ s365/business-central/dev-itpro/upgrade/deprecated-features-w1#french-bel
+ gian-and-dutch-features-for-reviewing-gl-accounts
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#french-belgian-and-dutch-features-for-r
+ eviewing-gl-accounts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

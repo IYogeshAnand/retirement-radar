@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "FTA VAT Audit File (AE)" Electronic reporting (ER) 
+ format that uses the "Standard Audit File model mapping" and "FAF declara
+ tion" menu item
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:fta-vat-audit-file-ae-electronic-reporting-er-format-that-uses
+ -the-standard-audit-file-model-mapping-and-faf-declaration-menu-item@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Finance: "FTA VAT Audit File (AE)" Electronic reporting (ER) forma
+ t that uses the "Standard Audit File model mapping" and "FAF declaration"
+  menu item
+DESCRIPTION:Deprecation. Replaced by a new FTA Tax Audit File - FAF in TXT
+  (AE) Electronic reporting (ER) format that uses the SAF-T General model 
+ mapping and the Standard Audit File for Tax (SAF-T) electronic report fea
+ ture. For more information\, see FTA Tax Audit File (FAF) in TXT format f
+ or the United Arab Emirates.\nhttps://learn.microsoft.com/en-us/dynamics3
+ 65/finance/get-started/removed-deprecated-features-finance#fta-vat-audit-
+ file-ae-electronic-reporting-er-format-that-uses-the-standard-audit-file-
+ model-mapping-and-faf-declaration-menu-item
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#fta-vat-audit-file-ae-electronic-reportin
+ g-er-format-that-uses-the-standard-audit-file-model-mapping-and-faf-decla
+ ration-menu-item
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

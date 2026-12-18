@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Workflow request change dialog box no longer include
+ s user selection drop-down list
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:workflow-request-change-dialog-box-no-longer-includes-user-sel
+ ection-drop-down-list@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Finance: Workflow request change dialog box no longer includes use
+ r selection drop-down list
+DESCRIPTION:Deprecation. Changed to the feature with account groups select
+ ion.\nhttps://learn.microsoft.com/en-us/dynamics365/finance/get-started/r
+ emoved-deprecated-features-finance#workflow-request-change-dialog-box-no-
+ longer-includes-user-selection-drop-down-list
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#workflow-request-change-dialog-box-no-lon
+ ger-includes-user-selection-drop-down-list
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

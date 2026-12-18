@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Classic app\, form\, and view designers are d
+ eprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:classic-app-form-and-view-designers-are-deprecated@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Power Platform: Classic app\, form\, and view designers are deprec
+ ated
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in October 20
+ 23\, the classic app\, form\, and view designers are deprecated\, by defa
+ ult. This means that\, by default\, all model-driven apps\, forms\, and v
+ iews only open via the modern designers.\nhttps://learn.microsoft.com/en-
+ us/power-platform/important-changes-coming#classic-app-form-and-view-desi
+ gners-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#classic-app-form-and-view-designers-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

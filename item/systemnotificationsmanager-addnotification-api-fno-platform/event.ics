@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: SystemNotificationsManager.Add
+ Notification API
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:systemnotificationsmanageraddnotification-api@retirement-
+ radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Finance & Operations platform: SystemNotificationsManager.AddNotif
+ ication API
+DESCRIPTION:Month only (shown on the 1st). Removal. Microsoft requires mor
+ e parameters when adding notifications.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-featu
+ res-platform-updates#systemnotificationsmanageraddnotification-api
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#systemnotificatio
+ nsmanageraddnotification-api
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

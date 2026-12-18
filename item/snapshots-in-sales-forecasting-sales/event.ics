@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Snapshots in sales forecasting
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:snapshots-in-sales-forecasting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:Sales: Snapshots in sales forecasting
+DESCRIPTION:Removal. Effective June 30\, 2024\, the snapshot capability in
+  sales forecasting is deprecated. Snapshots and related charts such as de
+ al flow\, trend chart\, and forecast grid history are no longer available
+ . As an alternative\, you can use the Forecast API to set up daily data s
+ ync to pull forecast data.\nhttps://learn.microsoft.com/en-us/dynamics365
+ /sales/deprecations-sales#snapshots-in-sales-forecasting
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #snapshots-in-sales-forecasting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

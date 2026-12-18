@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Best Price Calculations
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:best-price-calculations@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200401
+DTEND;VALUE=DATE:20200402
+SUMMARY:Business Central - Base App: Best Price Calculations
+DESCRIPTION:Month only (shown on the 1st). Removal. When you have recorded
+  special prices and line discounts for sales and purchases\, Business Cen
+ tral ensures that your profit on item trade is always optimal. Business C
+ entral calculates the best price on sales and purchase documents and on j
+ ob and item journal lines.\nhttps://learn.microsoft.com/en-us/dynamics365
+ /business-central/dev-itpro/upgrade/deprecated-features-w1#best-price-cal
+ culations
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#best-price-calculations
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

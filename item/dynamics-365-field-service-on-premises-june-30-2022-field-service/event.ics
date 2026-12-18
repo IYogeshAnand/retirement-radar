@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service (on-premises) - Jun
+ e 30\, 2022
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-on-premises---june-30-2022@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220630
+DTEND;VALUE=DATE:20220701
+SUMMARY:Field Service: Dynamics 365 Field Service (on-premises) - June 30\
+ , 2022
+DESCRIPTION:Deprecation. For more information about this deprecation\, see
+  this blog post.\nhttps://learn.microsoft.com/en-us/dynamics365/field-ser
+ vice/deprecations-field-service#dynamics-365-field-service-on-premises---
+ june-30-2022
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-on-premises---june-30-2022
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

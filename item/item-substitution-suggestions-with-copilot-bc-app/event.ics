@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Item substitution suggestions wi
+ th Copilot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:item-substitution-suggestions-with-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Business Central - Base App: Item substitution suggestions with Co
+ pilot
+DESCRIPTION:Removal. Replaced: Starting December 2\, 2026\, Copilot item s
+ ubstitution suggestions won't be available. The workflow that finds subst
+ itute items changes from Copilot-generated suggestions to modern search a
+ nd manual selection.\nhttps://learn.microsoft.com/en-us/dynamics365/busin
+ ess-central/dev-itpro/upgrade/deprecated-features-w1#item-substitution-su
+ ggestions-with-copilot
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#item-substitution-suggestions-with-copi
+ lot
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

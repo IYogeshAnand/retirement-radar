@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Legacy Power BI apps on Marketpl
+ ace (removal)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:legacy-power-bi-apps-on-marketplace-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Legacy Power BI apps on Marketplace (
+ removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: While useful
+  to show the Power BI embed capabilities in Business Central\, the follow
+ ing Power BI apps on Marketplace are replaced: Dynamics 365 Business Cent
+ ral - CRMDynamics 365 Business Central - FinanceDynamics 365 Business Cen
+ tral - Sales The apps are replaced by seven Power BI apps for finance\, s
+ ales\,…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central
+ /dev-itpro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketp
+ lace-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketplace-rem
+ oval
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

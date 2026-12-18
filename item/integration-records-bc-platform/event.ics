@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Integration records
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:integration-records@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Business Central - Platform: Integration records
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Apps that in
+ tegrate with Business Central should be based on System Fields instead of
+  integration records. Using system fields improves overall performance\, 
+ reduces the size of table data\, and improves the ability to audit change
+ s.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-it
+ pro/upgrade/deprecated-features-platform#integration-records
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#integration-records
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Omnichannel agent and supervisor dashboard 
+ experiences to be deprecated on December 1\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:omnichannel-agent-and-supervisor-dashboard-experience
+ s-to-be-deprecated-on-december-1-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Customer Service: Omnichannel agent and supervisor dashboard exper
+ iences to be deprecated on December 1\, 2025
+DESCRIPTION:Deprecation. The Omnichannel dashboard experiences in Copilot 
+ Service workspace will be deprecated on December 1\, 2025. Support will e
+ nd on December 1\, 2026. This upcoming change affects customers who use t
+ he agent or supervisor dashboard experiences.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/customer-service/deprecations-customer-service#omnich
+ annel-agent-and-supervisor-dashboard-experiences-to-be-deprecated-on-dece
+ mber-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-agent-and-supervisor-dashboard-experie
+ nces-to-be-deprecated-on-december-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

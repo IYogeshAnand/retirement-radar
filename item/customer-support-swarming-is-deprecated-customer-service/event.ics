@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Customer support swarming is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:customer-support-swarming-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:Customer Service: Customer support swarming is deprecated
+DESCRIPTION:Deprecation. Effective February 8\, 2026\, customer support sw
+ arming (preview) in Dynamics 365 Customer Service is deprecated and is no
+  longer supported. We recommend that you use the embedded Microsoft Teams
+  chat feature to collaborate with experts and resolve cases directly from
+  a record. Learn more in Use Teams chat.\nhttps://learn.microsoft.com/en-
+ us/dynamics365/customer-service/deprecations-customer-service#customer-su
+ pport-swarming-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#customer-support-swarming-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

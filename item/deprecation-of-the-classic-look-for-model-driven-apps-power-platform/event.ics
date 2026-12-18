@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of the classic look for model-dri
+ ven apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-classic-look-for-model-driven-apps@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of the classic look for model-driven a
+ pps
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in April 2026
+ \, makers will no longer be able to switch to the classic look in model-d
+ riven apps. This timing applies to all release channels\, including the s
+ emi-annual channel. All apps will use the modern\, refreshed look by defa
+ ult.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-the-classic-look-for-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-classic-look-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

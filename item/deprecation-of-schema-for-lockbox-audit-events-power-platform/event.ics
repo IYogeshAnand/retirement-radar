@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of schema for Lockbox audit event
+ s
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-schema-for-lockbox-audit-events@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Power Platform: Deprecation of schema for Lockbox audit events
+DESCRIPTION:Month only (shown on the 1st). Deprecation. The schema for Loc
+ kbox audit events is deprecated and won't be available starting in July 2
+ 024. You can audit Customer Lockbox events using the new schema available
+  at Activity category: Lockbox operations.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-schema-for-lo
+ ckbox-audit-events
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-schema-for-lockbox-audit-events
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

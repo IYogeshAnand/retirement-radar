@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Omnichannel for Customer Service agent-faci
+ ng app is deprecated and removed as of June 2024
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:omnichannel-for-customer-service-agent-facing-app-is-
+ deprecated-and-removed-as-of-june-2024@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240601
+DTEND;VALUE=DATE:20240602
+SUMMARY:Customer Service: Omnichannel for Customer Service agent-facing ap
+ p is deprecated and removed as of June 2024
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 2023\,
+  the Omnichannel for Customer Service agent-facing app is deprecated. Sup
+ port is available until June 2024. We recommend that you migrate your omn
+ ichannel configuration to Copilot Service workspace. Learn more in Migrat
+ e to Copilot Service workspace from deprecated or removed apps.\nhttps://
+ learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-custo
+ mer-service#omnichannel-for-customer-service-agent-facing-app-is-deprecat
+ ed-and-removed-as-of-june-2024
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-for-customer-service-agent-facing-app-
+ is-deprecated-and-removed-as-of-june-2024
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Stock transfer orders that have tax 
+ on the transfer price
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:stock-transfer-orders-that-have-tax-on-the-transfer-price
+ @retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Supply Chain Management: Stock transfer orders that have tax on th
+ e transfer price
+DESCRIPTION:Month only (shown on the 1st). Removal. The Stock transfer ord
+ ers that have tax on the transfer price functionality is being replaced b
+ y the Stock transfer orders for India functionality.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-fe
+ atures-scm-updates#stock-transfer-orders-that-have-tax-on-the-transfer-pr
+ ice
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#stock-transfer-orders-that-have-
+ tax-on-the-transfer-price
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

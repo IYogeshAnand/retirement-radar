@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free widget: upcoming Dynamics 365 and Power Platform retirements | Retirement Radar</title>
+<meta name="description" content="Embed a free, self-updating list of upcoming Dynamics 365 and Power Platform retirements on your blog, intranet or SharePoint page.">
+<link rel="canonical" href="https://iyogeshanand.github.io/retirement-radar/embed/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
+<meta property="og:title" content="Free widget: upcoming Dynamics 365 and Power Platform retirements"><meta property="og:description" content="Embed a free, self-updating list of upcoming Dynamics 365 and Power Platform retirements on your blog, intranet or SharePoint page.">
+<meta property="og:url" content="https://iyogeshanand.github.io/retirement-radar/embed/"><meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
+
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
+  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="emb_h1">Show upcoming retirements on your site</h1>
+  <p class="lede" data-i18n="emb_lede">Free widget for blogs, intranets and SharePoint pages. It updates itself every day.</p>
+  <div class="feedbox">
+    <div class="row"><label><span data-i18n="emb_prod">Product</span> <select id="ep"><option value="" data-i18n="cal_all">All products</option><option value="power-platform">Power Platform</option><option value="power-apps-canvas-apps">Power Apps canvas apps</option><option value="power-pages">Power Pages</option><option value="dynamics-365-sales">Dynamics 365 Sales</option><option value="dynamics-365-customer-service">Dynamics 365 Customer Service</option><option value="dynamics-365-contact-center">Dynamics 365 Contact Center</option><option value="dynamics-365-field-service">Dynamics 365 Field Service</option><option value="dynamics-365-customer-insights-data">Dynamics 365 Customer Insights - Data</option><option value="dynamics-365-customer-insights-journeys">Dynamics 365 Customer Insights - Journeys</option><option value="dynamics-365-project-operations">Dynamics 365 Project Operations</option><option value="universal-resource-scheduling">Universal Resource Scheduling</option><option value="dynamics-365-finance">Dynamics 365 Finance</option><option value="dynamics-365-supply-chain-management">Dynamics 365 Supply Chain Management</option><option value="finance-and-operations-platform">Finance and operations apps platform</option><option value="dynamics-365-commerce">Dynamics 365 Commerce</option><option value="dynamics-365-human-resources">Dynamics 365 Human Resources</option><option value="business-central-base-app">Business Central (Base App)</option><option value="business-central-platform">Business Central (Platform)</option><option value="financial-services-accelerator">Dynamics 365 Financial Services accelerator</option><option value="healthcare-accelerator">Dynamics 365 Healthcare accelerator</option></select></label>
+    <label><span data-i18n="emb_n">How many</span> <select id="en"><option>3</option><option selected>5</option><option>8</option><option>10</option></select></label>
+    <label><span data-i18n="theme">Theme</span> <select id="et"><option value="dark" data-i18n="dark">Dark</option><option value="light" data-i18n="light">Light</option></select></label></div>
+    <p><b data-i18n="emb_code">Copy this code into your page</b></p>
+    <code id="ec"></code><button class="btn pri" type="button" id="ecopy" data-i18n="r_copy">Copy</button>
+  </div>
+  <iframe id="ef" title="Retirement Radar widget" style="width:100%;max-width:420px;height:420px;border:0;border-radius:12px"></iframe>
+</div></header>
+<script>(function(){var B="https://iyogeshanand.github.io/retirement-radar/";function u(){var p=document.getElementById("ep").value,n=document.getElementById("en").value,t=document.getElementById("et").value;var s=B+"widget.html?n="+n+"&theme="+t+(p?"&p="+p:"");document.getElementById("ef").src=s;var h=Math.round(90+n*62);document.getElementById("ef").style.height=h+"px";document.getElementById("ec").textContent='<iframe src="'+s+'" title="Upcoming Microsoft retirements" style="width:100%;max-width:420px;height:'+h+'px;border:0" loading="lazy"></iframe>'}["ep","en","et"].forEach(function(i){document.getElementById(i).onchange=u});document.getElementById("ecopy").onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById("ec").textContent).then(function(){b.textContent=RR.t("r_copied")})};u()})()</script>
+<footer><div class="wrap">
+  <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+  <p><span data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</span> <span data-i18n="made_by">Made by the creator of</span> <a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec">Dr. CRM</a>. <a href="https://github.com/IYogeshAnand/retirement-radar" data-i18n="source">Source on GitHub</a>.</p>
+</div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
+</body></html>

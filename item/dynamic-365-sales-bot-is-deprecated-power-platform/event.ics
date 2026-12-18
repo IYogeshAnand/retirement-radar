@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamic 365 Sales bot is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamic-365-sales-bot-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200731
+DTEND;VALUE=DATE:20200801
+SUMMARY:Power Platform: Dynamic 365 Sales bot is deprecated
+DESCRIPTION:Deprecation. Effective June 2\, 2020\, the Dynamics 365 Sales 
+ bot\, a feature that enables users to retrieve sales information through 
+ a bot within Dynamics 365 Sales app for Teams will be deprecated.\nhttps:
+ //learn.microsoft.com/en-us/power-platform/important-changes-coming#dynam
+ ic-365-sales-bot-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamic-365-sales-bot-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

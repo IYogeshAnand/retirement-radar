@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Retail deployable package and combined POS\, Hardwa
+ re station\, and Cloud Scale unit installers
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:retail-deployable-package-and-combined-pos-hardware-station-a
+ nd-cloud-scale-unit-installers@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Commerce: Retail deployable package and combined POS\, Hardware st
+ ation\, and Cloud Scale unit installers
+DESCRIPTION:Month only (shown on the 1st). Removal. A Retail deployable pa
+ ckage is a combined package that contains a complete set of extension pac
+ kages and installers. This combined package makes the deployment complex\
+ , as CSU extensions go to Cloud scale unit and installers are deployed in
+  stores.\nhttps://learn.microsoft.com/en-us/dynamics365/commerce/get-star
+ ted/removed-deprecated-features-commerce#retail-deployable-package-and-co
+ mbined-pos-hardware-station-and-cloud-scale-unit-installers
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#retail-deployable-package-and-combined-
+ pos-hardware-station-and-cloud-scale-unit-installers
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

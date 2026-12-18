@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: TLS RSA cipher suites are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:tls-rsa-cipher-suites-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210301
+DTEND;VALUE=DATE:20210302
+SUMMARY:Power Platform: TLS RSA cipher suites are deprecated
+DESCRIPTION:Removal. Effective October 30\, 2020\, the following cipher su
+ ites are being deprecated from our servers.\nhttps://learn.microsoft.com/
+ en-us/power-platform/important-changes-coming#tls-rsa-cipher-suites-are-d
+ eprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#tls-rsa-cipher-suites-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

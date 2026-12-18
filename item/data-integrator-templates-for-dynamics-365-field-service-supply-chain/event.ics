@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Data Integrator templates for Dynami
+ cs 365 Field Service
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:data-integrator-templates-for-dynamics-365-field-service@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Supply Chain Management: Data Integrator templates for Dynamics 36
+ 5 Field Service
+DESCRIPTION:Deprecation. This functionality is scheduled to be replaced by
+  a simpler\, more integrated Field Service experience.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-
+ features-scm-updates#data-integrator-templates-for-dynamics-365-field-ser
+ vice
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#data-integrator-templates-for-dy
+ namics-365-field-service
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

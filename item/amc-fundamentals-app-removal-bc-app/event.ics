@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: AMC Fundamentals app (removal)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:amc-fundamentals-app-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: AMC Fundamentals app (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: For years th
+ e AMC Fundamentals app has been published to Marketplace by Microsoft who
+  shared the feature ownership with AMC. AMC has improved the app and will
+  from now on take responsibility for maintaining and shipping the app.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/u
+ pgrade/deprecated-features-w1#amc-fundamentals-app-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#amc-fundamentals-app-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

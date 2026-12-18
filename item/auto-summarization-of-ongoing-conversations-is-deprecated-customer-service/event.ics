@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Auto-summarization of ongoing conversations
+  is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:auto-summarization-of-ongoing-conversations-is-deprec
+ ated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250416
+DTEND;VALUE=DATE:20250417
+SUMMARY:Customer Service: Auto-summarization of ongoing conversations is d
+ eprecated
+DESCRIPTION:Deprecation. Starting April 16\, 2025\, we no longer support t
+ he auto-summarization of ongoing conversations in Customer Service apps. 
+ We recommend that you use Copilot-generated conversation summary.\nhttps:
+ //learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-cus
+ tomer-service#auto-summarization-of-ongoing-conversations-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#auto-summarization-of-ongoing-conversations-is-dep
+ recated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

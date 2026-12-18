@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of the Power Automate mobile app
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-power-automate-mobile-app@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Power Platform: Deprecation of the Power Automate mobile app
+DESCRIPTION:Removal. Effective August 31\, 2026\, the Power Automate mobil
+ e app for iOS and Android is deprecated. Microsoft removes the app from t
+ he Apple App Store and Google Play Store and it no longer receives update
+ s or support.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-the-power-automate-mobile-app
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-power-automate-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

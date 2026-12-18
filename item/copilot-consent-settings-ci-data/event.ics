@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Copilot consent settings
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:copilot-consent-settings@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot consent settings
+DESCRIPTION:Change. The Copilot features that use these settings are remov
+ ed. You don't need to change your consent settings before the removal.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/remov
+ ed-deprecated-features-customer-insights#copilot-consent-settings
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-consent-settings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

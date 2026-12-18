@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Direct cloud migration and data 
+ upgrade from version Dynamics Business Central 2019 (v.14.x) (removal)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:direct-cloud-migration-and-data-upgrade-from-version-dynam
+ ics-business-central-2019-v14x-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Business Central - Platform: Direct cloud migration and data upgra
+ de from version Dynamics Business Central 2019 (v.14.x) (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: Direct cloud 
+ migration and data upgrade from version Business Central 2019 (v.14.x) is
+  no longer supported. To upgrade (or cloud-migrate) data to v.26 or highe
+ r\, follow one of these paths:Pre-v.14 customers > upgrade to v.14 > upgr
+ ade to v.25 > upgrade or cloud migrate to v.26V.14 to v.24 customers > up
+ grade…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/
+ dev-itpro/upgrade/deprecated-features-platform#direct-cloud-migration-and
+ -data-upgrade-from-version-dynamics-business-central-2019-v14x-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#direct-cloud-migration-and-data-u
+ pgrade-from-version-dynamics-business-central-2019-v14x-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: LCS repository as a storage option for Electronic re
+ porting configurations
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:lcs-repository-as-a-storage-option-for-electronic-reporting-co
+ nfigurations@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Finance: LCS repository as a storage option for Electronic reporti
+ ng configurations
+DESCRIPTION:Deprecation. Replaced with the new Regulatory Configuration Se
+ rvice (RCS) Global repository\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/finance/get-started/removed-deprecated-features-finance#lcs-repositor
+ y-as-a-storage-option-for-electronic-reporting-configurations
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#lcs-repository-as-a-storage-option-for-el
+ ectronic-reporting-configurations
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

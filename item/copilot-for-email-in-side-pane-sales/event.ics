@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Copilot for email in side pane
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:copilot-for-email-in-side-pane@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20250102
+SUMMARY:Sales: Copilot for email in side pane
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective January 2025
+  (app/solution version 9.2.24124.0010)\, composing and sending email usin
+ g Copilot side pane isn't supported and is being removed in a phased mann
+ er. This effects the users who have enabled the email copilot preview.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#cop
+ ilot-for-email-in-side-pane
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #copilot-for-email-in-side-pane
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

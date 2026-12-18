@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Rich text editor classic experience is depr
+ ecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:rich-text-editor-classic-experience-is-deprecated@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250418
+DTEND;VALUE=DATE:20250419
+SUMMARY:Customer Service: Rich text editor classic experience is deprecate
+ d
+DESCRIPTION:Deprecation. As of April 18\, 2025\, the classic rich text edi
+ tor experience is deprecated in Customer Service apps. The new\, moderniz
+ ed rich text editor is the default experience\, and customers who used th
+ e classic experience were upgraded automatically. Learn more in Modern te
+ xt editor enhancements.\nhttps://learn.microsoft.com/en-us/dynamics365/cu
+ stomer-service/deprecations-customer-service#rich-text-editor-classic-exp
+ erience-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#rich-text-editor-classic-experience-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

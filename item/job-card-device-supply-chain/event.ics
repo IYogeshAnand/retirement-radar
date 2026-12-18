@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Job card device
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:job-card-device@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Supply Chain Management: Job card device
+DESCRIPTION:Month only (shown on the 1st). Change. The job card device is 
+ replaced by the production floor execution interface.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-f
+ eatures-scm-updates#job-card-device
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#job-card-device
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

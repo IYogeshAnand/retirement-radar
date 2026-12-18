@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Commerce parameters setting - Use today’s date to
+  calculate prices
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:commerce-parameters-setting---use-todays-date-to-calculate-pr
+ ices@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Commerce: Commerce parameters setting - Use today’s date to calc
+ ulate prices
+DESCRIPTION:Month only (shown on the 1st). Removal. The supply chain manag
+ ement (SCM) pricing engine supports pricing calculation based on the requ
+ ested ship date or requested receipt date\, along with today's date. TheC
+ ommerce pricing engine only supports pricing calculation based on today's
+  date.\nhttps://learn.microsoft.com/en-us/dynamics365/commerce/get-starte
+ d/removed-deprecated-features-commerce#commerce-parameters-setting---use-
+ todays-date-to-calculate-prices
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#commerce-parameters-setting---use-today
+ s-date-to-calculate-prices
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

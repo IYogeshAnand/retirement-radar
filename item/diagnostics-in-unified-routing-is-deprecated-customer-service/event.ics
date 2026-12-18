@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Diagnostics in unified routing is deprecate
+ d
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:diagnostics-in-unified-routing-is-deprecated@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Customer Service: Diagnostics in unified routing is deprecated
+DESCRIPTION:Removal. The diagnostics feature in unified routing is depreca
+ ted as of May 09\, 2024. The feature will be removed on March 31\, 2026. 
+ We recommend that you use Conversation diagnostics in Azure Application I
+ nsights to get diagnostics information.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/customer-service/deprecations-customer-service#diagnostics-
+ in-unified-routing-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#diagnostics-in-unified-routing-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

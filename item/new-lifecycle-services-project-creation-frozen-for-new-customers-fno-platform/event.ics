@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: New Lifecycle Services project
+  creation frozen for new customers
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:new-lifecycle-services-project-creation-frozen-for-new-cu
+ stomers@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Finance & Operations platform: New Lifecycle Services project crea
+ tion frozen for new customers
+DESCRIPTION:Change. Dynamics 365 Lifecycle Services is being replaced by t
+ he Microsoft Power Platform admin center as part of the unified admin str
+ ategy for Dynamics 365 Finance\, Dynamics 365 Supply Chain Management\, a
+ nd Dynamics 365 Project Operations.\nhttps://learn.microsoft.com/en-us/dy
+ namics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-
+ platform-updates#new-lifecycle-services-project-creation-frozen-for-new-c
+ ustomers
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#new-lifecycle-ser
+ vices-project-creation-frozen-for-new-customers
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

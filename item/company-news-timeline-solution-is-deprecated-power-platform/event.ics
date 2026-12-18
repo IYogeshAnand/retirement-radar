@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Company News Timeline solution is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:company-news-timeline-solution-is-deprecated@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200910
+DTEND;VALUE=DATE:20200911
+SUMMARY:Power Platform: Company News Timeline solution is deprecated
+DESCRIPTION:Removal. Effective July 10\, 2020\, the Company News Timeline 
+ solution\, is deprecated. Until September 10\, 2020\, Microsoft will cont
+ inue to provide support for the feature\, but won't release any other fun
+ ctionality beyond what is already present.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#company-news-timeline-soluti
+ on-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#company-news-timeline-solution-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Guides and Remote Assist applicat
+ ions - December 19\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-guides-and-remote-assist-applications---dec
+ ember-19-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Field Service: Dynamics 365 Guides and Remote Assist applications 
+ - December 19\, 2025
+DESCRIPTION:Change. Dynamics 365 Guides and Remote Assist won't be availab
+ le after December 31\, 2026. Learn more at Dynamics 365 Guides and Remote
+  Assist reaching end of support.\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/field-service/deprecations-field-service#dynamics-365-guides-and-r
+ emote-assist-applications---december-19-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-guides-and-remote-assist-applications---dec
+ ember-19-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

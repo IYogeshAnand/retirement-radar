@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Sales tax (Italy) SSRS format\, Italian report layou
+ t\, menu item
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:sales-tax-italy-ssrs-format-italian-report-layout-menu-item@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Finance: Sales tax (Italy) SSRS format\, Italian report layout\, m
+ enu item
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, Configure and report Italian sales tax books.\nhttps://lear
+ n.microsoft.com/en-us/dynamics365/finance/get-started/removed-deprecated-
+ features-finance#sales-tax-italy-ssrs-format-italian-report-layout-menu-i
+ tem
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-italy-ssrs-format-italian-repor
+ t-layout-menu-item
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

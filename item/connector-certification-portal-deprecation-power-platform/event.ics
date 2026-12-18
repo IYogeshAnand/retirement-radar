@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Connector Certification Portal Deprecation
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:connector-certification-portal-deprecation@retirement-r
+ adar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:Power Platform: Connector Certification Portal Deprecation
+DESCRIPTION:Deprecation. The Connector Certification Portal was a preview 
+ portal that allowed partners to submit and certify connectors created usi
+ ng the Power Query SDK. Once certified\, these connectors would ship in p
+ roducts such as Power BI Desktop\, On-Premises Data Gateway and Power Que
+ ry Online in general.\nhttps://learn.microsoft.com/en-us/power-platform/i
+ mportant-changes-coming#connector-certification-portal-deprecation
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#connector-certification-portal-deprecation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

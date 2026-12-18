@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Italian Fiscal journal in SSRS format
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:italian-fiscal-journal-in-ssrs-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Italian Fiscal journal in SSRS format
+DESCRIPTION:Deprecation. Replaced with Fiscal Journal in Electronic Report
+ ing ER format. For more information\, see Fiscal Journal for Italy\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-depr
+ ecated-features-finance#italian-fiscal-journal-in-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#italian-fiscal-journal-in-ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

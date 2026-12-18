@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upcoming Microsoft retirements - Retirement Radar widget</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:dark;--bg:light-dark(#ffffff,#0b2f3d);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e}
+:root.light{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+h1{font:700 15px system-ui,sans-serif;margin:0;padding:12px 14px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center}
+h1 i{width:10px;height:10px;border-radius:50%;background:var(--hot);display:inline-block}
+ul{list-style:none;margin:0;padding:0}
+li{padding:9px 14px;border-bottom:1px solid var(--line)}
+li a{color:inherit;text-decoration:none;font-weight:600}
+li a:hover{text-decoration:underline}
+.d{display:block;color:var(--hot);font-size:12px;font-weight:600}
+.p{color:var(--mut);font-size:12px}
+.more{display:block;padding:10px 14px;color:var(--mut);font-size:12px}
+.e{padding:14px;color:var(--mut)}
+</style></head><body>
+<h1><i></i><span id="h">Retiring soon</span></h1>
+<ul id="l"><li class="e">Loading…</li></ul>
+<a class="more" id="m" target="_blank" rel="noopener" href="./">See all on Retirement Radar</a>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),n=Math.min(20,Math.max(1,+q.get("n")||5)),p=q.get("p")||"",th=q.get("theme");
+  if(th==="light")document.documentElement.className="light";
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+  var base=location.href.replace(/widget\.html.*$/,"");
+  fetch(base+"data.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
+    var src=d.sources.filter(function(s){return s.slug===p})[0];
+    if(src){document.getElementById("h").textContent=src.full+" - retiring soon";document.getElementById("m").href=base+src.slug+"/"}
+    var t=new Date();t=Date.UTC(t.getFullYear(),t.getMonth(),t.getDate());
+    var list=d.items.filter(function(x){return x.d&&Date.parse(x.d)>=t&&(!src||x.p===src.product)}).sort(function(a,b){return a.d<b.d?-1:1}).slice(0,n);
+    var f=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}),fm=new Intl.DateTimeFormat("en-GB",{month:"long",year:"numeric",timeZone:"UTC"});
+    document.getElementById("l").innerHTML=list.length?list.map(function(x){var days=Math.round((Date.parse(x.d)-t)/864e5);
+      return '<li><span class="d">'+esc((x.m?fm:f).format(new Date(x.d+"T00:00:00Z")))+' · '+(days===0?"today":"in "+days+" day"+(days===1?"":"s"))+'</span><a target="_blank" rel="noopener" href="'+esc(x.l?base+"item/"+x.l+"/":x.u)+'">'+esc(x.t)+'</a>'+(src?'':'<div class="p">'+esc(x.p)+'</div>')+'</li>'}).join(""):'<li class="e">Nothing retiring soon.</li>';
+  }).catch(function(){document.getElementById("l").innerHTML='<li class="e">Could not load the list.</li>'});
+})();
+</script>
+</body></html>

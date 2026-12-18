@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Microsoft SQL Server 14.x or o
+ lder
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:microsoft-sql-server-14x-or-older@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221021
+DTEND;VALUE=DATE:20221022
+SUMMARY:Finance & Operations platform: Microsoft SQL Server 14.x or older
+DESCRIPTION:Deprecation. We're discontinuing support for Microsoft SQL Ser
+ ver 14.x and older versions in Finance and Operations (Dynamics 365)\, as
+  active support for 14.x ended in October 2022. Starting from 10.0.40 (PU
+  64)\, there may be SQL-related updates in FinOps that aren't compatible 
+ with older versions of MS SQL Server.\nhttps://learn.microsoft.com/en-us/
+ dynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-feature
+ s-platform-updates#microsoft-sql-server-14x-or-older
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#microsoft-sql-ser
+ ver-14x-or-older
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

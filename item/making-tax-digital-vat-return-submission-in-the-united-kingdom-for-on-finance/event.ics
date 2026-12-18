@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Making Tax Digital – VAT return submission in the 
+ United Kingdom for on-premises deployments
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:making-tax-digital--vat-return-submission-in-the-united-kingdo
+ m-for-on-premises-deployments@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250606
+DTEND;VALUE=DATE:20250607
+SUMMARY:Finance: Making Tax Digital – VAT return submission in the Unite
+ d Kingdom for on-premises deployments
+DESCRIPTION:Removal. To meet security requirements\, we're implementing mo
+ difications to the Dynamics 365 Finance direct system-to-system integrati
+ on with the HMRC web service for submitting VAT returns for companies reg
+ istered for VAT in the UK.\nhttps://learn.microsoft.com/en-us/dynamics365
+ /finance/get-started/removed-deprecated-features-finance#making-tax-digit
+ al--vat-return-submission-in-the-united-kingdom-for-on-premises-deploymen
+ ts
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#making-tax-digital--vat-return-submission
+ -in-the-united-kingdom-for-on-premises-deployments
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

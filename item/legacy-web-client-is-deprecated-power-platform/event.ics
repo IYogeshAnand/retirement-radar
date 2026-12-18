@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Legacy web client is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:legacy-web-client-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201204
+DTEND;VALUE=DATE:20201205
+SUMMARY:Power Platform: Legacy web client is deprecated
+DESCRIPTION:Deprecation. As of September 2019\, the legacy web client is d
+ eprecated. Customers must transition to Unified Interface before December
+  4\, 2020.\nhttps://learn.microsoft.com/en-us/power-platform/important-ch
+ anges-coming#legacy-web-client-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#legacy-web-client-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

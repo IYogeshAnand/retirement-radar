@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Personalization without saved 
+ views
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:personalization-without-saved-views@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Finance & Operations platform: Personalization without saved views
+DESCRIPTION:Month only (shown on the 1st). Change. The personalization sub
+ system was overhauled with the saved views feature\, so that it has bette
+ r performance and offers more capabilities.\nhttps://learn.microsoft.com/
+ en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-f
+ eatures-platform-updates#personalization-without-saved-views
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#personalization-w
+ ithout-saved-views
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

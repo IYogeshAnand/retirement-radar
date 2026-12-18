@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Rank optimization of insight cards
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:rank-optimization-of-insight-cards@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Sales: Rank optimization of insight cards
+DESCRIPTION:Removal. Effective October 1\, 2023\, the rank optimization fe
+ ature of insights cards is deprecated. Any ranking rules that you might h
+ ave set up are no longer available and won't apply to insight cards. To o
+ ptimize and prioritize the cards\, turn off those cards that aren't in us
+ e.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sale
+ s#rank-optimization-of-insight-cards
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #rank-optimization-of-insight-cards
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Internet Explorer 11 support for Dynamics 365 is de
+ precated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:internet-explorer-11-support-for-dynamics-365-is-deprecated@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:Commerce: Internet Explorer 11 support for Dynamics 365 is depreca
+ ted
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective December
+  2020\, Microsoft Internet Explorer 11 support for all Dynamics 365 produ
+ cts is deprecated\, and Internet Explorer 11 won't be supported after Aug
+ ust 2021.This impacts customers who use Dynamics 365 products that are de
+ signed to be used through an Internet Explorer 11 interface.\nhttps://lea
+ rn.microsoft.com/en-us/dynamics365/commerce/get-started/removed-deprecate
+ d-features-commerce#internet-explorer-11-support-for-dynamics-365-is-depr
+ ecated
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#internet-explorer-11-support-for-dynami
+ cs-365-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

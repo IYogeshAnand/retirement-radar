@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Office365 authentication type 
+ and OrganizationServiceProxy class for connecting to Dataverse
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-office365-authentication-type-and-organi
+ zationserviceproxy-class-for-connecting-to-dataverse@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Power Platform: Deprecation of Office365 authentication type and O
+ rganizationServiceProxy class for connecting to Dataverse
+DESCRIPTION:Month only (shown on the 1st). Retirement. Effective February 
+ 4\, 2020\, the WS-Trust authentication type that is used by custom client
+ s to connect to Dataverse is deprecated.\nhttps://learn.microsoft.com/en-
+ us/power-platform/important-changes-coming#deprecation-of-office365-authe
+ ntication-type-and-organizationserviceproxy-class-for-connecting-to-datav
+ erse
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-office365-authentication-type-and-organizationservicep
+ roxy-class-for-connecting-to-dataverse
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

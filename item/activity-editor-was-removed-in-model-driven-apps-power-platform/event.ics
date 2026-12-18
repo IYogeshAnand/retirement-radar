@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Activity Editor was removed in model-driven a
+ pps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:activity-editor-was-removed-in-model-driven-apps@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240201
+DTEND;VALUE=DATE:20240202
+SUMMARY:Power Platform: Activity Editor was removed in model-driven apps
+DESCRIPTION:Month only (shown on the 1st). Removal. As part of a service u
+ pdate designed to improve security within Power Apps\, we removed the dep
+ recated Activity Editor control\, and recommend the use of the rich text 
+ editor control. This change rolled out in January and February 2024.\nhtt
+ ps://learn.microsoft.com/en-us/power-platform/important-changes-coming#ac
+ tivity-editor-was-removed-in-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#activity-editor-was-removed-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

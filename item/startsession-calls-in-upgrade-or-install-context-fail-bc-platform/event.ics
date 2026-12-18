@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: StartSession calls in upgrade or
+  install context fail
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:startsession-calls-in-upgrade-or-install-context-fail@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Business Central - Platform: StartSession calls in upgrade or inst
+ all context fail
+DESCRIPTION:Month only (shown on the 1st). Removal. The following feature 
+ was removed with Business Central 2021 release wave 2.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecate
+ d-features-platform#startsession-calls-in-upgrade-or-install-context-fail
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#startsession-calls-in-upgrade-or-
+ install-context-fail
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

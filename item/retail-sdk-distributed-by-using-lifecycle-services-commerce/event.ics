@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Retail SDK distributed by using Lifecycle Services
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:retail-sdk-distributed-by-using-lifecycle-services@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Commerce: Retail SDK distributed by using Lifecycle Services
+DESCRIPTION:Month only (shown on the 1st). Removal. The Retail SDK ships i
+ n Lifecycle Services. The Lifecycle Services process takes a few hours to
+  finish\, and the process has to be repeated for every update. In the fut
+ ure\, Retail SDK reference packages\, libraries\, and samples are publish
+ ed in public repositories on GitHub.\nhttps://learn.microsoft.com/en-us/d
+ ynamics365/commerce/get-started/removed-deprecated-features-commerce#reta
+ il-sdk-distributed-by-using-lifecycle-services
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#retail-sdk-distributed-by-using-lifecyc
+ le-services
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

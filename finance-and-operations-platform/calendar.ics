@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance and operations apps platform retirements (Retirement 
+ Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:new-lifecycle-services-project-creation-frozen-for-new-cu
+ stomers@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Finance & Operations platform: New Lifecycle Services project crea
+ tion frozen for new customers
+DESCRIPTION:Change. Dynamics 365 Lifecycle Services is being replaced by t
+ he Microsoft Power Platform admin center as part of the unified admin str
+ ategy for Dynamics 365 Finance\, Dynamics 365 Supply Chain Management\, a
+ nd Dynamics 365 Project Operations.\nhttps://learn.microsoft.com/en-us/dy
+ namics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-
+ platform-updates#new-lifecycle-services-project-creation-frozen-for-new-c
+ ustomers
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#new-lifecycle-ser
+ vices-project-creation-frozen-for-new-customers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:follow-up-questions-in-the-copilot-sidecar-preview@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Finance & Operations platform: Follow-up questions in the Copilot 
+ sidecar (preview)
+DESCRIPTION:Month only (shown on the 1st). Removal. Microsoft has decided 
+ not to continue development on this preview feature.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-dep
+ recated-features-platform-updates#follow-up-questions-in-the-copilot-side
+ car-preview
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#follow-up-questio
+ ns-in-the-copilot-sidecar-preview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:export-to-azure-data-lake-deprecated-november-30-2026@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Finance & Operations platform: Export to Azure Data Lake deprecate
+ d November 30\, 2026
+DESCRIPTION:Retirement. Microsoft decided to stop developing this feature 
+ and replace it with Azure Synapse Link for Dataverse.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-de
+ precated-features-platform-updates#export-to-azure-data-lake-deprecated-n
+ ovember-30-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#export-to-azure-d
+ ata-lake-deprecated-november-30-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:the-data-integrator-templates-for-dynamics-365-field-serv
+ ice-will-no-longer-be-available-after-february-28-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Finance & Operations platform: The Data Integrator templates for D
+ ynamics 365 Field Service will no longer be available after February 28\,
+  2027
+DESCRIPTION:Deprecation. This functionality is scheduled to be replaced by
+  a simpler\, more integrated Field Service experience.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-d
+ eprecated-features-platform-updates#the-data-integrator-templates-for-dyn
+ amics-365-field-service-will-no-longer-be-available-after-february-28-202
+ 7
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-data-integrat
+ or-templates-for-dynamics-365-field-service-will-no-longer-be-available-a
+ fter-february-28-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:the-regression-suite-automation-tool-rsat-is-marked-for-d
+ eprecation-and-wont-be-supported-after-may-15-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Finance & Operations platform: The Regression Suite Automation Too
+ l (RSAT) is marked for deprecation and won't be supported after May 15\, 
+ 2027.
+DESCRIPTION:Deprecation. This functionality is no longer supported.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-start
+ ed/removed-deprecated-features-platform-updates#the-regression-suite-auto
+ mation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-after-ma
+ y-15-2027
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-regression-su
+ ite-automation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-
+ after-may-15-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: The Bank Data Conversion Service
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:the-bank-data-conversion-service@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191001
+DTEND;VALUE=DATE:20191002
+SUMMARY:Business Central - Base App: The Bank Data Conversion Service
+DESCRIPTION:Month only (shown on the 1st). Removal. You can use AMC's bank
+  data conversion service to convert bank data from an XML file that you e
+ xport from Business Central into a format that your bank can accept.\nhtt
+ ps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upg
+ rade/deprecated-features-w1#the-bank-data-conversion-service
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#the-bank-data-conversion-service
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

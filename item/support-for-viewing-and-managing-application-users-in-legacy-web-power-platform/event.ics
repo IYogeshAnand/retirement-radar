@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Support for viewing and managing application 
+ users in legacy web client is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:support-for-viewing-and-managing-application-users-in-l
+ egacy-web-client-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220201
+DTEND;VALUE=DATE:20220202
+SUMMARY:Power Platform: Support for viewing and managing application users
+  in legacy web client is deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective February
+  2022\, the list of "Application Users" won't be available under Advanced
+  Settings > Security > Users. You can use the Power Platform admin center
+  to view and manage application users. See Manage application users in th
+ e Power Platform admin center.\nhttps://learn.microsoft.com/en-us/power-p
+ latform/important-changes-coming#support-for-viewing-and-managing-applica
+ tion-users-in-legacy-web-client-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#support-for-viewing-and-managing-application-users-in-legacy-web-clie
+ nt-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

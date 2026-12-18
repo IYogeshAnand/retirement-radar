@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: WeChat\, SMS (Telesign)\, Telegram custom m
+ essaging\, and Kik custom messaging channels are deprecated and removed
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:wechat-sms-telesign-telegram-custom-messaging-and-kik
+ -custom-messaging-channels-are-deprecated-and-removed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:Customer Service: WeChat\, SMS (Telesign)\, Telegram custom messag
+ ing\, and Kik custom messaging channels are deprecated and removed
+DESCRIPTION:Removal. The following channels are deprecated and were remove
+ d in Omnichannel for Customer Service on October 8\, 2024:\nhttps://learn
+ .microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-s
+ ervice#wechat-sms-telesign-telegram-custom-messaging-and-kik-custom-messa
+ ging-channels-are-deprecated-and-removed
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#wechat-sms-telesign-telegram-custom-messaging-and-
+ kik-custom-messaging-channels-are-deprecated-and-removed
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

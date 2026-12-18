@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Google's Business Messages channel is depre
+ cated and removed
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:googles-business-messages-channel-is-deprecated-and-r
+ emoved@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Customer Service: Google's Business Messages channel is deprecated
+  and removed
+DESCRIPTION:Removal. The channel for Google's Business Messages in Omnicha
+ nnel for Customer Service is deprecated and removed. Google previously an
+ nounced that it would discontinue Business Messages on July 31\, 2024.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/customer-service/deprecation
+ s-customer-service#googles-business-messages-channel-is-deprecated-and-re
+ moved
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#googles-business-messages-channel-is-deprecated-an
+ d-removed
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

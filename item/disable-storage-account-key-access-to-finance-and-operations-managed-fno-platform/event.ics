@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Disable storage account key ac
+ cess to Finance and Operations managed storage accounts
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:disable-storage-account-key-access-to-finance-and-operati
+ ons-managed-storage-accounts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Finance & Operations platform: Disable storage account key access 
+ to Finance and Operations managed storage accounts
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Improve platform s
+ ecurity\, and disable storage account key access to finance and operation
+ s managed storage accounts.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platform
+ -updates#disable-storage-account-key-access-to-finance-and-operations-man
+ aged-storage-accounts
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#disable-storage-a
+ ccount-key-access-to-finance-and-operations-managed-storage-accounts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

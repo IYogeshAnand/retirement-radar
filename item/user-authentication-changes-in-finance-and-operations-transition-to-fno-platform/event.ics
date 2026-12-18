@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: User Authentication Changes in
+  Finance and Operations: Transition to Object ID and Tenant ID
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:user-authentication-changes-in-finance-and-operations-tra
+ nsition-to-object-id-and-tenant-id@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Finance & Operations platform: User Authentication Changes in Fina
+ nce and Operations: Transition to Object ID and Tenant ID
+DESCRIPTION:Deprecation. Finance and operations apps are transitioning to 
+ a more robust user identification method using Object ID and Tenant ID fr
+ om Microsoft Entra ID. We're continuing our efforts to modernize and stre
+ amline user authentication in finance and operations apps.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/remov
+ ed-deprecated-features-platform-updates#user-authentication-changes-in-fi
+ nance-and-operations-transition-to-object-id-and-tenant-id
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#user-authenticati
+ on-changes-in-finance-and-operations-transition-to-object-id-and-tenant-i
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "VAT 100" report for the United Kingdom in SSRS form
+ at
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:vat-100-report-for-the-united-kingdom-in-ssrs-format@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:Finance: "VAT 100" report for the United Kingdom in SSRS format
+DESCRIPTION:Deprecation. Replaced with new ER format - "VAT Declaration Ex
+ cel (UK)" format under "Tax declaration model."\nhttps://learn.microsoft.
+ com/en-us/dynamics365/finance/get-started/removed-deprecated-features-fin
+ ance#vat-100-report-for-the-united-kingdom-in-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#vat-100-report-for-the-united-kingdom-in-
+ ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

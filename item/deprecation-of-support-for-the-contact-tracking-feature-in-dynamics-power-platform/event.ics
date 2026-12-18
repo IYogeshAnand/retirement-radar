@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of support for the contact tracki
+ ng feature in Dynamics 365 App for Outlook
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-support-for-the-contact-tracking-feature
+ -in-dynamics-365-app-for-outlook@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Power Platform: Deprecation of support for the contact tracking fe
+ ature in Dynamics 365 App for Outlook
+DESCRIPTION:Deprecation. Starting October 1\, 2025\, the contact tracking 
+ feature in Dynamics 365 App for Outlook will reach end of support. This f
+ eature allowed users to track Outlook contacts directly in Dynamics 365 S
+ ales from the Outlook (classic) desktop application.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-sup
+ port-for-the-contact-tracking-feature-in-dynamics-365-app-for-outlook
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-support-for-the-contact-tracking-feature-in-dynamics-3
+ 65-app-for-outlook
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

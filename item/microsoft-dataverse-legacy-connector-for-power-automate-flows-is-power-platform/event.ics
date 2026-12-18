@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Microsoft Dataverse (legacy) connector for Po
+ wer Automate flows is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:microsoft-dataverse-legacy-connector-for-power-automate
+ -flows-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240101
+DTEND;VALUE=DATE:20240102
+SUMMARY:Power Platform: Microsoft Dataverse (legacy) connector for Power A
+ utomate flows is deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective October 
+ 2022\, the Microsoft Dataverse (legacy) connector (previously referred to
+  as the CDS 2.0 connector) is deprecated. The connector continues to work
+  in existing flows until a final date is announced. You have one year fro
+ m the date of announcement to move to the Microsoft Dataverse connector.\
+ nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comin
+ g#microsoft-dataverse-legacy-connector-for-power-automate-flows-is-deprec
+ ated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#microsoft-dataverse-legacy-connector-for-power-automate-flows-is-depr
+ ecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

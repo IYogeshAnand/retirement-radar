@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Peppol BIS 2.0 and Peppol BIS 2.
+ 1 are replaced by Peppol BIS 3.0
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-30@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Peppol BIS 2.0 and Peppol BIS 2.1 are
+  replaced by Peppol BIS 3.0
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Support for 
+ Peppol BIS 2.0 and Peppol BIS 2.1 is removed in 2027 release wave 1 (vers
+ ion 29.0) and replaced by the Peppol BIS 3.0 standard.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecate
+ d-features-w1#peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-
+ 30
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#peppol-bis-20-and-peppol-bis-21-are-rep
+ laced-by-peppol-bis-30
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

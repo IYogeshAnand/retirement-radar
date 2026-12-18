@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: List OData feed
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:list-odata-feed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: List OData feed
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting June 2022\, u
+ sing OData feeds to interact with data via RESTful web services will be d
+ eprecated. We recommend that you migrate to the Power Pages Web API.\nhtt
+ ps://learn.microsoft.com/en-us/power-pages/important-changes-deprecations
+ #list-odata-feed
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#list-odata-feed
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

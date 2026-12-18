@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Esterometro formats in Italy: Customers invoices (IT
+ )\, Vendor invoices (IT)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:esterometro-formats-in-italy-customers-invoices-it-vendor-invo
+ ices-it@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Finance: Esterometro formats in Italy: Customers invoices (IT)\, V
+ endor invoices (IT)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#esterometro-formats-in-italy-customers-invoices-it-vendor-invoi
+ ces-it
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#esterometro-formats-in-italy-customers-in
+ voices-it-vendor-invoices-it
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

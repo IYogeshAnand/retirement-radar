@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Customer Service workspace legacy layout is
+  deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:customer-service-workspace-legacy-layout-is-deprecate
+ d@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Customer Service: Customer Service workspace legacy layout is depr
+ ecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. The Customer Servi
+ ce workspace legacy layout is deprecated as of April 2023\, and is no lon
+ ger supported as of October 2023. Learn more in Deprecated Customer Servi
+ ce workspace layout.\nhttps://learn.microsoft.com/en-us/dynamics365/custo
+ mer-service/deprecations-customer-service#customer-service-workspace-lega
+ cy-layout-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#customer-service-workspace-legacy-layout-is-deprec
+ ated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

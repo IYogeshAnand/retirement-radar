@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of support for personal Microsoft
+  service accounts in Power Automate
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-support-for-personal-microsoft-service-a
+ ccounts-in-power-automate@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:Power Platform: Deprecation of support for personal Microsoft serv
+ ice accounts in Power Automate
+DESCRIPTION:Removal. Starting May 27\, 2025\, support for personal Microso
+ ft service accounts will be deprecated in Power Automate. This deprecatio
+ n will end July 26\, 2025. To continue using Power Automate\, users must 
+ perform the procedure in the Replacement feature section before deprecati
+ on ends.\nhttps://learn.microsoft.com/en-us/power-platform/important-chan
+ ges-coming#deprecation-of-support-for-personal-microsoft-service-accounts
+ -in-power-automate
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-support-for-personal-microsoft-service-accounts-in-pow
+ er-automate
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

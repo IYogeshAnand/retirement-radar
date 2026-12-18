@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Model-driven app controls deprecation
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:model-driven-app-controls-deprecation@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Power Platform: Model-driven app controls deprecation
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective January 
+ 2023\, the following controls for model-driven apps are deprecated: autoc
+ omplete\, input mask\, multimedia player\, number input\, and star rating
+ .\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#model-driven-app-controls-deprecation
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#model-driven-app-controls-deprecation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

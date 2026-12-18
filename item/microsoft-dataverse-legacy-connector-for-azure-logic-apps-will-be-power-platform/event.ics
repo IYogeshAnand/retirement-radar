@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Microsoft Dataverse (legacy) connector for Az
+ ure Logic Apps will be deprecated and replaced with another connector
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:microsoft-dataverse-legacy-connector-for-azure-logic-ap
+ ps-will-be-deprecated-and-replaced-with-another-connector@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:Power Platform: Microsoft Dataverse (legacy) connector for Azure L
+ ogic Apps will be deprecated and replaced with another connector
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective October 
+ 2022\, the Microsoft Dataverse (legacy) connector (also referred to as th
+ e CDS 2.0 connector) was deprecated. This connector was used to connect t
+ o Dataverse for use in multiple clients and components.\nhttps://learn.mi
+ crosoft.com/en-us/power-platform/important-changes-coming#microsoft-datav
+ erse-legacy-connector-for-azure-logic-apps-will-be-deprecated-and-replace
+ d-with-another-connector
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#microsoft-dataverse-legacy-connector-for-azure-logic-apps-will-be-dep
+ recated-and-replaced-with-another-connector
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

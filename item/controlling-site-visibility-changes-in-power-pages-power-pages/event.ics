@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Controlling site visibility changes in Power Pag
+ es
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:controlling-site-visibility-changes-in-power-pages@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Power Pages: Controlling site visibility changes in Power Pages
+DESCRIPTION:Change. Starting October 2022 with website version 9.4.9.xx\, 
+ any new site created in Power Pages or Power Apps portals will be private
+  by default. Only makers or people in the organization granted permission
+  by makers will have website access\, making Power Pages sites secure.\nh
+ ttps://learn.microsoft.com/en-us/power-pages/important-changes-deprecatio
+ ns#controlling-site-visibility-changes-in-power-pages
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#controlling-site-visibility-changes-in-power-pages
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

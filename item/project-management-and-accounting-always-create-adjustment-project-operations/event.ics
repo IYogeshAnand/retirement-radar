@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Operations: Project management and accounting "Always
+  create adjustment transaction" parameter
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:project-operations:project-management-and-accounting-always-create-adj
+ ustment-transaction-parameter@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:Project Operations: Project management and accounting "Always crea
+ te adjustment transaction" parameter
+DESCRIPTION:Month only (shown on the 1st). Removal. Adjustment transaction
+ s are required for audit purposes. After deprecation\, this parameter is 
+ hidden. The system always creates adjustment transactions\, just as it cu
+ rrently does when the parameter is set to Yes.\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/project-operations/whats-new/removed-depreciated-fea
+ tures-project#project-management-and-accounting-always-create-adjustment-
+ transaction-parameter
+URL:https://learn.microsoft.com/en-us/dynamics365/project-operations/whats
+ -new/removed-depreciated-features-project#project-management-and-accounti
+ ng-always-create-adjustment-transaction-parameter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Supply Chain Management- Warehousing
+  (the warehouse app)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:wma@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Supply Chain Management: Supply Chain Management- Warehousing (the
+  warehouse app)
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 2021\,
+  Supply Chain Management – Warehousing (the warehouse app) is deprecate
+ d and won't be supported after April 2022. It's now replaced by the Wareh
+ ouse Management mobile app\, which was released with version 10.0.17 of S
+ upply Chain Management.\nhttps://learn.microsoft.com/en-us/dynamics365/su
+ pply-chain/get-started/removed-deprecated-features-scm-updates#wma
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#wma
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

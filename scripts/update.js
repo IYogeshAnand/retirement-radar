@@ -1,6 +1,7 @@
 // Reads every Microsoft Learn deprecation page in sources.json, writes data.json, then builds the pages and feed.
 // Run: node scripts/update.js            (fetches the live pages)
 //      node scripts/update.js --from dir (reads saved HTML files dir/<key>.html instead, for testing)
+//      node scripts/update.js --offline  (re-processes the saved data.json, no network)
 const fs = require("fs");
 const path = require("path");
 const { JSDOM } = require("jsdom");
@@ -38,11 +39,14 @@ function learnUpdated(html) {
 async function main() {
   const old = fs.existsSync(DATA) ? JSON.parse(fs.readFileSync(DATA, "utf8")) : { items: [], sources: [] };
   const firstSeen = new Map(old.items.map(x => [x.id, x.n]));
+  const before = new Map(old.items.map(x => [x.id, x]));
   const today = new Date().toISOString().slice(0, 10);
   const items = [];
   const status = [];
 
-  for (const src of sources) {
+  const offline = process.argv.includes("--offline"); // rebuild from the saved data.json without fetching (for testing)
+  if (offline) { items.push(...old.items); status.push(...old.sources); }
+  for (const src of offline ? [] : sources) {
     try {
       const html = await getHtml(src);
       const doc = new JSDOM(html).window.document;
@@ -66,6 +70,28 @@ async function main() {
   // Same id twice on one page (rare): keep the first.
   const seen = new Set();
   const unique = items.filter(x => (seen.has(x.id) ? false : seen.add(x.id)));
+
+  // Date-change tracking: keep each item's history and record today's change if Microsoft moved the date.
+  for (const x of unique) {
+    const prev = before.get(x.id);
+    const h = prev && prev.h ? prev.h.slice() : [];
+    if (prev && prev !== x && (prev.d || null) !== (x.d || null)) h.push({ f: prev.d || null, t: x.d || null, on: today });
+    if (h.length) x.h = h;
+  }
+
+  // Short, stable web address for each item's own page (item/<l>/).
+  const taken = new Map(old.items.filter(x => x.l).map(x => [x.id, x.l]));
+  const used = new Set();
+  for (const x of unique) {
+    let l = taken.get(x.id);
+    if (!l || used.has(l)) {
+      const words = x.t.toLowerCase().replace(/&/g, " and ").normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      const base = (words.length > 70 ? words.slice(0, 70).replace(/-[^-]*$/, "") : words || "item") + "-" + x.id.split(":")[0];
+      l = base; let i = 2;
+      while (used.has(l)) l = base + "-" + i++;
+    }
+    used.add(l); x.l = l;
+  }
 
   const changed = JSON.stringify(unique) !== JSON.stringify(old.items) || JSON.stringify(status) !== JSON.stringify(old.sources);
   const out = { updated: changed ? today : old.updated || today, checked: today, sources: status, items: unique };

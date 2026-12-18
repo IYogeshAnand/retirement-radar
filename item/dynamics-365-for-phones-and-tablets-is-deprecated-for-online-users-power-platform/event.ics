@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 for phones and tablets is deprec
+ ated for online users and replaced by Power Apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365-for-phones-and-tablets-is-deprecated-for-o
+ nline-users-and-replaced-by-power-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Power Platform: Dynamics 365 for phones and tablets is deprecated 
+ for online users and replaced by Power Apps
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective April 20
+ 24\, Dynamics 365 for phones and tablets (iOS and Android) are deprecated
+  for online users. Online users must migrate to the Power Apps mobile app
+ . The Power Apps mobile app provides updated capabilities\, a modern user
+  experience\, and fast load times.\nhttps://learn.microsoft.com/en-us/pow
+ er-platform/important-changes-coming#dynamics-365-for-phones-and-tablets-
+ is-deprecated-for-online-users-and-replaced-by-power-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365-for-phones-and-tablets-is-deprecated-for-online-users-an
+ d-replaced-by-power-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

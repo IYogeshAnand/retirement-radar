@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Use of built-in Supply Chain Managem
+ ent master planning engine for manufacturing scenarios
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:use-of-built-in-supply-chain-management-master-planning-e
+ ngine-for-manufacturing-scenarios@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:Supply Chain Management: Use of built-in Supply Chain Management m
+ aster planning engine for manufacturing scenarios
+DESCRIPTION:Month only (shown on the 1st). Removal. To enhance performance
+  and minimize the SQL database load during master planning runs\, the bui
+ lt-in Supply Chain Management master planning engine is being replaced by
+  Planning Optimization. Planning Optimization allows for fast planning ru
+ ns that can be performed even during office hours.\nhttps://learn.microso
+ ft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-feat
+ ures-scm-updates#use-of-built-in-supply-chain-management-master-planning-
+ engine-for-manufacturing-scenarios
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#use-of-built-in-supply-chain-man
+ agement-master-planning-engine-for-manufacturing-scenarios
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

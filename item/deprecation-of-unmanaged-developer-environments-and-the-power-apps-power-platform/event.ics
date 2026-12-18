@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of unmanaged developer environmen
+ ts and the Power Apps Developer Plan
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-unmanaged-developer-environments-and-the
+ -power-apps-developer-plan@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Power Platform: Deprecation of unmanaged developer environments an
+ d the Power Apps Developer Plan
+DESCRIPTION:Deprecation. Unmanaged developer environments are deprecated. 
+ This deprecation includes the developer environments that Power Platform 
+ creates when you sign up for the free Power Apps Developer Plan. The depr
+ ecation happens in three phases. You can't create new unmanaged developer
+  environments starting November 15\, 2026.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-unmanaged-dev
+ eloper-environments-and-the-power-apps-developer-plan
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-unmanaged-developer-environments-and-the-power-apps-de
+ veloper-plan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

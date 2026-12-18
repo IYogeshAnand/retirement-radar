@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Service-based authentication methods
+  for the Warehouse Management mobile app
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:service-based-authentication-methods-for-the-warehouse-ma
+ nagement-mobile-app@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240715
+DTEND;VALUE=DATE:20240716
+SUMMARY:Supply Chain Management: Service-based authentication methods for 
+ the Warehouse Management mobile app
+DESCRIPTION:Removal. Support for service-based authentication methods (cer
+ tificate and shared secret) is being removed to improve security.\nhttps:
+ //learn.microsoft.com/en-us/dynamics365/supply-chain/get-started/removed-
+ deprecated-features-scm-updates#service-based-authentication-methods-for-
+ the-warehouse-management-mobile-app
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#service-based-authentication-met
+ hods-for-the-warehouse-management-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

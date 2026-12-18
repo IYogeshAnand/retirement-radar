@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service reports and feature
+ s - September 3\, 2024
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-reports-and-features---septem
+ ber-3-2024@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241101
+DTEND;VALUE=DATE:20241102
+SUMMARY:Field Service: Dynamics 365 Field Service reports and features - S
+ eptember 3\, 2024
+DESCRIPTION:Month only (shown on the 1st). Removal. The following Dynamics
+  365 Field Service reports and features are no longer available after Nov
+ ember 2024.\nhttps://learn.microsoft.com/en-us/dynamics365/field-service/
+ deprecations-field-service#dynamics-365-field-service-reports-and-feature
+ s---september-3-2024
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-reports-and-features---septem
+ ber-3-2024
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Automatic record creation rules in web clie
+ nt are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:automatic-record-creation-rules-in-web-client-are-dep
+ recated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:Customer Service: Automatic record creation rules in web client ar
+ e deprecated
+DESCRIPTION:Deprecation. Effective October 01\, 2020\, the automatic recor
+ d creation and update rules are deprecated in the web client. We recommen
+ d that you migrate your automatic record creation rules that were created
+  in the web client to the new Unified Interface experience.\nhttps://lear
+ n.microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-
+ service#automatic-record-creation-rules-in-web-client-are-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#automatic-record-creation-rules-in-web-client-are-
+ deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

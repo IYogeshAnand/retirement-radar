@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Support for PowerShell 5.0 (remo
+ ved)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:support-for-powershell-50-removed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Platform: Support for PowerShell 5.0 (removed)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: As part of o
+ ur move to .NET Core\, we've converted the following Business Central adm
+ inistration modules from PowerShell 5 to PowerShell 7: Microsoft.Dynamics
+ .Nav.Management.dll\, Microsoft.Dynamics.Nav.Apps.Management.dll\, and Mi
+ crosoft.Dynamics.Nav.Apps.Tools.dll.\nhttps://learn.microsoft.com/en-us/d
+ ynamics365/business-central/dev-itpro/upgrade/deprecated-features-platfor
+ m#support-for-powershell-50-removed
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#support-for-powershell-50-removed
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

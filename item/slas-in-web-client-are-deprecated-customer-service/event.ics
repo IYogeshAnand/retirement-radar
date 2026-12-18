@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: SLAs in web client are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:slas-in-web-client-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:Customer Service: SLAs in web client are deprecated
+DESCRIPTION:Deprecation. Effective October 1\, 2020\, the service-level ag
+ reements (SLAs) are deprecated in the web client. We recommend that you m
+ igrate your SLAs that were created in the web client to the new Unified I
+ nterface experience. Learn more about migrating items in Migrate automati
+ c record creation rules and service-level agreements.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/customer-service/deprecations-customer-servic
+ e#slas-in-web-client-are-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#slas-in-web-client-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

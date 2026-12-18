@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Set seller availability using Outlook calendar
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:set-seller-availability-using-outlook-calendar@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Sales: Set seller availability using Outlook calendar
+DESCRIPTION:Deprecation. Effective April 1\, 2024\, the feature allowing c
+ onfiguration of seller availability through the Outlook calendar in work 
+ assignments is deprecated. This deprecation helps enhance the safety and 
+ security of your organization's data.\nhttps://learn.microsoft.com/en-us/
+ dynamics365/sales/deprecations-sales#set-seller-availability-using-outloo
+ k-calendar
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #set-seller-availability-using-outlook-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

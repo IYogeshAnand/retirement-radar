@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Train with examples to transfo
+ rm examples to Power Fx formulas
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-train-with-examples-to-transform-example
+ s-to-power-fx-formulas@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:Power Platform: Deprecation of Train with examples to transform ex
+ amples to Power Fx formulas
+DESCRIPTION:Deprecation. Effective February 19\, 2025\, the Train with exa
+ mples feature to transform examples to Power Fx formulas is deprecated an
+ d no longer supported. We recommend using Transform natural language to P
+ ower Fx formulas.\nhttps://learn.microsoft.com/en-us/power-platform/impor
+ tant-changes-coming#deprecation-of-train-with-examples-to-transform-examp
+ les-to-power-fx-formulas
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-train-with-examples-to-transform-examples-to-power-fx-
+ formulas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

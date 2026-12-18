@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Document suggestions for all entities except 
+ case are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:document-suggestions-for-all-entities-except-case-are-d
+ eprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201020
+DTEND;VALUE=DATE:20201021
+SUMMARY:Power Platform: Document suggestions for all entities except case 
+ are deprecated
+DESCRIPTION:Deprecation. Effective October 20\, 2020\, the document sugges
+ tions feature has been deprecated for all entities\, except the case enti
+ ty. The case entity is available with Dynamics 365 Customer Service. More
+  information: Enable document suggestions to recommend related documents\
+ nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comin
+ g#document-suggestions-for-all-entities-except-case-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#document-suggestions-for-all-entities-except-case-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

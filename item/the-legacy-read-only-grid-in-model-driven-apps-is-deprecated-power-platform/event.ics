@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: The legacy read-only grid in model-driven app
+ s is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:the-legacy-read-only-grid-in-model-driven-apps-is-depre
+ cated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Power Platform: The legacy read-only grid in model-driven apps is 
+ deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. The legacy read-on
+ ly grid control was deprecated in model-driven apps with the April 2022 r
+ elease. This control is being replaced by the Power Apps read-only grid\,
+  which became the default read-only grid experience for all model-driven 
+ app environments with the April 2022 release.\nhttps://learn.microsoft.co
+ m/en-us/power-platform/important-changes-coming#the-legacy-read-only-grid
+ -in-model-driven-apps-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#the-legacy-read-only-grid-in-model-driven-apps-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

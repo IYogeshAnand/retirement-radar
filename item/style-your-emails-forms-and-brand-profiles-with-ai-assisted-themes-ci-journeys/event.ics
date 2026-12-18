@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Journeys: Style your emails\, forms\, and
+  brand profiles with AI-assisted themes
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-journeys:style-your-emails-forms-and-brand-profiles-with-ai-assiste
+ d-themes@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+SUMMARY:Customer Insights - Journeys: Style your emails\, forms\, and bran
+ d profiles with AI-assisted themes
+DESCRIPTION:Month only (shown on the 1st). Removal. Features in public pre
+ view are continuously being evaluated based on the balance between custom
+ er value and cost of maintaining the service.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/customer-insights/journeys/removed-deprecated-feature
+ s#style-your-emails-forms-and-brand-profiles-with-ai-assisted-themes
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/journe
+ ys/removed-deprecated-features#style-your-emails-forms-and-brand-profiles
+ -with-ai-assisted-themes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

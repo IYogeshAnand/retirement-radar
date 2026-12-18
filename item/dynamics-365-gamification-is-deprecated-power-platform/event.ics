@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 - Gamification is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365---gamification-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Power Platform: Dynamics 365 - Gamification is deprecated
+DESCRIPTION:Deprecation. Effective April 1\, 2021\, Dynamics 365 – Gamif
+ ication is deprecated. Until September 30\, 2021\, Microsoft provided lim
+ ited support for this solution. From October 1\, 2021\, the Dynamics 365 
+ – Gamification solution won't be functional.\nhttps://learn.microsoft.c
+ om/en-us/power-platform/important-changes-coming#dynamics-365---gamificat
+ ion-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365---gamification-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

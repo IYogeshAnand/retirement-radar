@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Editable Grid and Power Apps R
+ ead-Only Grid controls
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-editable-grid-and-power-apps-read-only-g
+ rid-controls@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Power Platform: Deprecation of Editable Grid and Power Apps Read-O
+ nly Grid controls
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective March 20
+ 26\, the Editable Grid control and the Power Apps Read-Only Grid control 
+ are deprecated in model-driven apps. These controls will continue to func
+ tion until further notice\, after which they are no longer supported. The
+ se controls will receive critical security fixes only and no new features
+ .\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

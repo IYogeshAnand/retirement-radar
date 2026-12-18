@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Human Resources: New LCS project creation in Human resources 
+ (stand-alone)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:human-resources:new-lcs-project-creation-in-human-resources-stand-alon
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220701
+DTEND;VALUE=DATE:20220702
+SUMMARY:Human Resources: New LCS project creation in Human resources (stan
+ d-alone)
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Replaced with proj
+ ect creation on the finance and operations infrastructure. To learn more 
+ about the infrastructure merge\, see Dynamics 365 Human resource infrastr
+ ucture merge FAQ.\nhttps://learn.microsoft.com/en-us/dynamics365/human-re
+ sources/get-started/removed-deprecated-features-hr#new-lcs-project-creati
+ on-in-human-resources-stand-alone
+URL:https://learn.microsoft.com/en-us/dynamics365/human-resources/get-star
+ ted/removed-deprecated-features-hr#new-lcs-project-creation-in-human-reso
+ urces-stand-alone
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

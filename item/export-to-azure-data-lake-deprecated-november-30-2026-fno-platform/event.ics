@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Export to Azure Data Lake depr
+ ecated November 30\, 2026
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:export-to-azure-data-lake-deprecated-november-30-2026@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Finance & Operations platform: Export to Azure Data Lake deprecate
+ d November 30\, 2026
+DESCRIPTION:Retirement. Microsoft decided to stop developing this feature 
+ and replace it with Azure Synapse Link for Dataverse.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-de
+ precated-features-platform-updates#export-to-azure-data-lake-deprecated-n
+ ovember-30-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#export-to-azure-d
+ ata-lake-deprecated-november-30-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

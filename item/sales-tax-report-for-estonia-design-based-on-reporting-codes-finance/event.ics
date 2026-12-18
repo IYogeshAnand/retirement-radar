@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Sales tax report for Estonia (design based on report
+ ing codes)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-estonia-design-based-on-reporting-codes@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Finance: Sales tax report for Estonia (design based on reporting c
+ odes)
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT declaration for Estonia.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/finance/get-started/removed-deprecated-features-finance#
+ sales-tax-report-for-estonia-design-based-on-reporting-codes
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-estonia-design-based
+ -on-reporting-codes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

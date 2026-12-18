@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Automatic record creation rules and SLA items
+  in web client are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:automatic-record-creation-rules-and-sla-items-in-web-cl
+ ient-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:Power Platform: Automatic record creation rules and SLA items in w
+ eb client are deprecated
+DESCRIPTION:Deprecation. Effective October 1\, 2020\, the automatic record
+  creation and update rules and service-level agreements (SLAs) have been 
+ deprecated in the web client. For more information\, go to Deprecations i
+ n Customer Service.\nhttps://learn.microsoft.com/en-us/power-platform/imp
+ ortant-changes-coming#automatic-record-creation-rules-and-sla-items-in-we
+ b-client-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#automatic-record-creation-rules-and-sla-items-in-web-client-are-depre
+ cated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

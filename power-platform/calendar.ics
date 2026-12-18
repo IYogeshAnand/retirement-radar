@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-copilot-chat-in-model-driven-apps@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Power Platform: Deprecation of Copilot chat in model-driven apps
+DESCRIPTION:Month only (shown on the 1st). Retirement. Starting January 20
+ 26\, Copilot chat in model-driven apps in environments not enabled for Dy
+ namics 365 apps will be deprecated. This feature was available as a previ
+ ew feature in Power Apps.\nhttps://learn.microsoft.com/en-us/power-platfo
+ rm/important-changes-coming#deprecation-of-copilot-chat-in-model-driven-a
+ pps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-copilot-chat-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-bring-your-own-key-byok-dataverse-servic
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Power Platform: Deprecation of bring-your-own-key (BYOK) Dataverse
+  service
+DESCRIPTION:Removal. Starting January 6\, 2026\, we'll discontinue support
+  for the bring-your-own-key (BYOK) feature. Customers are encouraged to t
+ ransition to customer-managed keys (CMK)\, an enhanced solution that offe
+ rs improved functionality\, broader support for data sources\, and better
+  performance.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-bring-your-own-key-byok-dataverse-service
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-bring-your-own-key-byok-dataverse-service
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-editable-grid-and-power-apps-read-only-g
+ rid-controls@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Power Platform: Deprecation of Editable Grid and Power Apps Read-O
+ nly Grid controls
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective March 20
+ 26\, the Editable Grid control and the Power Apps Read-Only Grid control 
+ are deprecated in model-driven apps. These controls will continue to func
+ tion until further notice\, after which they are no longer supported. The
+ se controls will receive critical security fixes only and no new features
+ .\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-test-engine@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of Test Engine
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 2026\,
+  Test Engine is deprecated. The documentation and GitHub repository are n
+ o longer maintained by Microsoft and will be removed in a future release.
+ \nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comi
+ ng#deprecation-of-test-engine
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-test-engine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-classic-look-for-model-driven-apps@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of the classic look for model-driven a
+ pps
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in April 2026
+ \, makers will no longer be able to switch to the classic look in model-d
+ riven apps. This timing applies to all release channels\, including the s
+ emi-annual channel. All apps will use the modern\, refreshed look by defa
+ ult.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-the-classic-look-for-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-classic-look-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:removal-of-before-and-after-field-change-values-in-audi
+ t-events-sent-to-microsoft-purview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Power Platform: Removal of before-and-after field change values in
+  audit events sent to Microsoft Purview
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in May 2026\,
+  Dataverse will no longer include before-and-after field change values in
+  the audit events that are sent to Microsoft Purview. Audit events will c
+ ontinue to flow to Purview\; however\, the detailed field-level value cha
+ nges will be excluded.\nhttps://learn.microsoft.com/en-us/power-platform/
+ important-changes-coming#removal-of-before-and-after-field-change-values-
+ in-audit-events-sent-to-microsoft-purview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#removal-of-before-and-after-field-change-values-in-audit-events-sent-
+ to-microsoft-purview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-power-automate-export-from-microsoft-vis
+ io@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Power Platform: Deprecation of Power Automate export from Microsof
+ t Visio
+DESCRIPTION:Removal. Effective July 14\, 2026\, the Power Automate integra
+ tion in the Visio desktop app is deprecated. This feature allowed users t
+ o export BPMN (Business Process Model and Notation) diagrams from Visio a
+ s cloud flows in Power Automate.\nhttps://learn.microsoft.com/en-us/power
+ -platform/important-changes-coming#deprecation-of-power-automate-export-f
+ rom-microsoft-visio
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-power-automate-export-from-microsoft-visio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-power-automate-mobile-app@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Power Platform: Deprecation of the Power Automate mobile app
+DESCRIPTION:Removal. Effective August 31\, 2026\, the Power Automate mobil
+ e app for iOS and Android is deprecated. Microsoft removes the app from t
+ he Apple App Store and Google Play Store and it no longer receives update
+ s or support.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-the-power-automate-mobile-app
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-power-automate-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-help-chatbot-in-power-automate-maker-por
+ tal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Power Platform: Deprecation of help chatbot in Power Automate make
+ r portal
+DESCRIPTION:Removal. Effective September 9\, 2026\, Microsoft is removing 
+ the Power Virtual Agents (PVA) help chatbot in the Power Automate maker p
+ ortal from all pages. This chatbot appears in the lower-left corner. Make
+ rs can use it to ask questions about Power Automate.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-hel
+ p-chatbot-in-power-automate-maker-portal
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-help-chatbot-in-power-automate-maker-portal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:retirement-of-copilot-in-the-designer-for-cloud-flows-a
+ nd-agent-flows@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Copilot in the designer for cloud fl
+ ows and agent flows
+DESCRIPTION:Retirement. On November 30\, 2026\, Microsoft retires Copilot 
+ in the designer for all customers in cloud flows and agent flows. This fe
+ ature is the Copilot pane in the flow designer. It lets makers build and 
+ edit flows by chatting\, ask questions about a flow\, get help writing ex
+ pressions\, and troubleshoot errors.\nhttps://learn.microsoft.com/en-us/p
+ ower-platform/important-changes-coming#retirement-of-copilot-in-the-desig
+ ner-for-cloud-flows-and-agent-flows
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:retirement-of-describe-it-to-design-it-in-power-automat
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Describe it to design it in Power Au
+ tomate
+DESCRIPTION:Retirement. On November 30\, 2026\, Describe it to design it i
+ n Power Automate retires for all customers. This option lets makers creat
+ e a cloud flow by describing what they want to automate.\nhttps://learn.m
+ icrosoft.com/en-us/power-platform/important-changes-coming#retirement-of-
+ describe-it-to-design-it-in-power-automate
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-describe-it-to-design-it-in-power-automate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-ai-generated-descriptions-for-model-driv
+ en-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of AI-generated descriptions for model
+ -driven apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, the Create description
+ s using AI AI-generated descriptions for model-driven apps option won't b
+ e available.\nhttps://learn.microsoft.com/en-us/power-platform/important-
+ changes-coming#deprecation-of-ai-generated-descriptions-for-model-driven-
+ apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-ai-generated-descriptions-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-ai-generated-descriptions-for-canvas-app
+ s@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of AI-generated descriptions for canva
+ s apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, the Create description
+ s using AI option for AI-generated descriptions for canvas apps won't be 
+ available.\nhttps://learn.microsoft.com/en-us/power-platform/important-ch
+ anges-coming#deprecation-of-ai-generated-descriptions-for-canvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-ai-generated-descriptions-for-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-copresence-in-power-apps-plans@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of copresence in Power Apps plans
+DESCRIPTION:Deprecation. After November 30\, 2026\, copresence in Power Ap
+ ps plans won't be available.\nhttps://learn.microsoft.com/en-us/power-pla
+ tform/important-changes-coming#deprecation-of-copresence-in-power-apps-pl
+ ans
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-copresence-in-power-apps-plans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-record-level-copresence-in-model-driven-
+ apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of record-level copresence in model-dr
+ iven apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, record-level copresenc
+ e in model-driven apps won't be available.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-record-level-
+ copresence-in-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-record-level-copresence-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-data-export-preview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Power Platform: Deprecation of data export (preview)
+DESCRIPTION:Retirement. Data export (preview) in the Power Platform admin 
+ center is deprecated and will be retired in phases. After December 1\, 20
+ 26\, inventory data export won't be available. Usage and environment data
+  exports aren't affected by this change and continue to run as they do to
+ day.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-data-export-preview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-data-export-preview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-formula-generation-and-power-apps-ideas-
+ in-canvas-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Power Platform: Deprecation of formula generation and Power Apps I
+ deas in canvas apps
+DESCRIPTION:Deprecation. After December 11\, 2026\, Power Apps Ideas\, Cre
+ ate a formula\, and formula generation from code comments won't be availa
+ ble. The Explain this formula and Explain this selection experiences aren
+ 't affected.\nhttps://learn.microsoft.com/en-us/power-platform/important-
+ changes-coming#deprecation-of-formula-generation-and-power-apps-ideas-in-
+ canvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-formula-generation-and-power-apps-ideas-in-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-proactive-control-rename-in-canvas-apps@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Power Platform: Deprecation of proactive control rename in canvas 
+ apps
+DESCRIPTION:Deprecation. After December 11\, 2026\, Rename controls with C
+ opilot won't be available.\nhttps://learn.microsoft.com/en-us/power-platf
+ orm/important-changes-coming#deprecation-of-proactive-control-rename-in-c
+ anvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-proactive-control-rename-in-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-cross-environment-comment-import-and-exp
+ ort@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Power Platform: Deprecation of cross-environment comment import an
+ d export
+DESCRIPTION:Removal. After January 11\, 2027\, the dedicated action for im
+ porting and exporting comments between environments in Power Platform com
+ ponent designers\, including the model-driven app designer\, won't be ava
+ ilable.\nhttps://learn.microsoft.com/en-us/power-platform/important-chang
+ es-coming#deprecation-of-cross-environment-comment-import-and-export
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-cross-environment-comment-import-and-export
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-unmanaged-developer-environments-and-the
+ -power-apps-developer-plan@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Power Platform: Deprecation of unmanaged developer environments an
+ d the Power Apps Developer Plan
+DESCRIPTION:Deprecation. Unmanaged developer environments are deprecated. 
+ This deprecation includes the developer environments that Power Platform 
+ creates when you sign up for the free Power Apps Developer Plan. The depr
+ ecation happens in three phases. You can't create new unmanaged developer
+  environments starting November 15\, 2026.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-unmanaged-dev
+ eloper-environments-and-the-power-apps-developer-plan
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-unmanaged-developer-environments-and-the-power-apps-de
+ veloper-plan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-microsoft-dataverse-for-teams-environmen
+ ts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Power Platform: Deprecation of Microsoft Dataverse for Teams envir
+ onments
+DESCRIPTION:Deprecation. Microsoft Dataverse for Teams environments are de
+ precated. The deprecation process happens in three phases. You can't crea
+ te new Dataverse for Teams environments starting November 15\, 2026. Exis
+ ting Dataverse for Teams environments that aren't upgraded to Dataverse a
+ re marked as suspended starting September 15\, 2027.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-mic
+ rosoft-dataverse-for-teams-environments
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-microsoft-dataverse-for-teams-environments
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

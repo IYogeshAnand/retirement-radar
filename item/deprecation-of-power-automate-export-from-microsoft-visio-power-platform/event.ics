@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Power Automate export from Mic
+ rosoft Visio
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-power-automate-export-from-microsoft-vis
+ io@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Power Platform: Deprecation of Power Automate export from Microsof
+ t Visio
+DESCRIPTION:Removal. Effective July 14\, 2026\, the Power Automate integra
+ tion in the Visio desktop app is deprecated. This feature allowed users t
+ o export BPMN (Business Process Model and Notation) diagrams from Visio a
+ s cloud flows in Power Automate.\nhttps://learn.microsoft.com/en-us/power
+ -platform/important-changes-coming#deprecation-of-power-automate-export-f
+ rom-microsoft-visio
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-power-automate-export-from-microsoft-visio
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

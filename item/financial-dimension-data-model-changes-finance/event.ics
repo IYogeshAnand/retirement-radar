@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Financial Dimension data model changes
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:financial-dimension-data-model-changes@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241227
+DTEND;VALUE=DATE:20241228
+SUMMARY:Finance: Financial Dimension data model changes
+DESCRIPTION:Removal. Replaced 22 existing fields that start with SystemGen
+ erated* with three new fields in the DimensionAttributeValueCombination t
+ able and DimensionAttributeValueSet table.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/finance/get-started/removed-deprecated-features-finance#
+ financial-dimension-data-model-changes
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#financial-dimension-data-model-changes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

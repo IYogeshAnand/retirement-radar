@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Exchange-based cards
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:exchange-based-cards@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Sales: Exchange-based cards
+DESCRIPTION:Removal. Effective October 1\, 2023\, the following Exchange-b
+ ased cards are deprecated and no longer available in Dynamics 365 Sales:\
+ nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#e
+ xchange-based-cards
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #exchange-based-cards
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

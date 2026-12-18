@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Snowflake connector [Deprecate
+ d]
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-snowflake-connector-deprecated@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250526
+DTEND;VALUE=DATE:20250527
+SUMMARY:Power Platform: Deprecation of Snowflake connector [Deprecated]
+DESCRIPTION:Removal. The Snowflake connector was discontinued on May 26\, 
+ 2025. A new and improved version with more features is now available. For
+  more details\, go to the new Snowflake (Preview) connector reference art
+ icle. We encourage you to switch soon to take advantage of the upgrades.\
+ nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comin
+ g#deprecation-of-snowflake-connector-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-snowflake-connector-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

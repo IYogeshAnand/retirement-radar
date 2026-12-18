@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Batch job to handle SQL index 
+ defragmentation
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:batch-job-to-handle-sql-index-defragmentation@retirement-
+ radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210128
+DTEND;VALUE=DATE:20210129
+SUMMARY:Finance & Operations platform: Batch job to handle SQL index defra
+ gmentation
+DESCRIPTION:Removal. In order to reduce the overhead of operating\, monito
+ ring\, and maintaining the index management by customers\, this feature w
+ as removed.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops-core/d
+ ev-itpro/get-started/removed-deprecated-features-platform-updates#batch-j
+ ob-to-handle-sql-index-defragmentation
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#batch-job-to-hand
+ le-sql-index-defragmentation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

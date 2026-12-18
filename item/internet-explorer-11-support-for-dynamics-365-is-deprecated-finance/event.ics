@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Internet Explorer 11 support for Dynamics 365 is dep
+ recated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:internet-explorer-11-support-for-dynamics-365-is-deprecated@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Finance: Internet Explorer 11 support for Dynamics 365 is deprecat
+ ed
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective December
+  2020\, Microsoft deprecated Internet Explorer 11 support for all Dynamic
+ s 365 products. Internet Explorer 11 isn't supported after August 2021.Th
+ is change affects customers who use Dynamics 365 products through an Inte
+ rnet Explorer 11 interface.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/finance/get-started/removed-deprecated-features-finance#internet-explor
+ er-11-support-for-dynamics-365-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#internet-explorer-11-support-for-dynamics
+ -365-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

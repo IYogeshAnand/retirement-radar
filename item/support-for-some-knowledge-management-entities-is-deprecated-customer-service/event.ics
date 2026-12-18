@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Support for some knowledge management entit
+ ies is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:support-for-some-knowledge-management-entities-is-dep
+ recated-@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Customer Service: Support for some knowledge management entities i
+ s deprecated
+DESCRIPTION:Deprecation. The KbArticle\, KbArticleComment\, and KbArticleT
+ emplate knowledge management entities that were deprecated earlier aren't
+  supported as of October 1\, 2021. We recommend that you use the newer Kn
+ owledgeArticle entity (introduced in CRM Online 2016 Update and Dynamics 
+ 365) for knowledge management in Dynamics 365.\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/customer-service/deprecations-customer-service#suppo
+ rt-for-some-knowledge-management-entities-is-deprecated-
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#support-for-some-knowledge-management-entities-is-
+ deprecated-
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

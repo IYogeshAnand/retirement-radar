@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: .NET add-ins not using .NET Stan
+ dard (warning)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:net-add-ins-not-using-net-standard-warning@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210401
+DTEND;VALUE=DATE:20210402
+SUMMARY:Business Central - Platform: .NET add-ins not using .NET Standard 
+ (warning)
+DESCRIPTION:Month only (shown on the 1st). Removal. In Business Central 20
+ 21 release wave 1\, a warning shows if you include .NET add-ins that are 
+ compiled with .NET Framework and not with .NET Standard. The capability o
+ f using .NET add-ins compiled with .NET Framework will be removed in a la
+ ter release.\nhttps://learn.microsoft.com/en-us/dynamics365/business-cent
+ ral/dev-itpro/upgrade/deprecated-features-platform#net-add-ins-not-using-
+ net-standard-warning
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#net-add-ins-not-using-net-standar
+ d-warning
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

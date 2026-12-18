@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Support for Microsoft 365 Groups and Yammer i
+ n Dynamics 365 is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:support-for-microsoft-365-groups-and-yammer-in-dynamics
+ -365-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220201
+DTEND;VALUE=DATE:20220202
+SUMMARY:Power Platform: Support for Microsoft 365 Groups and Yammer in Dyn
+ amics 365 is deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective February
+  2022\, support for Microsoft 365 Groups (previously known as Office Grou
+ ps) and Yammer in Dynamics 365 will be deprecated. This will impact custo
+ mers who use Microsoft 365 Groups and/or Yammer for collaboration in Dyna
+ mics 365.\nhttps://learn.microsoft.com/en-us/power-platform/important-cha
+ nges-coming#support-for-microsoft-365-groups-and-yammer-in-dynamics-365-i
+ s-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#support-for-microsoft-365-groups-and-yammer-in-dynamics-365-is-deprec
+ ated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

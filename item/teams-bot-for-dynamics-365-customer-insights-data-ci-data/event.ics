@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Teams bot for Dynamics 365 Customer
+  Insights - Data
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:teams-bot-for-dynamics-365-customer-insights---data@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Customer Insights - Data: Teams bot for Dynamics 365 Customer Insi
+ ghts - Data
+DESCRIPTION:Removal. Replaced by alternative solutions: Create a bot in Te
+ ams using the v3 Bot Framework SDK or Create a chatbot with Power Virtual
+  Agents and Dataverse for Teams.\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/customer-insights/data/removed-deprecated-features-customer-insigh
+ ts#teams-bot-for-dynamics-365-customer-insights---data
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#teams-bot-for-dynamics-365-c
+ ustomer-insights---data
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

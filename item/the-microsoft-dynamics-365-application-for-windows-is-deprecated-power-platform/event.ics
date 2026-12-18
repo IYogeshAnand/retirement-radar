@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: The Microsoft Dynamics 365 application for Wi
+ ndows is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:the-microsoft-dynamics-365-application-for-windows-is-d
+ eprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210401
+DTEND;VALUE=DATE:20210402
+SUMMARY:Power Platform: The Microsoft Dynamics 365 application for Windows
+  is deprecated
+DESCRIPTION:Removal. Effective April 2021\, the Microsoft Dynamics 365 app
+  for Windows that lets you run customer engagement apps (such as Dynamics
+  365 Sales\, Dynamics 365 Customer Service\, and Dynamics 365 Marketing) 
+ has been deprecated.\nhttps://learn.microsoft.com/en-us/power-platform/im
+ portant-changes-coming#the-microsoft-dynamics-365-application-for-windows
+ -is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#the-microsoft-dynamics-365-application-for-windows-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

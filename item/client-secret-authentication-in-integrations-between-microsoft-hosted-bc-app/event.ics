@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Client secret authentication in 
+ integrations between Microsoft-hosted Business Central online and Microso
+ ft Dataverse
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:client-secret-authentication-in-integrations-between-microsoft-
+ hosted-business-central-online-and-microsoft-dataverse@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:Business Central - Base App: Client secret authentication in integ
+ rations between Microsoft-hosted Business Central online and Microsoft Da
+ taverse
+DESCRIPTION:Month only (shown on the 1st). Removal. The following feature 
+ will be Removed with Business Central 2021 release wave 2.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/depre
+ cated-features-w1#client-secret-authentication-in-integrations-between-mi
+ crosoft-hosted-business-central-online-and-microsoft-dataverse
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#client-secret-authentication-in-integra
+ tions-between-microsoft-hosted-business-central-online-and-microsoft-data
+ verse
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

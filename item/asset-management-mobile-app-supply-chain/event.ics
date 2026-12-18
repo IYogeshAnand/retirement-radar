@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Asset Management mobile app
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:asset-management-mobile-app@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Supply Chain Management: Asset Management mobile app
+DESCRIPTION:Deprecation. Microsoft released the Asset Management mobile ap
+ p source code\, so the app is now open source and you can freely customiz
+ e it. Previously\, Power Apps Studio didn't preserve canvas-app customiza
+ tions across official updates.\nhttps://learn.microsoft.com/en-us/dynamic
+ s365/supply-chain/get-started/removed-deprecated-features-scm-updates#ass
+ et-management-mobile-app
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#asset-management-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Sales tax report for Finland (design based on report
+ ing codes)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-finland-design-based-on-reporting-codes@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:Finance: Sales tax report for Finland (design based on reporting c
+ odes)
+DESCRIPTION:Deprecation. Replaced with a new VAT declaration design\, VAT 
+ declaration for Finland.\nhttps://learn.microsoft.com/en-us/dynamics365/f
+ inance/get-started/removed-deprecated-features-finance#sales-tax-report-f
+ or-finland-design-based-on-reporting-codes
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-finland-design-based
+ -on-reporting-codes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

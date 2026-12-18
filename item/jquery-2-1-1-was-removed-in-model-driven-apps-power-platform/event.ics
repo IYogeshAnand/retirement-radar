@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: jQuery 2.1.1 was removed in model-driven apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:jquery-211-was-removed-in-model-driven-apps@retirement-
+ radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Power Platform: jQuery 2.1.1 was removed in model-driven apps
+DESCRIPTION:Month only (shown on the 1st). Removal. As part of a service u
+ pdate designed to improve security within Microsoft Power Apps\, we remov
+ ed jQuery version 2.1.1 from model-driven applications. One year after an
+ nouncing the plan to remove this library\, in October 2023 we removed the
+  library located here: /_static/_common/scripts/jquery-2.1.1.min.js.\nhtt
+ ps://learn.microsoft.com/en-us/power-platform/important-changes-coming#jq
+ uery-211-was-removed-in-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#jquery-211-was-removed-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

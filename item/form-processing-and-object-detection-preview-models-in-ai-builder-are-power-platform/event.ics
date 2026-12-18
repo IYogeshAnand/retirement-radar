@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Form processing and object detection preview 
+ models in AI Builder are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:form-processing-and-object-detection-preview-models-in-
+ ai-builder-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200608
+DTEND;VALUE=DATE:20200609
+SUMMARY:Power Platform: Form processing and object detection preview model
+ s in AI Builder are deprecated
+DESCRIPTION:Deprecation. Effective March 5\, 2020\, any form processing an
+ d object detection models created using AI Builder before this date will 
+ be deprecated. Until June 8\, 2020\, these models will continue to functi
+ on\, and Microsoft will continue to provide support\, however some functi
+ onality may be disabled.\nhttps://learn.microsoft.com/en-us/power-platfor
+ m/important-changes-coming#form-processing-and-object-detection-preview-m
+ odels-in-ai-builder-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#form-processing-and-object-detection-preview-models-in-ai-builder-are
+ -deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

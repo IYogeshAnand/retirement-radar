@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Azure Active Directory Graph t
+ o Microsoft Graph Migration
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:azure-active-directory-graph-to-microsoft-graph-migration
+ @retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Finance & Operations platform: Azure Active Directory Graph to Mic
+ rosoft Graph Migration
+DESCRIPTION:Month only (shown on the 1st). Change. To enhance platform sec
+ urity and compliance\, we're deprecating Azure Active Directory Graph in 
+ finance and operations apps.\nhttps://learn.microsoft.com/en-us/dynamics3
+ 65/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platfor
+ m-updates#azure-active-directory-graph-to-microsoft-graph-migration
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#azure-active-dire
+ ctory-graph-to-microsoft-graph-migration
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

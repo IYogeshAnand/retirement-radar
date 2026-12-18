@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Test Engine
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-test-engine@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of Test Engine
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 2026\,
+  Test Engine is deprecated. The documentation and GitHub repository are n
+ o longer maintained by Microsoft and will be removed in a future release.
+ \nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comi
+ ng#deprecation-of-test-engine
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-test-engine
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

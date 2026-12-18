@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: OnDBSynchronize event
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:ondbsynchronize-event@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Finance & Operations platform: OnDBSynchronize event
+DESCRIPTION:Month only (shown on the 1st). Removal. There's no control to 
+ execute this event.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-op
+ s-core/dev-itpro/get-started/removed-deprecated-features-platform-updates
+ #ondbsynchronize-event
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#ondbsynchronize-e
+ vent
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

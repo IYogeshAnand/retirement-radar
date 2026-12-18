@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Document summary in Copilot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:document-summary-in-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Sales: Document summary in Copilot
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective October 2025
+ \, the document summary feature in Copilot is deprecated. This means that
+  you can no longer generate summaries of sales documents and proposals us
+ ing Copilot. Prompt for document summarization will be removed and natura
+ l language prompts for document summarization will not work either.\nhttp
+ s://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#docume
+ nt-summary-in-copilot
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #document-summary-in-copilot
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

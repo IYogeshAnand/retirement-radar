@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Batch submission of VAT returns in the UK via Making
+  Tax Digital for VAT in cloud deployments
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:batch-submission-of-vat-returns-in-the-uk-via-making-tax-digit
+ al-for-vat-in-cloud-deployments@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250606
+DTEND;VALUE=DATE:20250607
+SUMMARY:Finance: Batch submission of VAT returns in the UK via Making Tax 
+ Digital for VAT in cloud deployments
+DESCRIPTION:Deprecation. To meet security requirements\, we're making chan
+ ges to the Dynamics 365 Finance direct system-to-system integration with 
+ the HMRC web service for submitting VAT returns for companies registered 
+ for VAT in the UK.\nhttps://learn.microsoft.com/en-us/dynamics365/finance
+ /get-started/removed-deprecated-features-finance#batch-submission-of-vat-
+ returns-in-the-uk-via-making-tax-digital-for-vat-in-cloud-deployments
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#batch-submission-of-vat-returns-in-the-uk
+ -via-making-tax-digital-for-vat-in-cloud-deployments
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Support for unregistered Micro
+ soft account and external Microsoft Entra ID users
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:support-for-unregistered-microsoft-account-and-external-m
+ icrosoft-entra-id-users@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Finance & Operations platform: Support for unregistered Microsoft 
+ account and external Microsoft Entra ID users
+DESCRIPTION:Month only (shown on the 1st). Deprecation. To enhance the sec
+ urity and performance of finance and operations apps\, we're announcing t
+ he deprecation of support for unregistered Microsoft account users and ex
+ ternal Microsoft Entra users in finance and operations apps.\nhttps://lea
+ rn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/rem
+ oved-deprecated-features-platform-updates#support-for-unregistered-micros
+ oft-account-and-external-microsoft-entra-id-users
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#support-for-unreg
+ istered-microsoft-account-and-external-microsoft-entra-id-users
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

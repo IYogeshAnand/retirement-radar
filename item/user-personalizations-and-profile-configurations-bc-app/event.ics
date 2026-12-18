@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: User Personalizations and Profil
+ e Configurations
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:user-personalizations-and-profile-configurations@retirement-rad
+ ar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191001
+DTEND;VALUE=DATE:20191002
+SUMMARY:Business Central - Base App: User Personalizations and Profile Con
+ figurations
+DESCRIPTION:Month only (shown on the 1st). Removal. You can personalize pa
+ ges and configure profiles by adding or removing fields\, and Business Ce
+ ntral will save your changes.\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/business-central/dev-itpro/upgrade/deprecated-features-w1#user-person
+ alizations-and-profile-configurations
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#user-personalizations-and-profile-confi
+ gurations
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

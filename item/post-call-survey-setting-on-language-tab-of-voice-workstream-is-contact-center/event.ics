@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Contact Center: Post-call survey setting on Language tab of v
+ oice workstream is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:contact-center:post-call-survey-setting-on-language-tab-of-voice-works
+ tream-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Contact Center: Post-call survey setting on Language tab of voice 
+ workstream is deprecated
+DESCRIPTION:Removal. Effective August 01\, 2025\, the post-call survey tog
+ gle currently found in the voice workstream > Language tab in Copilot Ser
+ vice admin center is deprecated and removed. We recommend that you config
+ ure post-call surveys using Configure feedback surveys using Copilot Stud
+ io.\nhttps://learn.microsoft.com/en-us/dynamics365/contact-center/impleme
+ nt/deprecations-contact-center#post-call-survey-setting-on-language-tab-o
+ f-voice-workstream-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#post-call-survey-setting-on-language-tab-of-
+ voice-workstream-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

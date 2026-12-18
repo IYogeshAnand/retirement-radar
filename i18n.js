@@ -284,3 +284,46 @@ window.RR_I18N = {
     r_added: "Недавно добавлены Microsoft", r_soon: "Выводятся в ближайшие 6 месяцев", r_raw: "Открыть исходную ленту (для RSS-ридеров)"
   }
 };
+
+// Labels for calendar, CSV, item pages, embed widget and date tracking.
+(function (I) {
+  var X = {
+    en: { details: "Details", moved: "Date moved", moved_t: "Microsoft moved the date from {a} to {b}", report: "Report a wrong date", csv: "Download CSV", cal: "Calendar", embed: "Embed", print: "Print / Save as PDF",
+      it_read: "Read on Microsoft Learn", it_add: "Add to calendar", it_hist: "Date history", it_more: "More from {p}", it_seen: "Listed here since {d}", it_launch: "Listed since the site started",
+      cal_h1: "Add retirement dates to your calendar", cal_lede: "Subscribe once and every Dynamics 365 and Power Platform retirement date appears in Outlook, Google or Apple Calendar. The calendar updates itself every day.",
+      cal_outlook_h: "<b>Outlook:</b> Calendar → <i>Add calendar → Subscribe from web</i>, paste the link.", cal_google_h: "<b>Google Calendar:</b> <i>Other calendars → + → From URL</i>, paste the link.", cal_apple_h: "<b>Apple Calendar:</b> <i>File → New Calendar Subscription</i>, paste the link.",
+      cal_all: "All products", cal_copy: "Copy link", cal_open: "Subscribe", emb_h1: "Show upcoming retirements on your site", emb_lede: "Free widget for blogs, intranets and SharePoint pages. It updates itself every day.", emb_prod: "Product", emb_n: "How many", emb_code: "Copy this code into your page",
+      w_more: "See all on Retirement Radar", w_none: "Nothing retiring soon." },
+    hi: { details: "विवरण", moved: "तारीख बदली", moved_t: "Microsoft ने तारीख {a} से {b} कर दी", report: "गलत तारीख बताएँ", csv: "CSV डाउनलोड करें", cal: "कैलेंडर", embed: "एम्बेड", print: "प्रिंट / PDF सेव करें",
+      it_read: "Microsoft Learn पर पढ़ें", it_add: "कैलेंडर में जोड़ें", it_hist: "तारीख का इतिहास", it_more: "{p} से और", it_seen: "{d} से यहाँ सूचीबद्ध", it_launch: "साइट शुरू होने से सूचीबद्ध",
+      cal_h1: "रिटायरमेंट की तारीखें अपने कैलेंडर में जोड़ें", cal_lede: "एक बार सब्सक्राइब करें और Dynamics 365 व Power Platform की हर रिटायरमेंट तारीख Outlook, Google या Apple कैलेंडर में दिखेगी। कैलेंडर रोज़ अपने आप अपडेट होता है।",
+      cal_outlook_h: "<b>Outlook:</b> कैलेंडर → <i>Add calendar → Subscribe from web</i>, लिंक पेस्ट करें।", cal_google_h: "<b>Google Calendar:</b> <i>Other calendars → + → From URL</i>, लिंक पेस्ट करें।", cal_apple_h: "<b>Apple Calendar:</b> <i>File → New Calendar Subscription</i>, लिंक पेस्ट करें।",
+      cal_all: "सभी उत्पाद", cal_copy: "लिंक कॉपी करें", cal_open: "सब्सक्राइब करें", emb_h1: "आने वाले रिटायरमेंट अपनी साइट पर दिखाएँ", emb_lede: "ब्लॉग, इंट्रानेट और SharePoint पेजों के लिए मुफ़्त विजेट। रोज़ अपने आप अपडेट होता है।", emb_prod: "उत्पाद", emb_n: "कितने", emb_code: "यह कोड अपने पेज में कॉपी करें",
+      w_more: "Retirement Radar पर सब देखें", w_none: "जल्द कुछ रिटायर नहीं हो रहा।" },
+    ro: { details: "Detalii", moved: "Dată mutată", moved_t: "Microsoft a mutat data de pe {a} pe {b}", report: "Raportează o dată greșită", csv: "Descarcă CSV", cal: "Calendar", embed: "Încorporează", print: "Tipărește / Salvează PDF",
+      it_read: "Citește pe Microsoft Learn", it_add: "Adaugă în calendar", it_hist: "Istoricul datei", it_more: "Mai multe din {p}", it_seen: "Listat aici din {d}", it_launch: "Listat de la lansarea site-ului",
+      cal_h1: "Adaugă datele de retragere în calendar", cal_lede: "Abonează-te o dată și fiecare dată de retragere Dynamics 365 și Power Platform apare în Outlook, Google sau Apple Calendar. Calendarul se actualizează zilnic.",
+      cal_outlook_h: "<b>Outlook:</b> Calendar → <i>Add calendar → Subscribe from web</i>, lipește linkul.", cal_google_h: "<b>Google Calendar:</b> <i>Other calendars → + → From URL</i>, lipește linkul.", cal_apple_h: "<b>Apple Calendar:</b> <i>File → New Calendar Subscription</i>, lipește linkul.",
+      cal_all: "Toate produsele", cal_copy: "Copiază linkul", cal_open: "Abonează-te", emb_h1: "Afișează retragerile pe site-ul tău", emb_lede: "Widget gratuit pentru bloguri, intraneturi și pagini SharePoint. Se actualizează zilnic.", emb_prod: "Produs", emb_n: "Câte", emb_code: "Copiază acest cod în pagina ta",
+      w_more: "Vezi tot pe Retirement Radar", w_none: "Nimic nu se retrage în curând." },
+    de: { details: "Details", moved: "Datum verschoben", moved_t: "Microsoft hat das Datum von {a} auf {b} verschoben", report: "Falsches Datum melden", csv: "CSV herunterladen", cal: "Kalender", embed: "Einbetten", print: "Drucken / als PDF speichern",
+      it_read: "Auf Microsoft Learn lesen", it_add: "Zum Kalender hinzufügen", it_hist: "Datumsverlauf", it_more: "Mehr zu {p}", it_seen: "Hier gelistet seit {d}", it_launch: "Gelistet seit dem Start der Seite",
+      cal_h1: "Abkündigungen in deinen Kalender", cal_lede: "Einmal abonnieren und jedes Auslaufdatum von Dynamics 365 und Power Platform erscheint in Outlook, Google oder Apple Kalender. Der Kalender aktualisiert sich täglich.",
+      cal_outlook_h: "<b>Outlook:</b> Kalender → <i>Kalender hinzufügen → Aus dem Internet abonnieren</i>, Link einfügen.", cal_google_h: "<b>Google Kalender:</b> <i>Weitere Kalender → + → Per URL</i>, Link einfügen.", cal_apple_h: "<b>Apple Kalender:</b> <i>Ablage → Neues Kalenderabonnement</i>, Link einfügen.",
+      cal_all: "Alle Produkte", cal_copy: "Link kopieren", cal_open: "Abonnieren", emb_h1: "Bevorstehende Abkündigungen auf deiner Seite", emb_lede: "Kostenloses Widget für Blogs, Intranets und SharePoint-Seiten. Aktualisiert sich täglich.", emb_prod: "Produkt", emb_n: "Anzahl", emb_code: "Diesen Code in deine Seite kopieren",
+      w_more: "Alle auf Retirement Radar ansehen", w_none: "Demnächst läuft nichts aus." },
+    fr: { details: "Détails", moved: "Date déplacée", moved_t: "Microsoft a déplacé la date du {a} au {b}", report: "Signaler une date erronée", csv: "Télécharger CSV", cal: "Calendrier", embed: "Intégrer", print: "Imprimer / Enregistrer en PDF",
+      it_read: "Lire sur Microsoft Learn", it_add: "Ajouter au calendrier", it_hist: "Historique de la date", it_more: "Plus pour {p}", it_seen: "Listé ici depuis le {d}", it_launch: "Listé depuis le lancement du site",
+      cal_h1: "Ajoutez les dates de retrait à votre calendrier", cal_lede: "Abonnez-vous une fois et chaque date de retrait Dynamics 365 et Power Platform apparaît dans Outlook, Google ou Apple Calendar. Mis à jour chaque jour.",
+      cal_outlook_h: "<b>Outlook :</b> Calendrier → <i>Ajouter un calendrier → S'abonner à partir du web</i>, collez le lien.", cal_google_h: "<b>Google Agenda :</b> <i>Autres agendas → + → À partir de l'URL</i>, collez le lien.", cal_apple_h: "<b>Calendrier Apple :</b> <i>Fichier → Nouvel abonnement à un calendrier</i>, collez le lien.",
+      cal_all: "Tous les produits", cal_copy: "Copier le lien", cal_open: "S'abonner", emb_h1: "Affichez les retraits à venir sur votre site", emb_lede: "Widget gratuit pour blogs, intranets et pages SharePoint. Mis à jour chaque jour.", emb_prod: "Produit", emb_n: "Combien", emb_code: "Copiez ce code dans votre page",
+      w_more: "Tout voir sur Retirement Radar", w_none: "Rien ne sera retiré prochainement." },
+    ru: { details: "Подробнее", moved: "Дата перенесена", moved_t: "Microsoft перенесла дату с {a} на {b}", report: "Сообщить о неверной дате", csv: "Скачать CSV", cal: "Календарь", embed: "Встроить", print: "Печать / сохранить в PDF",
+      it_read: "Читать на Microsoft Learn", it_add: "Добавить в календарь", it_hist: "История даты", it_more: "Ещё по {p}", it_seen: "В списке с {d}", it_launch: "В списке с запуска сайта",
+      cal_h1: "Даты вывода в вашем календаре", cal_lede: "Подпишитесь один раз, и все даты вывода Dynamics 365 и Power Platform появятся в Outlook, Google или Apple Календаре. Календарь обновляется каждый день.",
+      cal_outlook_h: "<b>Outlook:</b> Календарь → <i>Добавить календарь → Подписаться из Интернета</i>, вставьте ссылку.", cal_google_h: "<b>Google Календарь:</b> <i>Другие календари → + → Добавить по URL</i>, вставьте ссылку.", cal_apple_h: "<b>Календарь Apple:</b> <i>Файл → Новая подписка на календарь</i>, вставьте ссылку.",
+      cal_all: "Все продукты", cal_copy: "Копировать ссылку", cal_open: "Подписаться", emb_h1: "Ближайшие выводы на вашем сайте", emb_lede: "Бесплатный виджет для блогов, интранета и страниц SharePoint. Обновляется каждый день.", emb_prod: "Продукт", emb_n: "Сколько", emb_code: "Скопируйте этот код на свою страницу",
+      w_more: "Смотреть всё на Retirement Radar", w_none: "В ближайшее время ничего не выводится." }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);

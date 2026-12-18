@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Skype integration with customer engagement ap
+ ps is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:skype-integration-with-customer-engagement-apps-is-depr
+ ecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:Power Platform: Skype integration with customer engagement apps is
+  deprecated
+DESCRIPTION:Retirement. Effective July 2019\, Skype integration feature wi
+ th customer engagement apps has been deprecated and is no longer supporte
+ d after July 31\, 2021. Skype is retired on July 31\, 2021\; more informa
+ tion: Skype for Business Online retirement - Microsoft Teams\nhttps://lea
+ rn.microsoft.com/en-us/power-platform/important-changes-coming#skype-inte
+ gration-with-customer-engagement-apps-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#skype-integration-with-customer-engagement-apps-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Visual Studio add-in to apply 
+ metadata hotfixes
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:visual-studio-add-in-to-apply-metadata-hotfixes@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20180701
+DTEND;VALUE=DATE:20180702
+SUMMARY:Finance & Operations platform: Visual Studio add-in to apply metad
+ ata hotfixes
+DESCRIPTION:Month only (shown on the 1st). Change. Metadata hotfixes are n
+ o longer supported with the One Version service updates that were introdu
+ ced in July 2018 with version 8.1.\nhttps://learn.microsoft.com/en-us/dyn
+ amics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-p
+ latform-updates#visual-studio-add-in-to-apply-metadata-hotfixes
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#visual-studio-add
+ -in-to-apply-metadata-hotfixes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

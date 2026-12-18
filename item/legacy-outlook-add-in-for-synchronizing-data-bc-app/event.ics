@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Legacy Outlook add-in for synchr
+ onizing data
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:legacy-outlook-add-in-for-synchronizing-data@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Business Central - Base App: Legacy Outlook add-in for synchronizi
+ ng data
+DESCRIPTION:Month only (shown on the 1st). Removal. The legacy Outlook add
+ -in for synchronizing data\, such as to-dos\, contacts\, and tasks\, betw
+ een Business Central and Outlook is Removed in Business Central 2021 rele
+ ase wave 2.\nhttps://learn.microsoft.com/en-us/dynamics365/business-centr
+ al/dev-itpro/upgrade/deprecated-features-w1#legacy-outlook-add-in-for-syn
+ chronizing-data
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-outlook-add-in-for-synchronizing
+ -data
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

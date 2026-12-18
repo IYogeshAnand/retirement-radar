@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: "Show related document attachm
+ ents" feature
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:show-related-document-attachments-feature@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Finance & Operations platform: "Show related document attachments"
+  feature
+DESCRIPTION:Month only (shown on the 1st). Deprecation. The feature was re
+ turning unexpected results.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platform
+ -updates#show-related-document-attachments-feature
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#show-related-docu
+ ment-attachments-feature
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

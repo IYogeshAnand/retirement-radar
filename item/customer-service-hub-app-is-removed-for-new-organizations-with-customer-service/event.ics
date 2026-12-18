@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Customer Service Hub app is removed for new
+  organizations with Enterprise licenses
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:customer-service-hub-app-is-removed-for-new-organizat
+ ions-with-enterprise-licenses@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Customer Service: Customer Service Hub app is removed for new orga
+ nizations with Enterprise licenses
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective February 202
+ 5\, the Customer Service Hub app is no longer available for all new organ
+ izations with Enterprise licenses. We continue to support the application
+  for all existing organizations and new customers with license types othe
+ r than Enterprise (for example\, Customer Service Professional licenses).
+ \nhttps://learn.microsoft.com/en-us/dynamics365/customer-service/deprecat
+ ions-customer-service#customer-service-hub-app-is-removed-for-new-organiz
+ ations-with-enterprise-licenses
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#customer-service-hub-app-is-removed-for-new-organi
+ zations-with-enterprise-licenses
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Non Microsoft Entra ID externa
+ l user sign-in
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:non-microsoft-entra-id-external-user-sign-in@retirement-r
+ adar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240301
+DTEND;VALUE=DATE:20240302
+SUMMARY:Finance & Operations platform: Non Microsoft Entra ID external use
+ r sign-in
+DESCRIPTION:Month only (shown on the 1st). Change. We're discontinuing onb
+ oardings for all users\, both Service to Service and Interactive\, who ar
+ en't present in the Microsoft Entra ID tenant associated with your Financ
+ e and Operations environment. Microsoft has flagged this access method as
+  a security concern. For more information\, see Manually add a new user.\
+ nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get
+ -started/removed-deprecated-features-platform-updates#non-microsoft-entra
+ -id-external-user-sign-in
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#non-microsoft-ent
+ ra-id-external-user-sign-in
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

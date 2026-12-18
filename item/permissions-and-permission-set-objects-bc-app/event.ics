@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Permissions and Permission Set O
+ bjects
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:permissions-and-permission-set-objects@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Business Central - Base App: Permissions and Permission Set Object
+ s
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: In the lates
+ t enhancements to composing permissions\, the following legacy objects ar
+ e marked as obsolete:pending and replaced with new ones:* The Log Table P
+ ermissions code unit is replaced by the Log Table Data Permissions codeun
+ it.* The Permissions page is replaced by the Expanded Permissions page.* 
+ The…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/de
+ v-itpro/upgrade/deprecated-features-w1#permissions-and-permission-set-obj
+ ects
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#permissions-and-permission-set-objects
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Global planning setup fields mov
+ ed to the Inventory Setup page
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:global-planning-setup-fields-moved-to-the-inventory-setup-page@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Business Central - Base App: Global planning setup fields moved to
+  the Inventory Setup page
+DESCRIPTION:Month only (shown on the 1st). Removal. Moved: To reduce confu
+ sion\, and highlight that planning capabilities aren't limited to manufac
+ turing\, we moved the following global planning setup fields from the Man
+ ufacturing Setup page to the Inventory Setup page:-Current Production For
+ ecast-Use Forecast on Locations-Use Forecast on Variants-Default Safety L
+ ead…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/de
+ v-itpro/upgrade/deprecated-features-w1#global-planning-setup-fields-moved
+ -to-the-inventory-setup-page
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#global-planning-setup-fields-moved-to-t
+ he-inventory-setup-page
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

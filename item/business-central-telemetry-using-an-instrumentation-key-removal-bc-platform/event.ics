@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Business Central telemetry: usin
+ g an instrumentation key (removal)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:business-central-telemetry-using-an-instrumentation-key-re
+ moval@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250331
+DTEND;VALUE=DATE:20250401
+SUMMARY:Business Central - Platform: Business Central telemetry: using an 
+ instrumentation key (removal)
+DESCRIPTION:Removal. On 31 March 2025\, technical support for instrumentat
+ ion key–based global ingestion in the Application Insights feature of A
+ zure Monitor will end.\nhttps://learn.microsoft.com/en-us/dynamics365/bus
+ iness-central/dev-itpro/upgrade/deprecated-features-platform#business-cen
+ tral-telemetry-using-an-instrumentation-key-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#business-central-telemetry-using-
+ an-instrumentation-key-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

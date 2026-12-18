@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Operations: Project management and accounting "Use ad
+ justment date as new project date" parameter
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:project-operations:project-management-and-accounting-use-adjustment-da
+ te-as-new-project-date-parameter@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:Project Operations: Project management and accounting "Use adjustm
+ ent date as new project date" parameter
+DESCRIPTION:Month only (shown on the 1st). Removal. This parameter was ori
+ ginally used to allow for adjustments when a fiscal period was closed. Ho
+ wever\, it's no longer required\, because the accounting date of the tran
+ saction can be changed to the first date of the open period\, if it's con
+ figured.\nhttps://learn.microsoft.com/en-us/dynamics365/project-operation
+ s/whats-new/removed-depreciated-features-project#project-management-and-a
+ ccounting-use-adjustment-date-as-new-project-date-parameter
+URL:https://learn.microsoft.com/en-us/dynamics365/project-operations/whats
+ -new/removed-depreciated-features-project#project-management-and-accounti
+ ng-use-adjustment-date-as-new-project-date-parameter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

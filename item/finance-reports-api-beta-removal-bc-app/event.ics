@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Finance reports API (beta) (remo
+ val)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:finance-reports-api-beta-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Finance reports API (beta) (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Finance 
+ reports API is removed in 2027 release wave 1 (version 30.0). The Finance
+  reports API was introduced as a reporting endpoint for finance scenarios
+ \, but the Analytics API now provides read-only endpoints optimized for a
+ nalytical and reporting workloads\, including Power BI apps and custom…
+ \nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpr
+ o/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

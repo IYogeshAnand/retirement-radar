@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: ELSTER declaration for Germany (design based on repo
+ rting codes)\, "Electronic tax declaration log" menu item and page\, "Ele
+ ctronic tax declaration setup" menu item and page\, German report layout 
+ (TaxReport_DE) SSRS format
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:elster-declaration-for-germany-design-based-on-reporting-codes
+ -electronic-tax-declaration-log-menu-item-and-page-electronic-tax-declara
+ tion-setup-menu-item-and-page-german-report-layout-taxreport_de-ssrs-form
+ at@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:Finance: ELSTER declaration for Germany (design based on reporting
+  codes)\, "Electronic tax declaration log" menu item and page\, "Electron
+ ic tax declaration setup" menu item and page\, German report layout (TaxR
+ eport_DE) SSRS format
+DESCRIPTION:Deprecation. Replaced with a new VAT declaration design\, VAT 
+ declaration for Germany\nhttps://learn.microsoft.com/en-us/dynamics365/fi
+ nance/get-started/removed-deprecated-features-finance#elster-declaration-
+ for-germany-design-based-on-reporting-codes-electronic-tax-declaration-lo
+ g-menu-item-and-page-electronic-tax-declaration-setup-menu-item-and-page-
+ german-report-layout-taxreport_de-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#elster-declaration-for-germany-design-bas
+ ed-on-reporting-codes-electronic-tax-declaration-log-menu-item-and-page-e
+ lectronic-tax-declaration-setup-menu-item-and-page-german-report-layout-t
+ axreport_de-ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

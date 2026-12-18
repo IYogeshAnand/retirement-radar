@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Case and knowledge suggestions in smart ass
+ ist are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:case-and-knowledge-suggestions-in-smart-assist-are-de
+ precated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250602
+DTEND;VALUE=DATE:20250603
+SUMMARY:Customer Service: Case and knowledge suggestions in smart assist a
+ re deprecated
+DESCRIPTION:Deprecation. Starting June 02\, 2025\, we no longer support ca
+ se and knowledge suggestions via smart assist in Customer Service. We rec
+ ommend that you make Copilot available to your customer service represent
+ atives.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-service/d
+ eprecations-customer-service#case-and-knowledge-suggestions-in-smart-assi
+ st-are-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#case-and-knowledge-suggestions-in-smart-assist-are
+ -deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Power Apps for Windows 8 will be deprecated a
+ nd replaced with a new app
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:power-apps-for-windows-8-will-be-deprecated-and-replace
+ d-with-a-new-app@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:Power Platform: Power Apps for Windows 8 will be deprecated and re
+ placed with a new app
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective September 20
+ 22\, Power Apps for Windows 8 will be deprecated. Microsoft will continue
+  to provide security and other critical updates for the app until Sept 20
+ \, 2022. We won't release any other features or functionalities for the a
+ pp.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-c
+ oming#power-apps-for-windows-8-will-be-deprecated-and-replaced-with-a-new
+ -app
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#power-apps-for-windows-8-will-be-deprecated-and-replaced-with-a-new-a
+ pp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

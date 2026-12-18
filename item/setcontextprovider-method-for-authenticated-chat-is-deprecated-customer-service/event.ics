@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: setContextProvider method for authenticated
+  chat is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:setcontextprovider-method-for-authenticated-chat-is-d
+ eprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Customer Service: setContextProvider method for authenticated chat
+  is deprecated
+DESCRIPTION:Deprecation. The setContextProvider method for authenticated c
+ hat is deprecated and no longer supported as of October 1\, 2021. We reco
+ mmend that you use the JWT token for authenticated chat. Learn more in Se
+ nd authentication tokens.\nhttps://learn.microsoft.com/en-us/dynamics365/
+ customer-service/deprecations-customer-service#setcontextprovider-method-
+ for-authenticated-chat-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#setcontextprovider-method-for-authenticated-chat-i
+ s-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of rich text editor classic exper
+ ience
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-rich-text-editor-classic-experience@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250418
+DTEND;VALUE=DATE:20250419
+SUMMARY:Power Platform: Deprecation of rich text editor classic experience
+DESCRIPTION:Deprecation. Starting April 18\, 2025\, the classic rich text 
+ editor experience will be deprecated and no longer supported in Dynamics 
+ 365 apps. The new\, modernized rich text editor is the default experience
+ \, and customers who use the classic experience will be upgraded automati
+ cally. Learn more in Modern text editor enhancements.\nhttps://learn.micr
+ osoft.com/en-us/power-platform/important-changes-coming#deprecation-of-ri
+ ch-text-editor-classic-experience
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-rich-text-editor-classic-experience
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

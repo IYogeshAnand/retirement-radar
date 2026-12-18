@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: The Data Integrator templates 
+ for Dynamics 365 Field Service will no longer be available after February
+  28\, 2027
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:the-data-integrator-templates-for-dynamics-365-field-serv
+ ice-will-no-longer-be-available-after-february-28-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Finance & Operations platform: The Data Integrator templates for D
+ ynamics 365 Field Service will no longer be available after February 28\,
+  2027
+DESCRIPTION:Deprecation. This functionality is scheduled to be replaced by
+  a simpler\, more integrated Field Service experience.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-d
+ eprecated-features-platform-updates#the-data-integrator-templates-for-dyn
+ amics-365-field-service-will-no-longer-be-available-after-february-28-202
+ 7
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-data-integrat
+ or-templates-for-dynamics-365-field-service-will-no-longer-be-available-a
+ fter-february-28-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Enhanced company data enrichment
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:enhanced-company-data-enrichment@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240415
+DTEND;VALUE=DATE:20240416
+SUMMARY:Customer Insights - Data: Enhanced company data enrichment
+DESCRIPTION:Removal. Replaced by alternative solutions: LeadSpace enrichme
+ nt or Dun & Bradstreet enrichment.\nhttps://learn.microsoft.com/en-us/dyn
+ amics365/customer-insights/data/removed-deprecated-features-customer-insi
+ ghts#enhanced-company-data-enrichment
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#enhanced-company-data-enrich
+ ment
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

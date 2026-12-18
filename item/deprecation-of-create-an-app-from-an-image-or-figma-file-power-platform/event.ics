@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of create an app from an image or
+  Figma file
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-create-an-app-from-an-image-or-figma-fil
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:Power Platform: Deprecation of create an app from an image or Figm
+ a file
+DESCRIPTION:Deprecation. Starting October 21\, 2025\, makers will no longe
+ r be able to create new apps using the An image or Figma file option in P
+ ower Apps.\nhttps://learn.microsoft.com/en-us/power-platform/important-ch
+ anges-coming#deprecation-of-create-an-app-from-an-image-or-figma-file
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-create-an-app-from-an-image-or-figma-file
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

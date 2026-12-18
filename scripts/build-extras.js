@@ -1,0 +1,181 @@
+// Extra outputs built from data.json: a page per item, calendar (.ics) files, CSV downloads,
+// the calendar page and the embed page. Called by build-pages.js.
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.join(__dirname, "..");
+const REPO = "https://github.com/IYogeshAnand/retirement-radar";
+
+const write = (rel, text) => { const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, text); };
+
+// ---------- calendar (.ics) ----------
+const icsText = s => String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+function fold(line) { // RFC 5545: lines over 75 bytes continue on the next line, starting with a space
+  const out = []; let cur = "";
+  for (const ch of line) {
+    if (Buffer.byteLength(cur + ch) > 74) { out.push(cur); cur = " " + ch; } else cur += ch;
+  }
+  return out.concat(cur).join("\r\n");
+}
+function ics(name, list, stamp) {
+  const next = d => new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Retirement Radar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    "X-WR-CALNAME:" + icsText(name), "X-PUBLISHED-TTL:PT12H", "REFRESH-INTERVAL;VALUE=DURATION:PT12H"];
+  for (const x of list) {
+    lines.push("BEGIN:VEVENT", "UID:" + icsText(x.id) + "@retirement-radar", "DTSTAMP:" + stamp.replace(/-/g, "") + "T060000Z",
+      "DTSTART;VALUE=DATE:" + x.d.replace(/-/g, ""), "DTEND;VALUE=DATE:" + next(x.d),
+      "SUMMARY:" + icsText(x.p + ": " + x.t), "DESCRIPTION:" + icsText((x.m ? "Month only (shown on the 1st). " : "") + x.k + ". " + x.s + "\n" + x.u),
+      "URL:" + x.u, "TRANSP:TRANSPARENT", "END:VEVENT");
+  }
+  lines.push("END:VCALENDAR");
+  return lines.map(fold).join("\r\n") + "\r\n";
+}
+
+// ---------- CSV ----------
+const csvCell = v => { const s = String(v ?? ""); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+function csv(list, today, site) {
+  const head = ["Product", "Title", "Date", "Month only", "Type", "Status", "Summary", "Microsoft Learn link", "Details page", "Listed since"];
+  const rows = list.map(x => [x.p, x.t, x.d || "", x.m ? "Yes" : "", x.k, !x.d ? "No date" : x.d >= today ? "Upcoming" : "In effect", x.s, x.u, x.l ? site + "item/" + x.l + "/" : "", x.n || ""]);
+  return "\uFEFF" + [head].concat(rows).map(r => r.map(csvCell).join(",")).join("\r\n") + "\r\n"; // BOM so Excel reads UTF-8
+}
+
+// ---------- page shell ----------
+function shell(H, { pre, title, desc, url, ld, body }) {
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${H.esc(title)} | Retirement Radar</title>
+<meta name="description" content="${H.esc(desc)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
+<meta property="og:title" content="${H.esc(title)}"><meta property="og:description" content="${H.esc(desc)}">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="${pre}favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}prefs.js"></script>
+${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
+${body}
+<footer><div class="wrap">
+  <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+  <p><span data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</span> <span data-i18n="made_by">Made by the creator of</span> <a href="${H.DR}">Dr. CRM</a>. <a href="${REPO}" data-i18n="source">Source on GitHub</a>.</p>
+</div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
+</body></html>
+`;
+}
+
+function reportUrl(x) {
+  const title = "Wrong date: " + x.p + " - " + x.t;
+  const body = `Item: ${x.t}\nProduct: ${x.p}\nDate shown: ${x.d || "none"}\nMicrosoft Learn: ${x.u}\n\nCorrect date and where you saw it:\n`;
+  return REPO + "/issues/new?title=" + encodeURIComponent(title.slice(0, 200)) + "&body=" + encodeURIComponent(body);
+}
+
+// ---------- item page ----------
+function itemPage(H, x, src, related, today) {
+  const url = H.SITE + "item/" + x.l + "/";
+  const status = !x.d ? "" : x.d >= today ? "Retiring" : "In effect since";
+  const title = `${x.t} - ${src.full}${x.d ? ` (${H.fmt(x)})` : ""}`;
+  const desc = `${src.full}: ${x.t}. ${status ? status + " " + H.fmt(x) + ". " : ""}${x.s}`.slice(0, 300);
+  const hist = (x.h || []).map(h => `<li><span data-i18n="moved_t" data-i18n-v='${H.esc(JSON.stringify({ a: h.f || "-", b: h.t || "-" }))}'>Microsoft moved the date from ${H.esc(h.f || "-")} to ${H.esc(h.t || "-")}</span> <span class="cnt">(${H.esc(h.on)})</span></li>`).join("");
+  const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, url, description: desc, isPartOf: { "@type": "WebSite", name: "Retirement Radar", url: H.SITE },
+    breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Retirement Radar", item: H.SITE }, { "@type": "ListItem", position: 2, name: src.full, item: H.SITE + src.slug + "/" }, { "@type": "ListItem", position: 3, name: x.t, item: url }] } };
+  const body = `  <p class="crumb"><a href="../../" data-i18n="all_products">All products</a> / <a href="../../${src.slug}/">${H.esc(src.full)}</a></p>
+  <h1 class="ih">${H.esc(x.t)}</h1>
+  <div class="facts">
+    <div><b class="big ${!x.d ? "" : x.d >= today ? "hot" : ""}">${x.d ? `<span data-date="${x.d}"${x.m ? " data-m" : ""}>${H.esc(H.fmt(x))}</span>` : `<span data-i18n="no_date">No date</span>`}</b><span class="cnt" id="cd" data-d="${x.d || ""}"></span></div>
+    <div><span class="tag">${H.esc(src.full)}</span> <span data-i18n="k_${x.k}">${H.esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""} ${H.movedTag(x)}</div>
+  </div>
+  <p class="lede">${H.esc(x.s)}</p>
+  <div class="row pact">
+    <a class="btn pri" href="${H.esc(x.u)}" data-i18n="it_read">Read on Microsoft Learn</a>
+    ${x.d ? `<a class="btn" href="event.ics" data-i18n="it_add">Add to calendar</a>` : ""}
+    <a class="btn" href="${H.esc(reportUrl(x))}" data-i18n="report">Report a wrong date</a>
+  </div>
+  ${hist ? `<h2 class="m" data-i18n="it_hist">Date history</h2><ul>${hist}</ul>` : ""}
+  <p class="cnt">${x.n ? `<span data-i18n="it_seen" data-i18n-v='{"d":"${x.n}"}'>Listed here since ${H.esc(x.n)}</span>` : `<span data-i18n="it_launch">Listed since the site started</span>`}</p>
+</div></header>
+<main><div class="wrap">
+${related.length ? `<h2 class="m" data-i18n="it_more" data-i18n-v='${H.esc(JSON.stringify({ p: src.full }))}'>More from ${H.esc(src.full)}</h2>` + related.map(r => H.card(r, today, "../../")).join("\n") : ""}
+</div></main>
+<section class="prods"><div class="wrap"><a class="promo" href="${H.DR}"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a></div></section>
+<script>(function(){var e=document.getElementById("cd"),d=e.getAttribute("data-d");if(!d)return;function f(){var t=new Date();t=Date.UTC(t.getFullYear(),t.getMonth(),t.getDate());var n=Math.round((Date.parse(d)-t)/864e5);e.textContent=" · "+(n>0?(n===1?RR.t("in_day"):RR.t("in_days",{n:n})):n===0?RR.t("today_w"):RR.t("days_ago",{n:-n}))}f();document.addEventListener("rr-prefs",f)})()</script>`;
+  return shell(H, { pre: "../../", title, desc, url, ld, body });
+}
+
+// ---------- calendar page ----------
+function calendarPage(H, sources, items) {
+  const http = f => H.SITE + f;
+  const row = (label, file, n) => `<li><b>${label}</b> <span class="cnt">(${n})</span><br><code>${http(file)}</code>
+    <a class="btn" href="${http(file).replace(/^https:/, "webcal:")}" data-i18n="cal_open">Subscribe</a> <button class="btn" type="button" data-copy="${http(file)}" data-i18n="cal_copy">Copy link</button></li>`;
+  const dated = p => items.filter(x => x.d && (!p || x.p === p)).length;
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="cal_h1">Add retirement dates to your calendar</h1>
+  <p class="lede" data-i18n="cal_lede">Subscribe once and every Dynamics 365 and Power Platform retirement date appears in Outlook, Google or Apple Calendar. The calendar updates itself every day.</p>
+  <div class="feedbox"><ol>
+    <li data-i18n="cal_outlook_h"><b>Outlook:</b> Calendar → <i>Add calendar → Subscribe from web</i>, paste the link.</li>
+    <li data-i18n="cal_google_h"><b>Google Calendar:</b> <i>Other calendars → + → From URL</i>, paste the link.</li>
+    <li data-i18n="cal_apple_h"><b>Apple Calendar:</b> <i>File → New Calendar Subscription</i>, paste the link.</li>
+  </ol></div>
+</div></header>
+<main><div class="wrap"><ul class="cals">
+${row(`<span data-i18n="cal_all">All products</span>`, "calendar.ics", dated())}
+${sources.map(s => row(H.esc(s.full), s.slug + "/calendar.ics", dated(s.product))).join("\n")}
+</ul></div></main>`;
+  return shell(H, { pre: "../", title: "Dynamics 365 and Power Platform retirement calendar (Outlook, Google, Apple)", desc: "Free calendar subscription with every Dynamics 365 and Power Platform deprecation and retirement date. Works in Outlook, Google Calendar and Apple Calendar. Updated daily.", url: H.SITE + "calendar/", body });
+}
+
+// ---------- embed page ----------
+function embedPage(H, sources) {
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="emb_h1">Show upcoming retirements on your site</h1>
+  <p class="lede" data-i18n="emb_lede">Free widget for blogs, intranets and SharePoint pages. It updates itself every day.</p>
+  <div class="feedbox">
+    <div class="row"><label><span data-i18n="emb_prod">Product</span> <select id="ep"><option value="" data-i18n="cal_all">All products</option>${sources.map(s => `<option value="${s.slug}">${H.esc(s.full)}</option>`).join("")}</select></label>
+    <label><span data-i18n="emb_n">How many</span> <select id="en"><option>3</option><option selected>5</option><option>8</option><option>10</option></select></label>
+    <label><span data-i18n="theme">Theme</span> <select id="et"><option value="dark" data-i18n="dark">Dark</option><option value="light" data-i18n="light">Light</option></select></label></div>
+    <p><b data-i18n="emb_code">Copy this code into your page</b></p>
+    <code id="ec"></code><button class="btn pri" type="button" id="ecopy" data-i18n="r_copy">Copy</button>
+  </div>
+  <iframe id="ef" title="Retirement Radar widget" style="width:100%;max-width:420px;height:420px;border:0;border-radius:12px"></iframe>
+</div></header>
+<script>(function(){var B=${JSON.stringify(H.SITE)};function u(){var p=document.getElementById("ep").value,n=document.getElementById("en").value,t=document.getElementById("et").value;var s=B+"widget.html?n="+n+"&theme="+t+(p?"&p="+p:"");document.getElementById("ef").src=s;var h=Math.round(90+n*62);document.getElementById("ef").style.height=h+"px";document.getElementById("ec").textContent='<iframe src="'+s+'" title="Upcoming Microsoft retirements" style="width:100%;max-width:420px;height:'+h+'px;border:0" loading="lazy"></iframe>'}["ep","en","et"].forEach(function(i){document.getElementById(i).onchange=u});document.getElementById("ecopy").onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById("ec").textContent).then(function(){b.textContent=RR.t("r_copied")})};u()})()</script>`;
+  return shell(H, { pre: "../", title: "Free widget: upcoming Dynamics 365 and Power Platform retirements", desc: "Embed a free, self-updating list of upcoming Dynamics 365 and Power Platform retirements on your blog, intranet or SharePoint page.", url: H.SITE + "embed/", body });
+}
+
+function buildExtras({ data, sources, items, today, helpers: H }) {
+  const urls = [];
+  const yearAgo = new Date(Date.parse(today) - 365 * 864e5).toISOString().slice(0, 10);
+  const calList = p => items.filter(x => x.d && x.d >= yearAgo && (!p || x.p === p)).sort((a, b) => a.d.localeCompare(b.d));
+
+  write("calendar.ics", ics("Microsoft retirements (Retirement Radar)", calList(), data.updated));
+  write("all.csv", csv(items.slice().sort((a, b) => (a.d || "9").localeCompare(b.d || "9")), today, H.SITE));
+  for (const s of sources) {
+    write(s.slug + "/calendar.ics", ics(s.full + " retirements (Retirement Radar)", calList(s.product), data.updated));
+    write(s.slug + "/items.csv", csv(items.filter(x => x.p === s.product).sort((a, b) => (a.d || "9").localeCompare(b.d || "9")), today, H.SITE));
+  }
+
+  // One page per item. Remove pages of items Microsoft dropped.
+  const keep = new Set(items.filter(x => x.l).map(x => x.l));
+  const itemDir = path.join(ROOT, "item");
+  if (fs.existsSync(itemDir)) for (const d of fs.readdirSync(itemDir)) if (!keep.has(d)) fs.rmSync(path.join(itemDir, d), { recursive: true, force: true });
+  let n = 0;
+  for (const x of items) {
+    if (!x.l) continue;
+    const src = sources.find(s => s.product === x.p) || { full: x.p, slug: "" };
+    const same = items.filter(y => y.p === x.p && y !== x && y.d);
+    const related = same.filter(y => y.d >= today).sort((a, b) => a.d.localeCompare(b.d)).concat(same.filter(y => y.d < today).sort((a, b) => b.d.localeCompare(a.d))).slice(0, 5);
+    write("item/" + x.l + "/index.html", itemPage(H, x, src, related, today));
+    if (x.d) write("item/" + x.l + "/event.ics", ics(x.p + ": " + x.t, [x], data.updated));
+    urls.push({ loc: H.SITE + "item/" + x.l + "/", lastmod: (x.h && x.h.length ? x.h[x.h.length - 1].on : x.n) || data.updated });
+    n++;
+  }
+
+  write("calendar/index.html", calendarPage(H, sources, items));
+  write("embed/index.html", embedPage(H, sources));
+  urls.push({ loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  return { urls, items: n };
+}
+
+module.exports = { buildExtras };

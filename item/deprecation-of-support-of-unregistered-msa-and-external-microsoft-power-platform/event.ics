@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of support of unregistered MSA an
+ d External Microsoft Entra users in Dataverse
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-support-of-unregistered-msa-and-external
+ -microsoft-entra-users-in-dataverse@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Power Platform: Deprecation of support of unregistered MSA and Ext
+ ernal Microsoft Entra users in Dataverse
+DESCRIPTION:Month only (shown on the 1st). Removal. As part of our ongoing
+  efforts to enhance the security and performance of Dataverse platform\, 
+ we're announcing deprecation of support to unregistered MSA and externals
+  Microsoft Entra users in Dataverse due to its relative obscurity and com
+ plexity associated with this feature in authorization scenario.\nhttps://
+ learn.microsoft.com/en-us/power-platform/important-changes-coming#depreca
+ tion-of-support-of-unregistered-msa-and-external-microsoft-entra-users-in
+ -dataverse
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-support-of-unregistered-msa-and-external-microsoft-ent
+ ra-users-in-dataverse
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

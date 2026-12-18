@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Omnichannel for Customer Service on Unified
+  Service Desk is deprecated and will be removed in October 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:omnichannel-for-customer-service-on-unified-service-d
+ esk-is-deprecated-and-will-be-removed-in-october-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Customer Service: Omnichannel for Customer Service on Unified Serv
+ ice Desk is deprecated and will be removed in October 2025
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 4\, 20
+ 24\, Omnichannel for Customer Service on Unified Service Desk is deprecat
+ ed. Support is available until April 2025. The app will be removed from a
+ ll environments by October 2025.\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/customer-service/deprecations-customer-service#omnichannel-for-cus
+ tomer-service-on-unified-service-desk-is-deprecated-and-will-be-removed-i
+ n-october-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-for-customer-service-on-unified-servic
+ e-desk-is-deprecated-and-will-be-removed-in-october-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

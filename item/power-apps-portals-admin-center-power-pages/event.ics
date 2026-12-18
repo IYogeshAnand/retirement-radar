@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Power Apps portals admin center
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:power-apps-portals-admin-center@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:Power Pages: Power Apps portals admin center
+DESCRIPTION:Month only (shown on the 1st). Removal. The Power Apps portals
+  admin center is deprecated and no longer available as of June 2023. Use 
+ the new Power Pages admin hub in the Power Platform admin center.\nhttps:
+ //learn.microsoft.com/en-us/power-pages/important-changes-deprecations#po
+ wer-apps-portals-admin-center
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#power-apps-portals-admin-center
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Journeys: LinkedIn lead generation
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-journeys:linkedin-lead-generation@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241202
+DTEND;VALUE=DATE:20241203
+SUMMARY:Customer Insights - Journeys: LinkedIn lead generation
+DESCRIPTION:Removal. Feature removed due to changes in underlying LinkedIn
+  API. May be evaluated for adding to real-time journeys in a future relea
+ se.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/jour
+ neys/removed-deprecated-features#linkedin-lead-generation
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/journe
+ ys/removed-deprecated-features#linkedin-lead-generation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

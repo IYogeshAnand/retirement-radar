@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Expose a Microsoft page as a SOA
+ P endpoint (disabled by default)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:soap-on-baseapp-pages@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Business Central - Platform: Expose a Microsoft page as a SOAP end
+ point (disabled by default)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: A UI page isn
+ 't an API\, so changes to them can happen in a release without being cons
+ idered a breaking change. However\, for customers who expose Microsoft UI
+  pages as web service endpoints\, a UI change can feel like a breaking ch
+ ange for an integration built on this endpoint.\nhttps://learn.microsoft.
+ com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-featu
+ res-platform#soap-on-baseapp-pages
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#soap-on-baseapp-pages
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

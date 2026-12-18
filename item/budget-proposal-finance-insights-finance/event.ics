@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Budget proposal (Finance insights)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:budget-proposal-finance-insights@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251031
+DTEND;VALUE=DATE:20251101
+SUMMARY:Finance: Budget proposal (Finance insights)
+DESCRIPTION:Removal. Low adoption and dependency on deprecated components 
+ (Data Lake Writer). Strategic shift toward Business performance planning.
+ \nhttps://learn.microsoft.com/en-us/dynamics365/finance/get-started/remov
+ ed-deprecated-features-finance#budget-proposal-finance-insights
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#budget-proposal-finance-insights
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

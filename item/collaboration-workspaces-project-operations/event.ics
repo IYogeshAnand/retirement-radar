@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Operations: Collaboration workspaces
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:project-operations:collaboration-workspaces@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:Project Operations: Collaboration workspaces
+DESCRIPTION:Deprecation. Deprecated due to low usage. Customers using Proj
+ ect Operations Integrated with ERP scenarios can useCollaboration with Of
+ fice Groups.\nhttps://learn.microsoft.com/en-us/dynamics365/project-opera
+ tions/whats-new/removed-depreciated-features-project#collaboration-worksp
+ aces
+URL:https://learn.microsoft.com/en-us/dynamics365/project-operations/whats
+ -new/removed-depreciated-features-project#collaboration-workspaces
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

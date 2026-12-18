@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Microsoft Entra Authentication L
+ ibrary (ADAL) and Azure AD graph API
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:microsoft-entra-authentication-library-adal-and-azure-ad-g
+ raph-api-1@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200630
+DTEND;VALUE=DATE:20200701
+SUMMARY:Business Central - Platform: Microsoft Entra Authentication Librar
+ y (ADAL) and Azure AD graph API
+DESCRIPTION:Removal. The Microsoft Entra Authentication Library (ADAL) and
+  Azure AD graph API make it easy for developers to add identity capabilit
+ ies to their applications\, including integrating to Business Central.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/u
+ pgrade/deprecated-features-platform#microsoft-entra-authentication-librar
+ y-adal-and-azure-ad-graph-api-1
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#microsoft-entra-authentication-li
+ brary-adal-and-azure-ad-graph-api-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

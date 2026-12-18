@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Portals search using Lucene.NET search
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:portals-search-using-lucenenet-search@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Power Pages: Portals search using Lucene.NET search
+DESCRIPTION:Deprecation. Starting with website version 9.4.4.xx\, portal s
+ earch uses Dataverse search as a default search provider for all new port
+ als. Lucene.NET search is deprecated\; however\, existing portals that us
+ e Lucene.NET search won't be affected. We recommend that users migrate to
+  Dataverse search.\nhttps://learn.microsoft.com/en-us/power-pages/importa
+ nt-changes-deprecations#portals-search-using-lucenenet-search
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#portals-search-using-lucenenet-search
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

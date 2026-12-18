@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 Home is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365-home-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210630
+DTEND;VALUE=DATE:20210701
+SUMMARY:Power Platform: Dynamics 365 Home is deprecated
+DESCRIPTION:Deprecation. Effective March 2020\, the home page for Dynamics
+  365 applications (https://home.dynamics.com) is deprecated and won't be 
+ available on or after June 30\, 2021. The Microsoft 365 apps page (https:
+ //www.office.com/apps) will replace it and provide users with a single pa
+ ge for productivity and business applications.\nhttps://learn.microsoft.c
+ om/en-us/power-platform/important-changes-coming#dynamics-365-home-is-dep
+ recated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365-home-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

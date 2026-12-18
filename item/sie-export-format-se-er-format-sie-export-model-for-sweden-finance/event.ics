@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: SIE export format (SE) ER format\, SIE export model 
+ for Sweden
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:sie-export-format-se-er-format-sie-export-model-for-sweden@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: SIE export format (SE) ER format\, SIE export model for S
+ weden
+DESCRIPTION:Deprecation. Replaced by Standard Import and Export SIE TXT (S
+ E) ER format and Standard Import and Export SIE model under the Ledger ac
+ counting reports model. For more information\, see Export financial infor
+ mation (SIE).\nhttps://learn.microsoft.com/en-us/dynamics365/finance/get-
+ started/removed-deprecated-features-finance#sie-export-format-se-er-forma
+ t-sie-export-model-for-sweden
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sie-export-format-se-er-format-sie-export
+ -model-for-sweden
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Migration from deprecated libr
+ aries – WindowsAzure.Storage and Microsoft.Azure.Storage to Azure.Stora
+ ge.Blobs
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:migration-from-deprecated-libraries--windowsazurestorage-
+ and-microsoftazurestorage-to-azurestorageblobs@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Finance & Operations platform: Migration from deprecated libraries
+  – WindowsAzure.Storage and Microsoft.Azure.Storage to Azure.Storage.Bl
+ obs
+DESCRIPTION:Month only (shown on the 1st). Removal. Improve platform secur
+ ity\, and remove the dependency on deprecated NuGet packages:WindowsAzure
+ .Storage (v9.3.3) (together with Microsoft.WindowsAzure.StorageClient.dll
+  6.0.6002.18488 and Microsoft.WindowsAzure.Storage.dll 9.3.2.0)Microsoft.
+ Azure.Storage.Common (v11.xx)Microsoft.Azure.Storage.Blob…\nhttps://lea
+ rn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/rem
+ oved-deprecated-features-platform-updates#migration-from-deprecated-libra
+ ries--windowsazurestorage-and-microsoftazurestorage-to-azurestorageblobs
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#migration-from-de
+ precated-libraries--windowsazurestorage-and-microsoftazurestorage-to-azur
+ estorageblobs
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

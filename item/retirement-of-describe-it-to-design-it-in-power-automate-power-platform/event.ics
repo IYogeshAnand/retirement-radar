@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Retirement of Describe it to design it in Pow
+ er Automate
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:retirement-of-describe-it-to-design-it-in-power-automat
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Describe it to design it in Power Au
+ tomate
+DESCRIPTION:Retirement. On November 30\, 2026\, Describe it to design it i
+ n Power Automate retires for all customers. This option lets makers creat
+ e a cloud flow by describing what they want to automate.\nhttps://learn.m
+ icrosoft.com/en-us/power-platform/important-changes-coming#retirement-of-
+ describe-it-to-design-it-in-power-automate
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-describe-it-to-design-it-in-power-automate
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

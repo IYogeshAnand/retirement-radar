@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Retirement of Copilot in the designer for clo
+ ud flows and agent flows
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:retirement-of-copilot-in-the-designer-for-cloud-flows-a
+ nd-agent-flows@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Copilot in the designer for cloud fl
+ ows and agent flows
+DESCRIPTION:Retirement. On November 30\, 2026\, Microsoft retires Copilot 
+ in the designer for all customers in cloud flows and agent flows. This fe
+ ature is the Copilot pane in the flow designer. It lets makers build and 
+ edit flows by chatting\, ask questions about a flow\, get help writing ex
+ pressions\, and troubleshoot errors.\nhttps://learn.microsoft.com/en-us/p
+ ower-platform/important-changes-coming#retirement-of-copilot-in-the-desig
+ ner-for-cloud-flows-and-agent-flows
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

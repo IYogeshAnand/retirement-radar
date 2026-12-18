@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Human Resources: Production environment provisioning on Human
+  resources (stand-alone)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:human-resources:production-environment-provisioning-on-human-resources
+ -stand-alone@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220701
+DTEND;VALUE=DATE:20220702
+SUMMARY:Human Resources: Production environment provisioning on Human reso
+ urces (stand-alone)
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Replaced with envi
+ ronment provisioning on the finance and operations infrastructure. To lea
+ rn more about the infrastructure merge\, see Dynamics 365 Human resource 
+ infrastructure merge FAQ.\nhttps://learn.microsoft.com/en-us/dynamics365/
+ human-resources/get-started/removed-deprecated-features-hr#production-env
+ ironment-provisioning-on-human-resources-stand-alone
+URL:https://learn.microsoft.com/en-us/dynamics365/human-resources/get-star
+ ted/removed-deprecated-features-hr#production-environment-provisioning-on
+ -human-resources-stand-alone
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

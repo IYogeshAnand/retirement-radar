@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Anonymous access is disabled f
+ or Finance and Operations managed storage accounts
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:anonymous-access-is-disabled-for-finance-and-operations-m
+ anaged-storage-accounts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250505
+DTEND;VALUE=DATE:20250506
+SUMMARY:Finance & Operations platform: Anonymous access is disabled for Fi
+ nance and Operations managed storage accounts
+DESCRIPTION:Change. As part of our ongoing commitment to strengthening sec
+ urity\, a recent review has identified that some storage accounts are cur
+ rently configured to allow anonymous access. To enhance the protection of
+  data\, anonymous access is disabled for the storage accounts. Anonymous 
+ access presents a potential security risk.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-fe
+ atures-platform-updates#anonymous-access-is-disabled-for-finance-and-oper
+ ations-managed-storage-accounts
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#anonymous-access-
+ is-disabled-for-finance-and-operations-managed-storage-accounts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

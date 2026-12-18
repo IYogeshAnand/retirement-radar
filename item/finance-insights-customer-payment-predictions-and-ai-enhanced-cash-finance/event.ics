@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Finance insights: Customer payment predictions and A
+ I-enhanced cash flow forecasting
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:finance-insights-customer-payment-predictions-and-ai-enhanced-
+ cash-flow-forecasting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Finance: Finance insights: Customer payment predictions and AI-enh
+ anced cash flow forecasting
+DESCRIPTION:Removal. Finance insights is built on legacy AI Builder predic
+ tion models. Microsoft is focusing investment on analytics and agent capa
+ bilities in Dynamics 365 Finance.\nhttps://learn.microsoft.com/en-us/dyna
+ mics365/finance/get-started/removed-deprecated-features-finance#finance-i
+ nsights-customer-payment-predictions-and-ai-enhanced-cash-flow-forecastin
+ g
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#finance-insights-customer-payment-predict
+ ions-and-ai-enhanced-cash-flow-forecasting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Bank Reconciliation Worksheet an
+ d Deposits in North American versions (US\, CA\, MX)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:bank-reconciliation-worksheet-and-deposits-in-north-american-ve
+ rsions-us-ca-mx@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Business Central - Base App: Bank Reconciliation Worksheet and Dep
+ osits in North American versions (US\, CA\, MX)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: We're standa
+ rdizing the features for reconciling bank accounts and making cash deposi
+ ts\, so that more country versions can benefit from them. Learn more in S
+ tandardizing the bank reconciliation process in North American versions.\
+ nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro
+ /upgrade/deprecated-features-w1#bank-reconciliation-worksheet-and-deposit
+ s-in-north-american-versions-us-ca-mx
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#bank-reconciliation-worksheet-and-depos
+ its-in-north-american-versions-us-ca-mx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

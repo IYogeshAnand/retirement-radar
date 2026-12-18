@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of SQL server connector's V1 acti
+ ons
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-sql-server-connectors-v1-actions@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:Power Platform: Deprecation of SQL server connector's V1 actions
+DESCRIPTION:Retirement. The SQL server connector's V1 actions are being re
+ tired and starting 30 June 2025 these actions will no longer be supported
+  and will be disabled.\nhttps://learn.microsoft.com/en-us/power-platform/
+ important-changes-coming#deprecation-of-sql-server-connectors-v1-actions
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-sql-server-connectors-v1-actions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

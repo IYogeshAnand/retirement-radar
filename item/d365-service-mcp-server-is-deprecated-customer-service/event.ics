@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: D365 Service MCP Server is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:d365-service-mcp-server-is-deprecated@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:Customer Service: D365 Service MCP Server is deprecated
+DESCRIPTION:Removal. As of November 24\, 2025\, the D365 Service MCP Serve
+ r is deprecated and will be removed in a future release. We recommend tha
+ t you use the new Dynamics 365 Customer Service MCP Server and remove the
+  deprecated tool.\nhttps://learn.microsoft.com/en-us/dynamics365/customer
+ -service/deprecations-customer-service#d365-service-mcp-server-is-depreca
+ ted
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#d365-service-mcp-server-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

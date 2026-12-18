@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dynamics 365 (Preview) app for Windows is dep
+ recated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dynamics-365-preview-app-for-windows-is-deprecated@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220620
+DTEND;VALUE=DATE:20220621
+SUMMARY:Power Platform: Dynamics 365 (Preview) app for Windows is deprecat
+ ed
+DESCRIPTION:Deprecation. The Microsoft Dynamics 365 (Preview) app for Wind
+ ows was deprecated on June 20\, 2022. The app is no longer supported.\nht
+ tps://learn.microsoft.com/en-us/power-platform/important-changes-coming#d
+ ynamics-365-preview-app-for-windows-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dynamics-365-preview-app-for-windows-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

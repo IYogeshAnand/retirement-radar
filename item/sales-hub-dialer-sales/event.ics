@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Sales Hub Dialer
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:sales-hub-dialer@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sales: Sales Hub Dialer
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective July 2026\, 
+ the Sales Hub Dialer (preview) is deprecated and removed from all environ
+ ments. The Sales Hub Dialer was an embedded softphone available in previe
+ w that allowed sellers to make and receive calls directly within the Sale
+ s Hub app by using dedicated phone numbers.\nhttps://learn.microsoft.com/
+ en-us/dynamics365/sales/deprecations-sales#sales-hub-dialer
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sales-hub-dialer
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

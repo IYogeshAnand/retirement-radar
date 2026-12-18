@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Environment status summary
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:environment-status-summary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:Customer Insights - Data: Environment status summary
+DESCRIPTION:Change. Replaced by Performance dashboard.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fea
+ tures-customer-insights#environment-status-summary
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#environment-status-summary
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

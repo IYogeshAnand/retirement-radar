@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Web Service Access Keys (Basic A
+ uth) for Business Central Online
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:accesskeys@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Business Central - Platform: Web Service Access Keys (Basic Auth) 
+ for Business Central Online
+DESCRIPTION:Removal. The following feature will be removed with Business C
+ entral 2022 release wave 1.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/business-central/dev-itpro/upgrade/deprecated-features-platform#accessk
+ eys
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#accesskeys
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

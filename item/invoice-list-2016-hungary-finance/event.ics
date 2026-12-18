@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Invoice list 2016 (Hungary)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:invoice-list-2016-hungary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Invoice list 2016 (Hungary)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#invoice-list-2016-hungary
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#invoice-list-2016-hungary
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

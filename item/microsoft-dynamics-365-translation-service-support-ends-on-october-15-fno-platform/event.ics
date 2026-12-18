@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Microsoft Dynamics 365 Transla
+ tion Service support ends on October 15\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:dts-deprecation@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251015
+DTEND;VALUE=DATE:20251016
+SUMMARY:Finance & Operations platform: Microsoft Dynamics 365 Translation 
+ Service support ends on October 15\, 2025
+DESCRIPTION:Deprecation. Microsoft Dynamics 365 Translation Service (DTS) 
+ is deprecated. This service will reach end-of-support on October 15\, 202
+ 5\, and will no longer be available after this date. If you're an existin
+ g user of the Dynamics 365 Translation Service\, you are no longer able t
+ o access it after October 15\, 2025.\nhttps://learn.microsoft.com/en-us/d
+ ynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features
+ -platform-updates#dts-deprecation
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#dts-deprecation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

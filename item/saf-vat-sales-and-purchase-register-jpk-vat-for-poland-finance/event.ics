@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: SAF VAT sales and purchase register (JPK_VAT) for Po
+ land
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland
+DESCRIPTION:Deprecation. Replaced with the new\, regulatory-required VAT d
+ eclaration with registers (JPK-V7\, VDEK).\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/finance/get-started/removed-deprecated-features-finance#
+ saf-vat-sales-and-purchase-register-jpk_vat-for-poland
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#saf-vat-sales-and-purchase-register-jpk_v
+ at-for-poland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

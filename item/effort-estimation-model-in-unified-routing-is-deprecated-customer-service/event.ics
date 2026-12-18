@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Effort estimation model in unified routing 
+ is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:effort-estimation-model-in-unified-routing-is-depreca
+ ted@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250602
+DTEND;VALUE=DATE:20250603
+SUMMARY:Customer Service: Effort estimation model in unified routing is de
+ precated
+DESCRIPTION:Removal. The effort estimation model in unified routing was de
+ precated on May 02\, 2025. The support for the feature ended and the feat
+ ure was removed on June 02\, 2025.\nhttps://learn.microsoft.com/en-us/dyn
+ amics365/customer-service/deprecations-customer-service#effort-estimation
+ -model-in-unified-routing-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#effort-estimation-model-in-unified-routing-is-depr
+ ecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

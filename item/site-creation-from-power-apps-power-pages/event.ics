@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Site creation from Power Apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:site-creation-from-power-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Power Pages: Site creation from Power Apps
+DESCRIPTION:Month only (shown on the 1st). Change. Starting September 2023
+ \, blank app portal creation from Power Apps will be redirected to Power 
+ Pages.\nhttps://learn.microsoft.com/en-us/power-pages/important-changes-d
+ eprecations#site-creation-from-power-apps
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#site-creation-from-power-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

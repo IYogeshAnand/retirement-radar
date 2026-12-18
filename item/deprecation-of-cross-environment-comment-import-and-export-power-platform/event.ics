@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of cross-environment comment impo
+ rt and export
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-cross-environment-comment-import-and-exp
+ ort@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Power Platform: Deprecation of cross-environment comment import an
+ d export
+DESCRIPTION:Removal. After January 11\, 2027\, the dedicated action for im
+ porting and exporting comments between environments in Power Platform com
+ ponent designers\, including the model-driven app designer\, won't be ava
+ ilable.\nhttps://learn.microsoft.com/en-us/power-platform/important-chang
+ es-coming#deprecation-of-cross-environment-comment-import-and-export
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-cross-environment-comment-import-and-export
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

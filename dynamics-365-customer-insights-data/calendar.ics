@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamics 365 Customer Insights - Data retirements (Retirement
+  Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:data-prep-report@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Customer Insights - Data: Data prep report
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-ins
+ ights/data/removed-deprecated-features-customer-insights#data-prep-report
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#data-prep-report
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:environment-status-summary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:Customer Insights - Data: Environment status summary
+DESCRIPTION:Change. Replaced by Performance dashboard.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fea
+ tures-customer-insights#environment-status-summary
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#environment-status-summary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:legacy-third-party-export-connectors@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Customer Insights - Data: Legacy third-party export connectors
+DESCRIPTION:Deprecation. These export connectors aren't in active developm
+ ent. Don't create new connections or export configurations that use them.
+ \nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/re
+ moved-deprecated-features-customer-insights#legacy-third-party-export-con
+ nectors
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#legacy-third-party-export-co
+ nnectors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:dialog-with-data@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Dialog with data
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To ask questions about your customer data in natural langua
+ ge from your own agent\, use the Customer Insights MCP Server.\nhttps://l
+ earn.microsoft.com/en-us/dynamics365/customer-insights/data/removed-depre
+ cated-features-customer-insights#dialog-with-data
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#dialog-with-data
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:create-segments-with-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Create segments with Copilot
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To create segments\, use quick segments or the segment buil
+ der.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/dat
+ a/removed-deprecated-features-customer-insights#create-segments-with-copi
+ lot
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#create-segments-with-copilot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:copilot-help-pane@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot help pane
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To get answers about Customer Insights - Data capabilities\
+ , use Ask Learn\, the AI assistant on Microsoft Learn.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fe
+ atures-customer-insights#copilot-help-pane
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-help-pane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:copilot-consent-settings@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot consent settings
+DESCRIPTION:Change. The Copilot features that use these settings are remov
+ ed. You don't need to change your consent settings before the removal.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/remov
+ ed-deprecated-features-customer-insights#copilot-consent-settings
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-consent-settings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

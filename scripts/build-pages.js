@@ -12,17 +12,24 @@ const MON = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", t
 const DAY = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const fmt = x => (x.m ? MON : DAY).format(new Date(x.d + "T00:00:00Z"));
 
-function card(x, today) {
+function movedTag(x) {
+  const m = x.h && x.h[x.h.length - 1];
+  if (!m) return "";
+  const a = m.f || "-", b = m.t || "-";
+  return `<span class="tag moved" data-i18n="moved" title="${esc(a)} → ${esc(b)}">Date moved</span>`;
+}
+
+function card(x, today, pre = "../") {
   const cls = !x.d ? "" : x.d >= today ? "f" : "p";
   const when = x.d ? `<b data-i18n="${x.d >= today ? "w_coming" : "w_effect"}">${x.d >= today ? "Coming" : "In effect"}</b><span data-date="${x.d}"${x.m ? " data-m" : ""}>${esc(fmt(x))}</span>` : `<b data-i18n="no_date">No date</b><span data-i18n="given">given</span>`;
-  return `<article class="it ${cls}"><div class="when">${when}</div><div><h3>${esc(x.t)}</h3><p>${esc(x.s)}</p>` +
-    `<div class="meta"><span class="tag">${esc(x.p)}</span><span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
+  return `<article class="it ${cls}"><div class="when">${when}</div><div><h3>${x.l ? `<a href="${pre}item/${x.l}/">${esc(x.t)}</a>` : esc(x.t)}</h3><p>${esc(x.s)}</p>` +
+    `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span><span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
 }
 
 const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months" };
-function section(key, list, today) {
+function section(key, list, today, pre = "../") {
   if (!list.length) return "";
-  return `<h2 class="m"><span data-i18n="${key}">${EN[key]}</span> (${list.length})</h2>` + list.map(x => card(x, today)).join("\n");
+  return `<h2 class="m"><span data-i18n="${key}">${EN[key]}</span> (${list.length})</h2>` + list.map(x => card(x, today, pre)).join("\n");
 }
 
 function productLinks(sources, items, prefix) {
@@ -66,6 +73,7 @@ function productPage(src, sources, items, data, today) {
   <p class="crumb"><a href="../" data-i18n="all_products">All products</a> / ${esc(src.family)}</p>
   <h1 data-i18n="p_h1" data-i18n-v='${esc(JSON.stringify({ p: src.full }))}'>${esc(src.full)} deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='${esc(JSON.stringify({ p: esc(src.full), u: up.length, x: past.length, learn: `<a href="${esc(src.url)}">Microsoft Learn</a>`, d: data.updated }))}'>Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
+  <div class="row pact noprint"><button class="btn" type="button" onclick="window.print()" data-i18n="print">Print / Save as PDF</button><a class="btn" href="items.csv" download data-i18n="csv">Download CSV</a><a class="btn" href="../calendar/" data-i18n="cal">Calendar</a></div>
   <a class="promo" href="${DR}"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
 </div></header>
 <main><div class="wrap">
@@ -178,7 +186,7 @@ function buildPages() {
   const up = items.filter(x => x.d && x.d >= today && x.d <= in365).sort((a, b) => a.d.localeCompare(b.d));
   const recent = items.filter(x => x.d && x.d < today && x.d >= in90).sort((a, b) => b.d.localeCompare(a.d));
   let home = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-  home = replaceBetween(home, "LIST", section("s_coming12", up, today) + section("s_last90", recent, today));
+  home = replaceBetween(home, "LIST", section("s_coming12", up, today, "") + section("s_last90", recent, today, ""));
   home = replaceBetween(home, "PRODS", productLinks(sources, items, ""));
   fs.writeFileSync(path.join(ROOT, "index.html"), home);
 
@@ -187,12 +195,13 @@ function buildPages() {
   fs.mkdirSync(path.join(ROOT, "rss"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "rss", "index.html"), rssPage(list, sources, items, today));
 
-  const urls = [{ loc: SITE, lastmod: data.updated }, { loc: SITE + "rss/", lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })));
+  const extra = require("./build-extras").buildExtras({ data, sources, items, today, helpers: module.exports });
+  const urls = [{ loc: SITE, lastmod: data.updated }, { loc: SITE + "rss/", lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })), extra.urls);
   fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><changefreq>daily</changefreq></url>`).join("\n") + `\n</urlset>\n`);
-  console.log(`Built ${sources.length} product pages, home page list, RSS feed and page, sitemap.xml`);
+  console.log(`Built ${sources.length} product pages, ${extra.items} item pages, home page list, RSS, calendars, CSV, sitemap.xml`);
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages };
+module.exports = { buildPages, esc, fmt, card, section, productLinks, movedTag, SITE, DR };

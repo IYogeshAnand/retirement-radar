@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Universal Resource Scheduling: Deprecated: Configuration to a
+ utomatically create a booking when an appointment is created
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:urs:deprecated-configuration-to-automatically-create-a-booking-when-an
+ -appointment-is-created@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Universal Resource Scheduling: Deprecated: Configuration to automa
+ tically create a booking when an appointment is created
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective from Apr
+ il 01\, 2021\, the configuration to automatically create a booking when a
+ n appointment is created is deprecated. Customers who already use the new
+  schedule board should start moving to the improved way of including appo
+ intments without needing corresponding bookings.\nhttps://learn.microsoft
+ .com/en-us/dynamics365/common-scheduler/deprecations#deprecated-configura
+ tion-to-automatically-create-a-booking-when-an-appointment-is-created
+URL:https://learn.microsoft.com/en-us/dynamics365/common-scheduler/depreca
+ tions#deprecated-configuration-to-automatically-create-a-booking-when-an-
+ appointment-is-created
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

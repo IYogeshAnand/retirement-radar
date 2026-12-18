@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Copilot in Dynamics 365 Sales in full-screen view
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:copilot-in-dynamics-365-sales-in-full-screen-view@retirement-rad
+ ar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Sales: Copilot in Dynamics 365 Sales in full-screen view
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective Septembe
+ r 2025\, the full-screen view of Copilot in Dynamics 365 Sales is depreca
+ ted region-wise. After the deprecation\, you can no longer select\, view\
+ , or use Copilot option in app’s site map.\nhttps://learn.microsoft.com
+ /en-us/dynamics365/sales/deprecations-sales#copilot-in-dynamics-365-sales
+ -in-full-screen-view
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #copilot-in-dynamics-365-sales-in-full-screen-view
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: XML URL resolution in Data man
+ agement
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:xml-url-resolution-in-data-management@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Finance & Operations platform: XML URL resolution in Data manageme
+ nt
+DESCRIPTION:Month only (shown on the 1st). Deprecation. We're removing sup
+ port for XML URL resolution since it was identified as a potential securi
+ ty vulnerability. This change means that external resources associated wi
+ th XML files are no longer resolved.\nhttps://learn.microsoft.com/en-us/d
+ ynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features
+ -platform-updates#xml-url-resolution-in-data-management
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#xml-url-resolutio
+ n-in-data-management
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Copilot chat in model-driven a
+ pps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-copilot-chat-in-model-driven-apps@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Power Platform: Deprecation of Copilot chat in model-driven apps
+DESCRIPTION:Month only (shown on the 1st). Retirement. Starting January 20
+ 26\, Copilot chat in model-driven apps in environments not enabled for Dy
+ namics 365 apps will be deprecated. This feature was available as a previ
+ ew feature in Power Apps.\nhttps://learn.microsoft.com/en-us/power-platfo
+ rm/important-changes-coming#deprecation-of-copilot-chat-in-model-driven-a
+ pps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-copilot-chat-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

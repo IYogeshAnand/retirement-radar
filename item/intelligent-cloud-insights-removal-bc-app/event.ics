@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Intelligent Cloud Insights (remo
+ val)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:intelligent-cloud-insights-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Intelligent Cloud Insights (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Intellig
+ ent Cloud Insights feature showed KPIs and insights. It's now replaced by
+  seven Power BI apps for finance\, sales\, purchasing\, inventory\, proje
+ cts\, and manufacturing. The new Power BI apps were released in version 2
+ 5.1. Learn more about the replacement features at aka.ms/bcFinanceAnalyti
+ cs.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-i
+ tpro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

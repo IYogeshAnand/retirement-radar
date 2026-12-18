@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Forecasting in Customer Service to be depre
+ cated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:forecasting-in-customer-service-to-be-deprecated@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Customer Service: Forecasting in Customer Service to be deprecated
+DESCRIPTION:Removal. Effective October 30\, 2026\, forecasting for case an
+ d conversation volumes and for customer service representatives for conve
+ rsations will be deprecated in Dynamics 365 Customer Service. Support end
+ s on October 30\, 2026\, after which the feature will be removed.\nhttps:
+ //learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-cus
+ tomer-service#forecasting-in-customer-service-to-be-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#forecasting-in-customer-service-to-be-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

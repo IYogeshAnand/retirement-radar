@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Skype for Business Online supp
+ ort
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:skype-for-business-online-support@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Finance & Operations platform: Skype for Business Online support
+DESCRIPTION:Month only (shown on the 1st). Removal. Skype for Business Onl
+ ine was retired. For more information\, see The Skype for Business Online
+  service has retired.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-
+ ops-core/dev-itpro/get-started/removed-deprecated-features-platform-updat
+ es#skype-for-business-online-support
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#skype-for-busines
+ s-online-support
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

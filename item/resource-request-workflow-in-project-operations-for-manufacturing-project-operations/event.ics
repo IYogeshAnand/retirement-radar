@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Operations: Resource request workflow in Project Oper
+ ations for manufacturing
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:project-operations:resource-request-workflow-in-project-operations-for
+ -manufacturing@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:Project Operations: Resource request workflow in Project Operation
+ s for manufacturing
+DESCRIPTION:Month only (shown on the 1st). Removal. Deprecated because of 
+ low usage and transaction volume limitations.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/project-operations/whats-new/removed-depreciated-feat
+ ures-project#resource-request-workflow-in-project-operations-for-manufact
+ uring
+URL:https://learn.microsoft.com/en-us/dynamics365/project-operations/whats
+ -new/removed-depreciated-features-project#resource-request-workflow-in-pr
+ oject-operations-for-manufacturing
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

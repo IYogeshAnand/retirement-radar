@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Table permission changes for forms and lists on 
+ new websites
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:table-permission-changes-for-forms-and-lists-on-new-websit
+ es@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: Table permission changes for forms and lists on new w
+ ebsites
+DESCRIPTION:Month only (shown on the 1st). Change. Starting June 2026\, we
+ bsites will have table permissions enforced for all forms and lists\, reg
+ ardless of the Enable Table Permissions setting.\nhttps://learn.microsoft
+ .com/en-us/power-pages/important-changes-deprecations#table-permission-ch
+ anges-for-forms-and-lists-on-new-websites
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#table-permission-changes-for-forms-and-lists-on-new-websites
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Subcontracting Worksheet moved t
+ o the Subcontracting app
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:subcontracting-worksheet-moved-to-the-subcontracting-app@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Subcontracting Worksheet moved to the
+  Subcontracting app
+DESCRIPTION:Month only (shown on the 1st). Removal. Moved: The following o
+ bjects in the base application are moved to the Subcontracting app\, whic
+ h ships as a separate extension:Subcontracting Worksheet page (replaced b
+ y page "Subc. Subcontracting Worksheet" in the Subcontracting app)Calcula
+ te Subcontracts report (replaced by report "Subc.\nhttps://learn.microsof
+ t.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-fea
+ tures-w1#subcontracting-worksheet-moved-to-the-subcontracting-app
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#subcontracting-worksheet-moved-to-the-s
+ ubcontracting-app
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

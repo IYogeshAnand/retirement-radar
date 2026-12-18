@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Creation of worker new identity in tenant directory
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:creation-of-worker-new-identity-in-tenant-directory@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20250702
+SUMMARY:Commerce: Creation of worker new identity in tenant directory
+DESCRIPTION:Month only (shown on the 1st). Removal. Improve platform secur
+ ity by removing Finance and Operations access to the tenant's user direct
+ ory.\nhttps://learn.microsoft.com/en-us/dynamics365/commerce/get-started/
+ removed-deprecated-features-commerce#creation-of-worker-new-identity-in-t
+ enant-directory
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#creation-of-worker-new-identity-in-tena
+ nt-directory
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

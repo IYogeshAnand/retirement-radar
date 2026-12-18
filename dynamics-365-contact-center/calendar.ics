@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamics 365 Contact Center retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:contact-center:apple-messages-for-business-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Contact Center: Apple Messages for Business is deprecated
+DESCRIPTION:Removal. Onboarding for Apple Messages for Business is depreca
+ ted as of July 17\, 2026. The removal date for Apple configuration option
+ s in Copilot Service admin center is September 30\, 2026.\nhttps://learn.
+ microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-con
+ tact-center#apple-messages-for-business-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#apple-messages-for-business-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:forecasting-in-contact-center-to-be-deprecated@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Contact Center: Forecasting in Contact Center to be deprecated
+DESCRIPTION:Removal. Effective October 30\, 2026\, forecasting for case an
+ d conversation volumes and for customer service representatives for conve
+ rsations will be deprecated in Dynamics 365 Contact Center. Support ends 
+ on October 30\, 2026\, after which the feature will be removed.\nhttps://
+ learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecatio
+ ns-contact-center#forecasting-in-contact-center-to-be-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#forecasting-in-contact-center-to-be-deprecat
+ ed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:whatsapp-channel-through-azure-communication-services-i
+ s-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281001
+SUMMARY:Contact Center: WhatsApp channel through Azure Communication Servi
+ ces is deprecated
+DESCRIPTION:Retirement. Microsoft deprecated support for the WhatsApp chan
+ nel through Azure Communication Services as of September 23\, 2026\, and 
+ will remove it on September 30\, 2028. Existing WhatsApp channels configu
+ red through Azure Communication Services continue to operate until the re
+ moval date.\nhttps://learn.microsoft.com/en-us/dynamics365/contact-center
+ /implement/deprecations-contact-center#whatsapp-channel-through-azure-com
+ munication-services-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#whatsapp-channel-through-azure-communication
+ -services-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:sms-channel-through-azure-communication-services-is-dep
+ recated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281001
+SUMMARY:Contact Center: SMS channel through Azure Communication Services i
+ s deprecated
+DESCRIPTION:Removal. Microsoft deprecated the SMS channel through Azure Co
+ mmunication Services as of September 23\, 2026\, and will remove it on Se
+ ptember 30\, 2028.\nhttps://learn.microsoft.com/en-us/dynamics365/contact
+ -center/implement/deprecations-contact-center#sms-channel-through-azure-c
+ ommunication-services-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#sms-channel-through-azure-communication-serv
+ ices-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

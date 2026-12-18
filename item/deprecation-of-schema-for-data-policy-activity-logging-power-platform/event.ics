@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of schema for data policy activit
+ y logging
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-schema-for-data-policy-activity-logging@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Power Platform: Deprecation of schema for data policy activity log
+ ging
+DESCRIPTION:Month only (shown on the 1st). Deprecation. The schema for dat
+ a policy activity logging is deprecated and won't be available starting i
+ n July 2024. You can use the new schema available at Activity category: D
+ ata policy events.\nhttps://learn.microsoft.com/en-us/power-platform/impo
+ rtant-changes-coming#deprecation-of-schema-for-data-policy-activity-loggi
+ ng
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-schema-for-data-policy-activity-logging
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Lifecycle Services features de
+ precated in August 2022
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:lifecycle-services-features-deprecated-in-august-2022@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220801
+DTEND;VALUE=DATE:20220802
+SUMMARY:Finance & Operations platform: Lifecycle Services features depreca
+ ted in August 2022
+DESCRIPTION:Month only (shown on the 1st). Deprecation. As part of the One
+  Dynamics One Platform work effort\, the following Lifecycle Services fea
+ tures are deprecated.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-
+ ops-core/dev-itpro/get-started/removed-deprecated-features-platform-updat
+ es#lifecycle-services-features-deprecated-in-august-2022
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#lifecycle-service
+ s-features-deprecated-in-august-2022
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service integration with fi
+ nance and operations applications - December 1\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-integration-with-finance-and-
+ operations-applications----december-1-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Field Service: Dynamics 365 Field Service integration with finance
+  and operations applications - December 1\, 2025
+DESCRIPTION:Change. The Field Service integration with finance and operati
+ ons applications won't be available after February 28\, 2027. This capabi
+ lity is transitioning to the Field Service and Project Operations integra
+ tion.\nhttps://learn.microsoft.com/en-us/dynamics365/field-service/deprec
+ ations-field-service#dynamics-365-field-service-integration-with-finance-
+ and-operations-applications----december-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-integration-with-finance-and-
+ operations-applications----december-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

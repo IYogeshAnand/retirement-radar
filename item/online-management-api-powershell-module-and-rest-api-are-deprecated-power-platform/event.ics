@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Online management API PowerShell module and R
+ EST API are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:online-management-api-powershell-module-and-rest-api-ar
+ e-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:Power Platform: Online management API PowerShell module and REST A
+ PI are deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective August 2
+ 6\, 2020\, the online management API PowerShell module\, and the underlyi
+ ng [Online Management REST API] are deprecated. The online management API
+  PowerShell module will be updated in October 2020 to point to newer unde
+ rlying APIs and won't receive further updates.\nhttps://learn.microsoft.c
+ om/en-us/power-platform/important-changes-coming#online-management-api-po
+ wershell-module-and-rest-api-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#online-management-api-powershell-module-and-rest-api-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

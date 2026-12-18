@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Enhanced link creation in design studio
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:enhanced-link-creation-in-design-studio@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Power Pages: Enhanced link creation in design studio
+DESCRIPTION:Month only (shown on the 1st). Change. In July 2024\, we're in
+ troducing improvements to the way text\, image\, and button links are cre
+ ated in Power Pages design studio. The Link to a URL field accepts any ty
+ pe of link\, including mailto and tel links. Additionally\, there will be
+  a new option to choose whether the link opens in a new window or the cur
+ rent one.\nhttps://learn.microsoft.com/en-us/power-pages/important-change
+ s-deprecations#enhanced-link-creation-in-design-studio
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#enhanced-link-creation-in-design-studio
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

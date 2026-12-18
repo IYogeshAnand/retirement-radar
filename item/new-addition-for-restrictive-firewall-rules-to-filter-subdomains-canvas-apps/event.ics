@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canvas apps: New addition for restrictive firewall rules to f
+ ilter subdomains
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:canvas-apps:new-addition-for-restrictive-firewall-rules-to-filter-subd
+ omains@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220214
+DTEND;VALUE=DATE:20220215
+SUMMARY:Canvas apps: New addition for restrictive firewall rules to filter
+  subdomains
+DESCRIPTION:Change. Effective February 14\, 2022\, if you’re using restr
+ ictive firewall rules to filter subdomains instead of *.powerapps.com\, y
+ ou’ll also need to allow access to *gateway.prod.island.powerapps.com f
+ or a continued Power Apps authoring and runtime experience.\nhttps://lear
+ n.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-depr
+ ecations#new-addition-for-restrictive-firewall-rules-to-filter-subdomains
+URL:https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/importa
+ nt-changes-deprecations#new-addition-for-restrictive-firewall-rules-to-fi
+ lter-subdomains
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

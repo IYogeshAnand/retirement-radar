@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: TimeZoneRule entity and some attributes of Ti
+ meZoneDefinition entity are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:timezonerule-entity-and-some-attributes-of-timezonedefi
+ nition-entity-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200924
+DTEND;VALUE=DATE:20200925
+SUMMARY:Power Platform: TimeZoneRule entity and some attributes of TimeZon
+ eDefinition entity are deprecated
+DESCRIPTION:Retirement. Effective September 24\, 2020\, the TimeZoneRule e
+ ntity and the Bias and RetiredOrder attributes of the TimeZoneDefinition 
+ entity are deprecated and will be removed in a future release.\nhttps://l
+ earn.microsoft.com/en-us/power-platform/important-changes-coming#timezone
+ rule-entity-and-some-attributes-of-timezonedefinition-entity-are-deprecat
+ ed
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#timezonerule-entity-and-some-attributes-of-timezonedefinition-entity-
+ are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

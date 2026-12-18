@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: ISV Studio removed
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:isv-studio-removed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+SUMMARY:Power Platform: ISV Studio removed
+DESCRIPTION:Removal. ISV Studio was a preview analytics portal that showed
+  limited install data for ISV solutions built on Dynamics CE or Power Pla
+ tform and deployed from Marketplace. It also provided another access poin
+ t to the connector certification wizard.\nhttps://learn.microsoft.com/en-
+ us/power-platform/important-changes-coming#isv-studio-removed
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#isv-studio-removed
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

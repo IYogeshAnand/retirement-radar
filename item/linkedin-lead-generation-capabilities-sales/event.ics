@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: LinkedIn lead generation capabilities
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:linkedin-lead-generation-capabilities@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:Sales: LinkedIn lead generation capabilities
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective December
+  2024\, LinkedIn lead generation capabilities are deprecated. You can how
+ ever\, develop your own custom integration. Learn more in the LinkedIn Le
+ ad Sync Integration blog post.\nhttps://learn.microsoft.com/en-us/dynamic
+ s365/sales/deprecations-sales#linkedin-lead-generation-capabilities
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #linkedin-lead-generation-capabilities
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: AI Builder image classification model by Lobe
+  is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:ai-builder-image-classification-model-by-lobe-is-deprec
+ ated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230101
+DTEND;VALUE=DATE:20230102
+SUMMARY:Power Platform: AI Builder image classification model by Lobe is d
+ eprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective January 
+ 2023\, the image classification model by Lobe (preview) was deprecated.\n
+ https://learn.microsoft.com/en-us/power-platform/important-changes-coming
+ #ai-builder-image-classification-model-by-lobe-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#ai-builder-image-classification-model-by-lobe-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

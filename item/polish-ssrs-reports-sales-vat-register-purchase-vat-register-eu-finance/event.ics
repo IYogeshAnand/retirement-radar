@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Polish SSRS reports: Sales VAT register\, Purchase V
+ AT register\, EU summary VAT register – Feature reference PL-00014
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:polish-ssrs-reports-sales-vat-register-purchase-vat-register-e
+ u-summary-vat-register--feature-reference-pl-00014@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210427
+DTEND;VALUE=DATE:20210428
+SUMMARY:Finance: Polish SSRS reports: Sales VAT register\, Purchase VAT re
+ gister\, EU summary VAT register – Feature reference PL-00014
+DESCRIPTION:Deprecation. Not legally required.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/finance/get-started/removed-deprecated-features-finan
+ ce#polish-ssrs-reports-sales-vat-register-purchase-vat-register-eu-summar
+ y-vat-register--feature-reference-pl-00014
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#polish-ssrs-reports-sales-vat-register-pu
+ rchase-vat-register-eu-summary-vat-register--feature-reference-pl-00014
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

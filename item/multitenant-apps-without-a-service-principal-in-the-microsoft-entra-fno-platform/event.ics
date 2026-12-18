@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Multitenant apps without a ser
+ vice principal in the Microsoft Entra ID tenant
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:multitenant-apps-without-a-service-principal-in-the-micro
+ soft-entra-id-tenant@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Finance & Operations platform: Multitenant apps without a service 
+ principal in the Microsoft Entra ID tenant
+DESCRIPTION:Month only (shown on the 1st). Removal. Multitenant apps that 
+ don't have a client service principal have been recognized as vulnerable\
+ , because they pose a significant risk of acquiring cross-tenant Open Aut
+ horization (OAuth) app-only tokens for multitenant services across arbitr
+ ary tenants.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops-core/
+ dev-itpro/get-started/removed-deprecated-features-platform-updates#multit
+ enant-apps-without-a-service-principal-in-the-microsoft-entra-id-tenant
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#multitenant-apps-
+ without-a-service-principal-in-the-microsoft-entra-id-tenant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

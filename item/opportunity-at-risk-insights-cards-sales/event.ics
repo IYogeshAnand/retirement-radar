@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Opportunity at risk insights cards
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:opportunity-at-risk-insights-cards@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:Sales: Opportunity at risk insights cards
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective December 202
+ 2\, the following insights cards are deprecated and no longer available i
+ n Dynamics 365 Sales:\nhttps://learn.microsoft.com/en-us/dynamics365/sale
+ s/deprecations-sales#opportunity-at-risk-insights-cards
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #opportunity-at-risk-insights-cards
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

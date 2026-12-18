@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: "VAT declaration (CZ)" and "Control statement export
+  (CZ)" Electronic reporting formats for Czech Republic
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:vat-declaration-cz-and-control-statement-export-cz-electronic-
+ reporting-formats-for-czech-republic@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:Finance: "VAT declaration (CZ)" and "Control statement export (CZ)
+ " Electronic reporting formats for Czech Republic
+DESCRIPTION:Deprecation. Replaced with new formats\nhttps://learn.microsof
+ t.com/en-us/dynamics365/finance/get-started/removed-deprecated-features-f
+ inance#vat-declaration-cz-and-control-statement-export-cz-electronic-repo
+ rting-formats-for-czech-republic
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#vat-declaration-cz-and-control-statement-
+ export-cz-electronic-reporting-formats-for-czech-republic
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

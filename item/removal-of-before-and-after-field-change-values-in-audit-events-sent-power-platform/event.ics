@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Removal of before-and-after field change valu
+ es in audit events sent to Microsoft Purview
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:removal-of-before-and-after-field-change-values-in-audi
+ t-events-sent-to-microsoft-purview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Power Platform: Removal of before-and-after field change values in
+  audit events sent to Microsoft Purview
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in May 2026\,
+  Dataverse will no longer include before-and-after field change values in
+  the audit events that are sent to Microsoft Purview. Audit events will c
+ ontinue to flow to Purview\; however\, the detailed field-level value cha
+ nges will be excluded.\nhttps://learn.microsoft.com/en-us/power-platform/
+ important-changes-coming#removal-of-before-and-after-field-change-values-
+ in-audit-events-sent-to-microsoft-purview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#removal-of-before-and-after-field-change-values-in-audit-events-sent-
+ to-microsoft-purview
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

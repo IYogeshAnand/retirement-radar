@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of data export (preview)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-data-export-preview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Power Platform: Deprecation of data export (preview)
+DESCRIPTION:Retirement. Data export (preview) in the Power Platform admin 
+ center is deprecated and will be retired in phases. After December 1\, 20
+ 26\, inventory data export won't be available. Usage and environment data
+  exports aren't affected by this change and continue to run as they do to
+ day.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-data-export-preview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-data-export-preview
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

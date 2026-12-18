@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Enterprise Portal (EP) depreca
+ tion
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:enterprise-portal-ep-deprecation@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Finance & Operations platform: Enterprise Portal (EP) deprecation
+DESCRIPTION:Month only (shown on the 1st). Removal. The metadata artifacts
+  associated with Dynamics AX 2012 Enterprise Portal (EP) are deprecated\,
+  as EP was never supported in the finance and operations apps.\nhttps://l
+ earn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/r
+ emoved-deprecated-features-platform-updates#enterprise-portal-ep-deprecat
+ ion
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#enterprise-portal
+ -ep-deprecation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

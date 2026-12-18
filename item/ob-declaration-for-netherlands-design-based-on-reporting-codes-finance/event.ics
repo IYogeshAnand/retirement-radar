@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: OB declaration for Netherlands (design based on repo
+ rting codes)\, "Electronic OB declaration" menu item and page\, Dutch rep
+ ort layout (TaxReport_NL) SSRS format
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:ob-declaration-for-netherlands-design-based-on-reporting-codes
+ -electronic-ob-declaration-menu-item-and-page-dutch-report-layout-taxrepo
+ rt_nl-ssrs-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:Finance: OB declaration for Netherlands (design based on reporting
+  codes)\, "Electronic OB declaration" menu item and page\, Dutch report l
+ ayout (TaxReport_NL) SSRS format
+DESCRIPTION:Deprecation. Replaced with a new VAT declaration design\, VAT 
+ declaration for Netherlands\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/finance/get-started/removed-deprecated-features-finance#ob-declaration-
+ for-netherlands-design-based-on-reporting-codes-electronic-ob-declaration
+ -menu-item-and-page-dutch-report-layout-taxreport_nl-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#ob-declaration-for-netherlands-design-bas
+ ed-on-reporting-codes-electronic-ob-declaration-menu-item-and-page-dutch-
+ report-layout-taxreport_nl-ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

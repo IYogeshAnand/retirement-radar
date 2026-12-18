@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Operations: Project invoice proposal page without Hea
+ der and Lines views
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:project-operations:project-invoice-proposal-page-without-header-and-li
+ nes-views@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:Project Operations: Project invoice proposal page without Header a
+ nd Lines views
+DESCRIPTION:Deprecation. Deprecated because of improvements to the page th
+ at was introduced together with the Use Project invoice proposal and invo
+ ice journal forms with the Header and Lines view feature key.\nhttps://le
+ arn.microsoft.com/en-us/dynamics365/project-operations/whats-new/removed-
+ depreciated-features-project#project-invoice-proposal-page-without-header
+ -and-lines-views
+URL:https://learn.microsoft.com/en-us/dynamics365/project-operations/whats
+ -new/removed-depreciated-features-project#project-invoice-proposal-page-w
+ ithout-header-and-lines-views
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

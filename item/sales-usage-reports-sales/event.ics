@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Sales usage reports
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:sales-usage-reports@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Sales: Sales usage reports
+DESCRIPTION:Deprecation. Effective December 01\, 2025\, sales usage report
+ s will be deprecated. This means that you can’t access the report to vi
+ ew historical operational metrics and key performance indicators (KPIs) o
+ f your contacts\, accounts\, leads\, and opportunities.\nhttps://learn.mi
+ crosoft.com/en-us/dynamics365/sales/deprecations-sales#sales-usage-report
+ s
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sales-usage-reports
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

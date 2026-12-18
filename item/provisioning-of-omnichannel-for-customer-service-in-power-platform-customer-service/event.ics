@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Provisioning of Omnichannel for Customer Se
+ rvice in Power Platform admin center is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:provisioning-of-omnichannel-for-customer-service-in-p
+ ower-platform-admin-center-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Customer Service: Provisioning of Omnichannel for Customer Service
+  in Power Platform admin center is deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. As of October 2024
+ \, the legacy provisioning of Omnichannel for Customer Service in Power P
+ latform admin center is deprecated and is no longer be accessible. This d
+ eprecation is being done in phases. To provision channels\, use the new p
+ rovisioning experience in Copilot Service admin center.\nhttps://learn.mi
+ crosoft.com/en-us/dynamics365/customer-service/deprecations-customer-serv
+ ice#provisioning-of-omnichannel-for-customer-service-in-power-platform-ad
+ min-center-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#provisioning-of-omnichannel-for-customer-service-i
+ n-power-platform-admin-center-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

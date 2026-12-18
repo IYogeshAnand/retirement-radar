@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Internet Explorer 11 support for Dynamics 3
+ 65 and Microsoft Power Platform is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:internet-explorer-11-support-for-dynamics-365-and-mic
+ rosoft-power-platform-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221031
+DTEND;VALUE=DATE:20221101
+SUMMARY:Customer Service: Internet Explorer 11 support for Dynamics 365 an
+ d Microsoft Power Platform is deprecated
+DESCRIPTION:Deprecation. Effective October 31\, 2022\, Dynamics 365 Custom
+ er Service and Power Platform are blocked in Internet Explorer. As of ear
+ ly October 2022\, users are redirected to Microsoft Edge if it's installe
+ d on their device.\nhttps://learn.microsoft.com/en-us/dynamics365/custome
+ r-service/deprecations-customer-service#internet-explorer-11-support-for-
+ dynamics-365-and-microsoft-power-platform-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#internet-explorer-11-support-for-dynamics-365-and-
+ microsoft-power-platform-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

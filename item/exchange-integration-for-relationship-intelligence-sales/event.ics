@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Exchange integration for relationship intelligence
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:exchange-integration-for-relationship-intelligence@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Sales: Exchange integration for relationship intelligence
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective April 20
+ 25\, the native Exchange integration for relationship intelligence is dep
+ recated. If you want Dynamics 365 Sales to use emails and meetings from E
+ xchange to generate insights\, enable server-side synchronization for Exc
+ hange.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-
+ sales#exchange-integration-for-relationship-intelligence
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #exchange-integration-for-relationship-intelligence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

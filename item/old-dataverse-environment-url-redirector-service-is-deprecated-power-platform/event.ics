@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Old Dataverse environment URL redirector serv
+ ice is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:old-dataverse-environment-url-redirector-service-is-dep
+ recated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200331
+DTEND;VALUE=DATE:20200401
+SUMMARY:Power Platform: Old Dataverse environment URL redirector service i
+ s deprecated
+DESCRIPTION:Removal. When you access your Dataverse environment for the fi
+ rst time or every time after you have signed out from a prior session\, y
+ ou're directed to Microsoft Entra ID signing in. In the sign-in page URL\
+ , it contains a set of internal values/codes that include a link to the U
+ RL redirector service.\nhttps://learn.microsoft.com/en-us/power-platform/
+ important-changes-coming#old-dataverse-environment-url-redirector-service
+ -is-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#old-dataverse-environment-url-redirector-service-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

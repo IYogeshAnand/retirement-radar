@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: EDIFACT PAYMUL (AT) configuration under Payment mode
+ l
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:edifact-paymul-at-configuration-under-payment-model@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221101
+DTEND;VALUE=DATE:20221102
+SUMMARY:Finance: EDIFACT PAYMUL (AT) configuration under Payment model
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Replaced with a ne
+ w format that's based on ISO 20022 pain.001.001.09.\nhttps://learn.micros
+ oft.com/en-us/dynamics365/finance/get-started/removed-deprecated-features
+ -finance#edifact-paymul-at-configuration-under-payment-model
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#edifact-paymul-at-configuration-under-pay
+ ment-model
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

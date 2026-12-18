@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Content Delivery Network for US Government
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:content-delivery-network-for-us-government@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220101
+DTEND;VALUE=DATE:20220102
+SUMMARY:Power Pages: Content Delivery Network for US Government
+DESCRIPTION:Month only (shown on the 1st). Change. Starting January 2022\,
+  Power Apps portals for US Government begins using Azure Content Delivery
+  Network for default JavaScript and CSS files. Depending on the US Govern
+ ment deployment\, configure the allow list for the following Content Deli
+ very Network URLs as follows.\nhttps://learn.microsoft.com/en-us/power-pa
+ ges/important-changes-deprecations#content-delivery-network-for-us-govern
+ ment
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#content-delivery-network-for-us-government
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

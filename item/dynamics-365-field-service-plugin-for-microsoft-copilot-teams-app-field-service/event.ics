@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service Plugin for Microsof
+ t Copilot (Teams app) - January 15\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-plugin-for-microsoft-copilot-
+ teams-app---january-15-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:Field Service: Dynamics 365 Field Service Plugin for Microsoft Cop
+ ilot (Teams app) - January 15\, 2025
+DESCRIPTION:Removal. The Dynamics 365 Field Service Plugin for Microsoft C
+ opilot is no longer available after January 15 for users of the Field Ser
+ vice app in Microsoft Teams. You can use Microsoft Copilot in Field Servi
+ ce.\nhttps://learn.microsoft.com/en-us/dynamics365/field-service/deprecat
+ ions-field-service#dynamics-365-field-service-plugin-for-microsoft-copilo
+ t-teams-app---january-15-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-plugin-for-microsoft-copilot-
+ teams-app---january-15-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

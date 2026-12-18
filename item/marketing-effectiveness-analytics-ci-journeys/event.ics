@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Journeys: Marketing effectiveness analyti
+ cs
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-journeys:marketing-effectiveness-analytics@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:Customer Insights - Journeys: Marketing effectiveness analytics
+DESCRIPTION:Removal. Features in public preview are continuously being eva
+ luated based on the balance between customer value and cost of maintainin
+ g the service.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-in
+ sights/journeys/removed-deprecated-features#marketing-effectiveness-analy
+ tics
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/journe
+ ys/removed-deprecated-features#marketing-effectiveness-analytics
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

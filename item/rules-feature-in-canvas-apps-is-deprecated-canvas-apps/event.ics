@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canvas apps: Rules feature in canvas apps is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:canvas-apps:rules-feature-in-canvas-apps-is-deprecated@retirement-rada
+ r
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191014
+DTEND;VALUE=DATE:20191015
+SUMMARY:Canvas apps: Rules feature in canvas apps is deprecated
+DESCRIPTION:Deprecation. Effective October 14\, 2019\, the rules feature i
+ n canvas apps in Power Apps is deprecated. Few people have made use of ru
+ les in their canvas apps. From feedback collected through research and di
+ scussions with makers of Power Apps\, the rules feature was confusing\, a
+ nd expressions were easier to learn\, use\, and debug.\nhttps://learn.mic
+ rosoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecati
+ ons#rules-feature-in-canvas-apps-is-deprecated
+URL:https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/importa
+ nt-changes-deprecations#rules-feature-in-canvas-apps-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

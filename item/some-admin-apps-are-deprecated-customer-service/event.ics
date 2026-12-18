@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Some admin apps are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:some-admin-apps-are-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Customer Service: Some admin apps are deprecated
+DESCRIPTION:Month only (shown on the 1st). Removal. With the release of th
+ e Copilot Service admin center app that consolidates admin experiences ac
+ ross the Customer Service suite\, the following admin experiences are dep
+ recated and no longer supported as of April 2023.\nhttps://learn.microsof
+ t.com/en-us/dynamics365/customer-service/deprecations-customer-service#so
+ me-admin-apps-are-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#some-admin-apps-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

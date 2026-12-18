@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: Stock transfer orders that have tax on the transfer 
+ price
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:stock-transfer-orders-that-have-tax-on-the-transfer-price@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Finance: Stock transfer orders that have tax on the transfer price
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced by improved f
+ unctionality\, Stock transfer orders for India.\nhttps://learn.microsoft.
+ com/en-us/dynamics365/finance/get-started/removed-deprecated-features-fin
+ ance#stock-transfer-orders-that-have-tax-on-the-transfer-price
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#stock-transfer-orders-that-have-tax-on-th
+ e-transfer-price
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Legacy views on list pages (remo
+ val)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:views@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20190401
+DTEND;VALUE=DATE:20190402
+SUMMARY:Business Central - Platform: Legacy views on list pages (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Legacy views
+  are list views that developers created in previous releases by placing t
+ hem on the Role Center page object. In the April 2019 release wave\, Micr
+ osoft introduced a new\, modern way of creating views. Starting in versio
+ n 24\, you must create views by using the modern way.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated
+ -features-platform#views
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#views
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

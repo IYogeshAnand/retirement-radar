@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Assistant card templates
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:assistant-card-templates@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+SUMMARY:Sales: Assistant card templates
+DESCRIPTION:Change. Effective August 1\, 2024\, templates to create new as
+ sistant cards won't be available. The existing cards that are created usi
+ ng the templates continue to work as-is. You can continue to use the Micr
+ osoft Power Automate flow to create your custom cards. Learn more.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#assista
+ nt-card-templates
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #assistant-card-templates
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

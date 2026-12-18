@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamics 365 Customer Service retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:customer-support-swarming-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:Customer Service: Customer support swarming is deprecated
+DESCRIPTION:Deprecation. Effective February 8\, 2026\, customer support sw
+ arming (preview) in Dynamics 365 Customer Service is deprecated and is no
+  longer supported. We recommend that you use the embedded Microsoft Teams
+  chat feature to collaborate with experts and resolve cases directly from
+  a record. Learn more in Use Teams chat.\nhttps://learn.microsoft.com/en-
+ us/dynamics365/customer-service/deprecations-customer-service#customer-su
+ pport-swarming-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#customer-support-swarming-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:diagnostics-in-unified-routing-is-deprecated@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Customer Service: Diagnostics in unified routing is deprecated
+DESCRIPTION:Removal. The diagnostics feature in unified routing is depreca
+ ted as of May 09\, 2024. The feature will be removed on March 31\, 2026. 
+ We recommend that you use Conversation diagnostics in Azure Application I
+ nsights to get diagnostics information.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/customer-service/deprecations-customer-service#diagnostics-
+ in-unified-routing-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#diagnostics-in-unified-routing-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:dynamics-365-unified-service-desk-to-be-deprecated-in
+ -april-2026@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Customer Service: Dynamics 365 Unified Service Desk to be deprecat
+ ed in April 2026
+DESCRIPTION:Deprecation. Beginning April 01\, 2026\, Unified Service Desk 
+ will be deprecated. We recommend that you start using Copilot Service wor
+ kspace. Learn more in Transition from Unified Service Desk to Copilot Ser
+ vice workspace.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-s
+ ervice/deprecations-customer-service#dynamics-365-unified-service-desk-to
+ -be-deprecated-in-april-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#dynamics-365-unified-service-desk-to-be-deprecated
+ -in-april-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:apple-messages-for-business-channel-is-deprecated@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Customer Service: Apple Messages for Business channel is deprecate
+ d
+DESCRIPTION:Removal. Effective July 17\, 2026\, the Apple Messages for Bus
+ iness channel is deprecated. Microsoft will remove it from Copilot Servic
+ e admin center at a future date. Alternative channel integration options 
+ are available. Contact Microsoft Support if you need help.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-s
+ ervice#apple-messages-for-business-channel-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#apple-messages-for-business-channel-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:forecasting-in-customer-service-to-be-deprecated@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Customer Service: Forecasting in Customer Service to be deprecated
+DESCRIPTION:Removal. Effective October 30\, 2026\, forecasting for case an
+ d conversation volumes and for customer service representatives for conve
+ rsations will be deprecated in Dynamics 365 Customer Service. Support end
+ s on October 30\, 2026\, after which the feature will be removed.\nhttps:
+ //learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-cus
+ tomer-service#forecasting-in-customer-service-to-be-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#forecasting-in-customer-service-to-be-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:omnichannel-agent-and-supervisor-dashboard-experience
+ s-to-be-deprecated-on-december-1-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Customer Service: Omnichannel agent and supervisor dashboard exper
+ iences to be deprecated on December 1\, 2025
+DESCRIPTION:Deprecation. The Omnichannel dashboard experiences in Copilot 
+ Service workspace will be deprecated on December 1\, 2025. Support will e
+ nd on December 1\, 2026. This upcoming change affects customers who use t
+ he agent or supervisor dashboard experiences.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/customer-service/deprecations-customer-service#omnich
+ annel-agent-and-supervisor-dashboard-experiences-to-be-deprecated-on-dece
+ mber-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-agent-and-supervisor-dashboard-experie
+ nces-to-be-deprecated-on-december-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance: VAT statement for Austria (design based on reporting
+  codes)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:finance:vat-statement-for-austria-design-based-on-reporting-codes@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:Finance: VAT statement for Austria (design based on reporting code
+ s)
+DESCRIPTION:Deprecation. Replaced with a new VAT declaration design\, VAT 
+ declaration for Austria\nhttps://learn.microsoft.com/en-us/dynamics365/fi
+ nance/get-started/removed-deprecated-features-finance#vat-statement-for-a
+ ustria-design-based-on-reporting-codes
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#vat-statement-for-austria-design-based-on
+ -reporting-codes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

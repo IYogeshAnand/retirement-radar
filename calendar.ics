@@ -1,0 +1,1513 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Microsoft retirements (Retirement Radar)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-copilot-chat-in-model-driven-apps@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Power Platform: Deprecation of Copilot chat in model-driven apps
+DESCRIPTION:Month only (shown on the 1st). Retirement. Starting January 20
+ 26\, Copilot chat in model-driven apps in environments not enabled for Dy
+ namics 365 apps will be deprecated. This feature was available as a previ
+ ew feature in Power Apps.\nhttps://learn.microsoft.com/en-us/power-platfo
+ rm/important-changes-coming#deprecation-of-copilot-chat-in-model-driven-a
+ pps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-copilot-chat-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:add-chat-message-to-dynamics-365-record-in-microsoft-teams@retir
+ ement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Sales: Add chat message to Dynamics 365 record in Microsoft Teams
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective January 
+ 2026\, the ability to add chat messages from Microsoft Teams to Dynamics 
+ 365 records is deprecated. After the deprecation\, you can no longer use 
+ the Add to Dynamics 365 option in Microsoft Teams chat messages to save t
+ hem to Dynamics 365 records.\nhttps://learn.microsoft.com/en-us/dynamics3
+ 65/sales/deprecations-sales#add-chat-message-to-dynamics-365-record-in-mi
+ crosoft-teams
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #add-chat-message-to-dynamics-365-record-in-microsoft-teams
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland
+DESCRIPTION:Deprecation. Replaced with the new\, regulatory-required VAT d
+ eclaration with registers (JPK-V7\, VDEK).\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/finance/get-started/removed-deprecated-features-finance#
+ saf-vat-sales-and-purchase-register-jpk_vat-for-poland
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#saf-vat-sales-and-purchase-register-jpk_v
+ at-for-poland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-norway-design-based-on-reporting-codes@re
+ tirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Finance: Sales tax report for Norway (design based on reporting co
+ des)
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT return with direct submission to Altinn.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/finance/get-started/removed-deprecated-f
+ eatures-finance#sales-tax-report-for-norway-design-based-on-reporting-cod
+ es
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-norway-design-based-
+ on-reporting-codes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-bring-your-own-key-byok-dataverse-servic
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Power Platform: Deprecation of bring-your-own-key (BYOK) Dataverse
+  service
+DESCRIPTION:Removal. Starting January 6\, 2026\, we'll discontinue support
+  for the bring-your-own-key (BYOK) feature. Customers are encouraged to t
+ ransition to customer-managed keys (CMK)\, an enhanced solution that offe
+ rs improved functionality\, broader support for data sources\, and better
+  performance.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-bring-your-own-key-byok-dataverse-service
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-bring-your-own-key-byok-dataverse-service
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:customer-support-swarming-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:Customer Service: Customer support swarming is deprecated
+DESCRIPTION:Deprecation. Effective February 8\, 2026\, customer support sw
+ arming (preview) in Dynamics 365 Customer Service is deprecated and is no
+  longer supported. We recommend that you use the embedded Microsoft Teams
+  chat feature to collaborate with experts and resolve cases directly from
+  a record. Learn more in Use Teams chat.\nhttps://learn.microsoft.com/en-
+ us/dynamics365/customer-service/deprecations-customer-service#customer-su
+ pport-swarming-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#customer-support-swarming-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:new-lifecycle-services-project-creation-frozen-for-new-cu
+ stomers@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Finance & Operations platform: New Lifecycle Services project crea
+ tion frozen for new customers
+DESCRIPTION:Change. Dynamics 365 Lifecycle Services is being replaced by t
+ he Microsoft Power Platform admin center as part of the unified admin str
+ ategy for Dynamics 365 Finance\, Dynamics 365 Supply Chain Management\, a
+ nd Dynamics 365 Project Operations.\nhttps://learn.microsoft.com/en-us/dy
+ namics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-
+ platform-updates#new-lifecycle-services-project-creation-frozen-for-new-c
+ ustomers
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#new-lifecycle-ser
+ vices-project-creation-frozen-for-new-customers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-editable-grid-and-power-apps-read-only-g
+ rid-controls@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Power Platform: Deprecation of Editable Grid and Power Apps Read-O
+ nly Grid controls
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective March 20
+ 26\, the Editable Grid control and the Power Apps Read-Only Grid control 
+ are deprecated in model-driven apps. These controls will continue to func
+ tion until further notice\, after which they are no longer supported. The
+ se controls will receive critical security fixes only and no new features
+ .\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-editable-grid-and-power-apps-read-only-grid-controls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sales-tax-report-for-belgium-purchase-sales-tax-transactions-s
+ ales-tax-transactions-re-sales-additional-sales-tax-report-boxes-design-b
+ ased-on-reporting-codes-and-belgium-report-layout@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Finance: Sales tax report for Belgium\, Purchase sales tax transac
+ tions\, Sales tax transactions re sales\, Additional sales tax report box
+ es (design based on reporting codes)\, and Belgium report layout
+DESCRIPTION:Deprecation. Replaced with a new value-added tax (VAT) declara
+ tion design\, VAT declaration (Belgium).\nhttps://learn.microsoft.com/en-
+ us/dynamics365/finance/get-started/removed-deprecated-features-finance#sa
+ les-tax-report-for-belgium-purchase-sales-tax-transactions-sales-tax-tran
+ sactions-re-sales-additional-sales-tax-report-boxes-design-based-on-repor
+ ting-codes-and-belgium-report-layout
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sales-tax-report-for-belgium-purchase-sal
+ es-tax-transactions-sales-tax-transactions-re-sales-additional-sales-tax-
+ report-boxes-design-based-on-reporting-codes-and-belgium-report-layout
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:diagnostics-in-unified-routing-is-deprecated@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Customer Service: Diagnostics in unified routing is deprecated
+DESCRIPTION:Removal. The diagnostics feature in unified routing is depreca
+ ted as of May 09\, 2024. The feature will be removed on March 31\, 2026. 
+ We recommend that you use Conversation diagnostics in Azure Application I
+ nsights to get diagnostics information.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/customer-service/deprecations-customer-service#diagnostics-
+ in-unified-routing-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#diagnostics-in-unified-routing-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-test-engine@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of Test Engine
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective April 2026\,
+  Test Engine is deprecated. The documentation and GitHub repository are n
+ o longer maintained by Microsoft and will be removed in a future release.
+ \nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comi
+ ng#deprecation-of-test-engine
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-test-engine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-classic-look-for-model-driven-apps@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Power Platform: Deprecation of the classic look for model-driven a
+ pps
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in April 2026
+ \, makers will no longer be able to switch to the classic look in model-d
+ riven apps. This timing applies to all release channels\, including the s
+ emi-annual channel. All apps will use the modern\, refreshed look by defa
+ ult.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-the-classic-look-for-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-classic-look-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:dynamics-365-unified-service-desk-to-be-deprecated-in
+ -april-2026@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Customer Service: Dynamics 365 Unified Service Desk to be deprecat
+ ed in April 2026
+DESCRIPTION:Deprecation. Beginning April 01\, 2026\, Unified Service Desk 
+ will be deprecated. We recommend that you start using Copilot Service wor
+ kspace. Learn more in Transition from Unified Service Desk to Copilot Ser
+ vice workspace.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-s
+ ervice/deprecations-customer-service#dynamics-365-unified-service-desk-to
+ -be-deprecated-in-april-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#dynamics-365-unified-service-desk-to-be-deprecated
+ -in-april-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:excel-reports-on-the-business-manager-and-accountant-role-cente
+ rs@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Excel reports on the Business Manager
+  and Accountant Role Centers
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The followin
+ g Excel reports are removed on the Business Manager and Accountant Role C
+ enters.Balance SheetIncome StatementStatement of Cash FlowStatement of Re
+ tained EarningsSales Taxes CollectedCustomer StatementsAged Accounts Paya
+ bleAged Accounts ReceivableAlthough these reports are useful to some…\n
+ https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/
+ upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-and-
+ accountant-role-centers
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-a
+ nd-accountant-role-centers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:api-v10-for-business-central-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: API (v1.0) for Business Central (remo
+ val)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: By using Bus
+ iness Central\, you can create Connect apps. Connect apps establish a poi
+ nt-to-point connection between Business Central and non-Microsoft solutio
+ ns or services by using the standard REST API to interchange data.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgra
+ de/deprecated-features-w1#api-v10-for-business-central-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#api-v10-for-business-central-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:legacy-power-bi-apps-on-marketplace-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Legacy Power BI apps on Marketplace (
+ removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: While useful
+  to show the Power BI embed capabilities in Business Central\, the follow
+ ing Power BI apps on Marketplace are replaced: Dynamics 365 Business Cent
+ ral - CRMDynamics 365 Business Central - FinanceDynamics 365 Business Cen
+ tral - Sales The apps are replaced by seven Power BI apps for finance\, s
+ ales\,…\nhttps://learn.microsoft.com/en-us/dynamics365/business-central
+ /dev-itpro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketp
+ lace-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-power-bi-apps-on-marketplace-rem
+ oval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:intelligent-cloud-insights-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Intelligent Cloud Insights (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Intellig
+ ent Cloud Insights feature showed KPIs and insights. It's now replaced by
+  seven Power BI apps for finance\, sales\, purchasing\, inventory\, proje
+ cts\, and manufacturing. The new Power BI apps were released in version 2
+ 5.1. Learn more about the replacement features at aka.ms/bcFinanceAnalyti
+ cs.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-i
+ tpro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#intelligent-cloud-insights-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:legacy-reports-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Legacy reports (Removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: While useful
+  to some organizations\, many legacy reports in Business Central are hard
+  to change for end users and requires technical skills in AL and RDLC pro
+ gramming.\nhttps://learn.microsoft.com/en-us/dynamics365/business-central
+ /dev-itpro/upgrade/deprecated-features-w1#legacy-reports-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-reports-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:subcontracting-worksheet-moved-to-the-subcontracting-app@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Business Central - Base App: Subcontracting Worksheet moved to the
+  Subcontracting app
+DESCRIPTION:Month only (shown on the 1st). Removal. Moved: The following o
+ bjects in the base application are moved to the Subcontracting app\, whic
+ h ships as a separate extension:Subcontracting Worksheet page (replaced b
+ y page "Subc. Subcontracting Worksheet" in the Subcontracting app)Calcula
+ te Subcontracts report (replaced by report "Subc.\nhttps://learn.microsof
+ t.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-fea
+ tures-w1#subcontracting-worksheet-moved-to-the-subcontracting-app
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#subcontracting-worksheet-moved-to-the-s
+ ubcontracting-app
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:removal-of-before-and-after-field-change-values-in-audi
+ t-events-sent-to-microsoft-purview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Power Platform: Removal of before-and-after field change values in
+  audit events sent to Microsoft Purview
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting in May 2026\,
+  Dataverse will no longer include before-and-after field change values in
+  the audit events that are sent to Microsoft Purview. Audit events will c
+ ontinue to flow to Purview\; however\, the detailed field-level value cha
+ nges will be excluded.\nhttps://learn.microsoft.com/en-us/power-platform/
+ important-changes-coming#removal-of-before-and-after-field-change-values-
+ in-audit-events-sent-to-microsoft-purview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#removal-of-before-and-after-field-change-values-in-audit-events-sent-
+ to-microsoft-purview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:canvas-apps:enhanced-deep-link-creation-requirement@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Canvas apps: Enhanced deep link creation requirement
+DESCRIPTION:Deprecation. Starting May 1\, 2026\, for canvas apps\, all dee
+ p links for Power Apps mobile must include the environment ID as a requir
+ ed parameter. Existing deep links without these parameters will stop work
+ ing after the deprecation date. You also need to create new shortcuts. Up
+ date your links now to avoid disruptions.\nhttps://learn.microsoft.com/en
+ -us/power-apps/maker/canvas-apps/important-changes-deprecations#enhanced-
+ deep-link-creation-requirement
+URL:https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/importa
+ nt-changes-deprecations#enhanced-deep-link-creation-requirement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:link-dynamics-365-records-to-microsoft-teams-channels@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Sales: Link Dynamics 365 records to Microsoft Teams channels
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective May 2026
+ \, the ability to link Dynamics 365 records to Microsoft Teams channels i
+ s deprecated. After the deprecation\, it is recommended to use Dynamics 3
+ 65 directly in the browser.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/sales/deprecations-sales#link-dynamics-365-records-to-microsoft-teams-c
+ hannels
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #link-dynamics-365-records-to-microsoft-teams-channels
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:data-prep-report@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Customer Insights - Data: Data prep report
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-ins
+ ights/data/removed-deprecated-features-customer-insights#data-prep-report
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#data-prep-report
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-pages:list-odata-feed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: List OData feed
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting June 2022\, u
+ sing OData feeds to interact with data via RESTful web services will be d
+ eprecated. We recommend that you migrate to the Power Pages Web API.\nhtt
+ ps://learn.microsoft.com/en-us/power-pages/important-changes-deprecations
+ #list-odata-feed
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#list-odata-feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-pages:portal-content-editor@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: Portal content editor
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting June 2022\, t
+ he portal content editor tool to design your website is deprecated. We re
+ commend using Power Apps portals Studio to edit the portal.\nhttps://lear
+ n.microsoft.com/en-us/power-pages/important-changes-deprecations#portal-c
+ ontent-editor
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#portal-content-editor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-pages:table-permission-changes-for-forms-and-lists-on-new-websit
+ es@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: Table permission changes for forms and lists on new w
+ ebsites
+DESCRIPTION:Month only (shown on the 1st). Change. Starting June 2026\, we
+ bsites will have table permissions enforced for all forms and lists\, reg
+ ardless of the Enable Table Permissions setting.\nhttps://learn.microsoft
+ .com/en-us/power-pages/important-changes-deprecations#table-permission-ch
+ anges-for-forms-and-lists-on-new-websites
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#table-permission-changes-for-forms-and-lists-on-new-websites
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:chat-based-ai-setup-assistant-for-sales-close-agent@retirement-r
+ adar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Sales: Chat-based AI setup assistant for Sales Close Agent
+DESCRIPTION:Month only (shown on the 1st). Removal. The setup assistant\, 
+ an AI-assisted chat-based setup feature available in preview for Sales Cl
+ ose Agent\, will not be available after June 2026. After which\, the feat
+ ure will be removed from all environments and no longer appears in the pr
+ oduct.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-
+ sales#chat-based-ai-setup-assistant-for-sales-close-agent
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #chat-based-ai-setup-assistant-for-sales-close-agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:environment-status-summary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:Customer Insights - Data: Environment status summary
+DESCRIPTION:Change. Replaced by Performance dashboard.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fea
+ tures-customer-insights#environment-status-summary
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#environment-status-summary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:sales-hub-dialer@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sales: Sales Hub Dialer
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective July 2026\, 
+ the Sales Hub Dialer (preview) is deprecated and removed from all environ
+ ments. The Sales Hub Dialer was an embedded softphone available in previe
+ w that allowed sellers to make and receive calls directly within the Sale
+ s Hub app by using dedicated phone numbers.\nhttps://learn.microsoft.com/
+ en-us/dynamics365/sales/deprecations-sales#sales-hub-dialer
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sales-hub-dialer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-power-automate-export-from-microsoft-vis
+ io@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Power Platform: Deprecation of Power Automate export from Microsof
+ t Visio
+DESCRIPTION:Removal. Effective July 14\, 2026\, the Power Automate integra
+ tion in the Visio desktop app is deprecated. This feature allowed users t
+ o export BPMN (Business Process Model and Notation) diagrams from Visio a
+ s cloud flows in Power Automate.\nhttps://learn.microsoft.com/en-us/power
+ -platform/important-changes-coming#deprecation-of-power-automate-export-f
+ rom-microsoft-visio
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-power-automate-export-from-microsoft-visio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:apple-messages-for-business-channel-is-deprecated@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Customer Service: Apple Messages for Business channel is deprecate
+ d
+DESCRIPTION:Removal. Effective July 17\, 2026\, the Apple Messages for Bus
+ iness channel is deprecated. Microsoft will remove it from Copilot Servic
+ e admin center at a future date. Alternative channel integration options 
+ are available. Contact Microsoft Support if you need help.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-s
+ ervice#apple-messages-for-business-channel-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#apple-messages-for-business-channel-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:sharepoint-mcp-tools@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Sales: SharePoint MCP tools
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective August 2
+ 026\, the SharePoint MCP tools msdyn_GetDocumentSearchResults and msdyn_S
+ alesAnswerFromDocuments are deprecated. Update any customizations that us
+ e these tools. For more information about Sales MCP server and tools\, se
+ e Dynamics 365 Sales Model Context Protocol (MCP) server overview.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#sharepo
+ int-mcp-tools
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sharepoint-mcp-tools
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-power-automate-mobile-app@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Power Platform: Deprecation of the Power Automate mobile app
+DESCRIPTION:Removal. Effective August 31\, 2026\, the Power Automate mobil
+ e app for iOS and Android is deprecated. Microsoft removes the app from t
+ he Apple App Store and Google Play Store and it no longer receives update
+ s or support.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-the-power-automate-mobile-app
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-power-automate-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:follow-up-questions-in-the-copilot-sidecar-preview@retire
+ ment-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Finance & Operations platform: Follow-up questions in the Copilot 
+ sidecar (preview)
+DESCRIPTION:Month only (shown on the 1st). Removal. Microsoft has decided 
+ not to continue development on this preview feature.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-dep
+ recated-features-platform-updates#follow-up-questions-in-the-copilot-side
+ car-preview
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#follow-up-questio
+ ns-in-the-copilot-sidecar-preview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-help-chatbot-in-power-automate-maker-por
+ tal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Power Platform: Deprecation of help chatbot in Power Automate make
+ r portal
+DESCRIPTION:Removal. Effective September 9\, 2026\, Microsoft is removing 
+ the Power Virtual Agents (PVA) help chatbot in the Power Automate maker p
+ ortal from all pages. This chatbot appears in the lower-left corner. Make
+ rs can use it to ask questions about Power Automate.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-hel
+ p-chatbot-in-power-automate-maker-portal
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-help-chatbot-in-power-automate-maker-portal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-pages:wildcard-value--in-web-api-field-configuration@retirement-
+ radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Power Pages: Wildcard value (*) in Web API field configuration
+DESCRIPTION:Removal. Support for the wildcard value (*) in the Webapi/<tab
+ le-name>/fields site setting is deprecated. The wildcard value exposes al
+ l columns in a Dataverse table through the Power Pages Web API.\nhttps://
+ learn.microsoft.com/en-us/power-pages/important-changes-deprecations#wild
+ card-value--in-web-api-field-configuration
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#wildcard-value--in-web-api-field-configuration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:apple-messages-for-business-is-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Contact Center: Apple Messages for Business is deprecated
+DESCRIPTION:Removal. Onboarding for Apple Messages for Business is depreca
+ ted as of July 17\, 2026. The removal date for Apple configuration option
+ s in Copilot Service admin center is September 30\, 2026.\nhttps://learn.
+ microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-con
+ tact-center#apple-messages-for-business-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#apple-messages-for-business-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:finance-reports-api-beta-warning@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Base App: Finance reports API (beta) (warning)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Finance 
+ reports API is marked as obsolete in 2026 release wave 2 (to be removed i
+ n 2027 release wave 1). The Finance reports API was introduced as a repor
+ ting endpoint for finance scenarios\, but the Analytics API now provides 
+ read-only endpoints optimized for analytical and reporting workloads\, in
+ cluding…\nhttps://learn.microsoft.com/en-us/dynamics365/business-centra
+ l/dev-itpro/upgrade/deprecated-features-w1#finance-reports-api-beta-warni
+ ng
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#finance-reports-api-beta-warning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-platform:support-for-powershell-50-removed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Platform: Support for PowerShell 5.0 (removed)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: As part of o
+ ur move to .NET Core\, we've converted the following Business Central adm
+ inistration modules from PowerShell 5 to PowerShell 7: Microsoft.Dynamics
+ .Nav.Management.dll\, Microsoft.Dynamics.Nav.Apps.Management.dll\, and Mi
+ crosoft.Dynamics.Nav.Apps.Tools.dll.\nhttps://learn.microsoft.com/en-us/d
+ ynamics365/business-central/dev-itpro/upgrade/deprecated-features-platfor
+ m#support-for-powershell-50-removed
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#support-for-powershell-50-removed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-platform:expose-a-microsoft-page-as-a-soap-endpoint-removal@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Platform: Expose a Microsoft page as a SOAP end
+ point (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: A UI page isn
+ 't an API\, so changes to them can happen in a release without being cons
+ idered a breaking change. However\, for customers who expose Microsoft UI
+  pages as web service endpoints\, a UI change can feel like a breaking ch
+ ange for an integration built on this endpoint.\nhttps://learn.microsoft.
+ com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-featu
+ res-platform#expose-a-microsoft-page-as-a-soap-endpoint-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#expose-a-microsoft-page-as-a-soap
+ -endpoint-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-platform:permissions@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Business Central - Platform: Use only data-defined permission sets
+  for on-premises (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: Before 2021 r
+ elease wave 1 (v18.0)\, system and extension permissions and entitlements
+  are stored as data in the application database.\nhttps://learn.microsoft
+ .com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-feat
+ ures-platform#permissions
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#permissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:legacy-third-party-export-connectors@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Customer Insights - Data: Legacy third-party export connectors
+DESCRIPTION:Deprecation. These export connectors aren't in active developm
+ ent. Don't create new connections or export configurations that use them.
+ \nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/re
+ moved-deprecated-features-customer-insights#legacy-third-party-export-con
+ nectors
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#legacy-third-party-export-co
+ nnectors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sales:sales-close-agent@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Sales: Sales Close Agent
+DESCRIPTION:Removal. Effective September 30\, 2026\, you can't create new 
+ instances of Sales Close Agent. To continue using agent capabilities\, cr
+ eate an instance of Sales Development agent instead.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/sales/deprecations-sales#sales-close-agent
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sales-close-agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:forecasting-in-customer-service-to-be-deprecated@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Customer Service: Forecasting in Customer Service to be deprecated
+DESCRIPTION:Removal. Effective October 30\, 2026\, forecasting for case an
+ d conversation volumes and for customer service representatives for conve
+ rsations will be deprecated in Dynamics 365 Customer Service. Support end
+ s on October 30\, 2026\, after which the feature will be removed.\nhttps:
+ //learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-cus
+ tomer-service#forecasting-in-customer-service-to-be-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#forecasting-in-customer-service-to-be-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:forecasting-in-contact-center-to-be-deprecated@retireme
+ nt-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Contact Center: Forecasting in Contact Center to be deprecated
+DESCRIPTION:Removal. Effective October 30\, 2026\, forecasting for case an
+ d conversation volumes and for customer service representatives for conve
+ rsations will be deprecated in Dynamics 365 Contact Center. Support ends 
+ on October 30\, 2026\, after which the feature will be removed.\nhttps://
+ learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecatio
+ ns-contact-center#forecasting-in-contact-center-to-be-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#forecasting-in-contact-center-to-be-deprecat
+ ed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-pages:ai-form-fill-assistance-on-forms@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Power Pages: AI form fill assistance on forms
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective November 202
+ 6\, AI form fill assistance on forms (preview) is deprecated and will be 
+ removed in a future release. This preview feature helps site users fill f
+ orm fields by extracting information from uploaded documents and images.\
+ nhttps://learn.microsoft.com/en-us/power-pages/important-changes-deprecat
+ ions#ai-form-fill-assistance-on-forms
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#ai-form-fill-assistance-on-forms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:invoice-list-2016-hungary@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Invoice list 2016 (Hungary)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#invoice-list-2016-hungary
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#invoice-list-2016-hungary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:sie-export-format-se-er-format-sie-export-model-for-sweden@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: SIE export format (SE) ER format\, SIE export model for S
+ weden
+DESCRIPTION:Deprecation. Replaced by Standard Import and Export SIE TXT (S
+ E) ER format and Standard Import and Export SIE model under the Ledger ac
+ counting reports model. For more information\, see Export financial infor
+ mation (SIE).\nhttps://learn.microsoft.com/en-us/dynamics365/finance/get-
+ started/removed-deprecated-features-finance#sie-export-format-se-er-forma
+ t-sie-export-model-for-sweden
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#sie-export-format-se-er-format-sie-export
+ -model-for-sweden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:italian-fiscal-journal-in-ssrs-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: Italian Fiscal journal in SSRS format
+DESCRIPTION:Deprecation. Replaced with Fiscal Journal in Electronic Report
+ ing ER format. For more information\, see Fiscal Journal for Italy\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-depr
+ ecated-features-finance#italian-fiscal-journal-in-ssrs-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#italian-fiscal-journal-in-ssrs-format
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:eu-sales-list-for-germany-in-txt-format@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Finance: EU Sales list for Germany in TXT format
+DESCRIPTION:Deprecation. Replaced with EU Sales list in CSV format. For mo
+ re information\, see EU Sales list for Germany\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/finance/get-started/removed-deprecated-features-fina
+ nce#eu-sales-list-for-germany-in-txt-format
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#eu-sales-list-for-germany-in-txt-format
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:dialog-with-data@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Dialog with data
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To ask questions about your customer data in natural langua
+ ge from your own agent\, use the Customer Insights MCP Server.\nhttps://l
+ earn.microsoft.com/en-us/dynamics365/customer-insights/data/removed-depre
+ cated-features-customer-insights#dialog-with-data
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#dialog-with-data
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:create-segments-with-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Create segments with Copilot
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To create segments\, use quick segments or the segment buil
+ der.\nhttps://learn.microsoft.com/en-us/dynamics365/customer-insights/dat
+ a/removed-deprecated-features-customer-insights#create-segments-with-copi
+ lot
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#create-segments-with-copilot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:copilot-help-pane@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot help pane
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To get answers about Customer Insights - Data capabilities\
+ , use Ask Learn\, the AI assistant on Microsoft Learn.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fe
+ atures-customer-insights#copilot-help-pane
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-help-pane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-data:copilot-consent-settings@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot consent settings
+DESCRIPTION:Change. The Copilot features that use these settings are remov
+ ed. You don't need to change your consent settings before the removal.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/customer-insights/data/remov
+ ed-deprecated-features-customer-insights#copilot-consent-settings
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-consent-settings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:retirement-of-copilot-in-the-designer-for-cloud-flows-a
+ nd-agent-flows@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Copilot in the designer for cloud fl
+ ows and agent flows
+DESCRIPTION:Retirement. On November 30\, 2026\, Microsoft retires Copilot 
+ in the designer for all customers in cloud flows and agent flows. This fe
+ ature is the Copilot pane in the flow designer. It lets makers build and 
+ edit flows by chatting\, ask questions about a flow\, get help writing ex
+ pressions\, and troubleshoot errors.\nhttps://learn.microsoft.com/en-us/p
+ ower-platform/important-changes-coming#retirement-of-copilot-in-the-desig
+ ner-for-cloud-flows-and-agent-flows
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:retirement-of-describe-it-to-design-it-in-power-automat
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Retirement of Describe it to design it in Power Au
+ tomate
+DESCRIPTION:Retirement. On November 30\, 2026\, Describe it to design it i
+ n Power Automate retires for all customers. This option lets makers creat
+ e a cloud flow by describing what they want to automate.\nhttps://learn.m
+ icrosoft.com/en-us/power-platform/important-changes-coming#retirement-of-
+ describe-it-to-design-it-in-power-automate
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#retirement-of-describe-it-to-design-it-in-power-automate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-ai-generated-descriptions-for-model-driv
+ en-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of AI-generated descriptions for model
+ -driven apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, the Create description
+ s using AI AI-generated descriptions for model-driven apps option won't b
+ e available.\nhttps://learn.microsoft.com/en-us/power-platform/important-
+ changes-coming#deprecation-of-ai-generated-descriptions-for-model-driven-
+ apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-ai-generated-descriptions-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-ai-generated-descriptions-for-canvas-app
+ s@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of AI-generated descriptions for canva
+ s apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, the Create description
+ s using AI option for AI-generated descriptions for canvas apps won't be 
+ available.\nhttps://learn.microsoft.com/en-us/power-platform/important-ch
+ anges-coming#deprecation-of-ai-generated-descriptions-for-canvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-ai-generated-descriptions-for-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-copresence-in-power-apps-plans@retiremen
+ t-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of copresence in Power Apps plans
+DESCRIPTION:Deprecation. After November 30\, 2026\, copresence in Power Ap
+ ps plans won't be available.\nhttps://learn.microsoft.com/en-us/power-pla
+ tform/important-changes-coming#deprecation-of-copresence-in-power-apps-pl
+ ans
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-copresence-in-power-apps-plans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-record-level-copresence-in-model-driven-
+ apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of record-level copresence in model-dr
+ iven apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, record-level copresenc
+ e in model-driven apps won't be available.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-record-level-
+ copresence-in-model-driven-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-record-level-copresence-in-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supply-chain:asset-management-mobile-app@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Supply Chain Management: Asset Management mobile app
+DESCRIPTION:Deprecation. Microsoft released the Asset Management mobile ap
+ p source code\, so the app is now open source and you can freely customiz
+ e it. Previously\, Power Apps Studio didn't preserve canvas-app customiza
+ tions across official updates.\nhttps://learn.microsoft.com/en-us/dynamic
+ s365/supply-chain/get-started/removed-deprecated-features-scm-updates#ass
+ et-management-mobile-app
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#asset-management-mobile-app
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:export-to-azure-data-lake-deprecated-november-30-2026@ret
+ irement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Finance & Operations platform: Export to Azure Data Lake deprecate
+ d November 30\, 2026
+DESCRIPTION:Retirement. Microsoft decided to stop developing this feature 
+ and replace it with Azure Synapse Link for Dataverse.\nhttps://learn.micr
+ osoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-de
+ precated-features-platform-updates#export-to-azure-data-lake-deprecated-n
+ ovember-30-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#export-to-azure-d
+ ata-lake-deprecated-november-30-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-data-export-preview@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Power Platform: Deprecation of data export (preview)
+DESCRIPTION:Retirement. Data export (preview) in the Power Platform admin 
+ center is deprecated and will be retired in phases. After December 1\, 20
+ 26\, inventory data export won't be available. Usage and environment data
+  exports aren't affected by this change and continue to run as they do to
+ day.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-
+ coming#deprecation-of-data-export-preview
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-data-export-preview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-service:omnichannel-agent-and-supervisor-dashboard-experience
+ s-to-be-deprecated-on-december-1-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Customer Service: Omnichannel agent and supervisor dashboard exper
+ iences to be deprecated on December 1\, 2025
+DESCRIPTION:Deprecation. The Omnichannel dashboard experiences in Copilot 
+ Service workspace will be deprecated on December 1\, 2025. Support will e
+ nd on December 1\, 2026. This upcoming change affects customers who use t
+ he agent or supervisor dashboard experiences.\nhttps://learn.microsoft.co
+ m/en-us/dynamics365/customer-service/deprecations-customer-service#omnich
+ annel-agent-and-supervisor-dashboard-experiences-to-be-deprecated-on-dece
+ mber-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#omnichannel-agent-and-supervisor-dashboard-experie
+ nces-to-be-deprecated-on-december-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:item-substitution-suggestions-with-copilot@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Business Central - Base App: Item substitution suggestions with Co
+ pilot
+DESCRIPTION:Removal. Replaced: Starting December 2\, 2026\, Copilot item s
+ ubstitution suggestions won't be available. The workflow that finds subst
+ itute items changes from Copilot-generated suggestions to modern search a
+ nd manual selection.\nhttps://learn.microsoft.com/en-us/dynamics365/busin
+ ess-central/dev-itpro/upgrade/deprecated-features-w1#item-substitution-su
+ ggestions-with-copilot
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#item-substitution-suggestions-with-copi
+ lot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-formula-generation-and-power-apps-ideas-
+ in-canvas-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Power Platform: Deprecation of formula generation and Power Apps I
+ deas in canvas apps
+DESCRIPTION:Deprecation. After December 11\, 2026\, Power Apps Ideas\, Cre
+ ate a formula\, and formula generation from code comments won't be availa
+ ble. The Explain this formula and Explain this selection experiences aren
+ 't affected.\nhttps://learn.microsoft.com/en-us/power-platform/important-
+ changes-coming#deprecation-of-formula-generation-and-power-apps-ideas-in-
+ canvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-formula-generation-and-power-apps-ideas-in-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-proactive-control-rename-in-canvas-apps@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Power Platform: Deprecation of proactive control rename in canvas 
+ apps
+DESCRIPTION:Deprecation. After December 11\, 2026\, Rename controls with C
+ opilot won't be available.\nhttps://learn.microsoft.com/en-us/power-platf
+ orm/important-changes-coming#deprecation-of-proactive-control-rename-in-c
+ anvas-apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-proactive-control-rename-in-canvas-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:field-service:dynamics-365-guides-and-remote-assist-applications---dec
+ ember-19-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Field Service: Dynamics 365 Guides and Remote Assist applications 
+ - December 19\, 2025
+DESCRIPTION:Change. Dynamics 365 Guides and Remote Assist won't be availab
+ le after December 31\, 2026. Learn more at Dynamics 365 Guides and Remote
+  Assist reaching end of support.\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/field-service/deprecations-field-service#dynamics-365-guides-and-r
+ emote-assist-applications---december-19-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-guides-and-remote-assist-applications---dec
+ ember-19-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-side-chat-and-app-skills---no
+ vember-23-2026@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Field Service: Dynamics 365 Field Service side chat and App Skills
+  - November 23\, 2026
+DESCRIPTION:Retirement. Dynamics 365 Field Service side chat and Field Ser
+ vice App Skills (Copilot in Power Apps – Field Service) in the side pan
+ e retire on January 1\, 2027.\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/field-service/deprecations-field-service#dynamics-365-field-service-s
+ ide-chat-and-app-skills---november-23-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-side-chat-and-app-skills---no
+ vember-23-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:audit-file-nl-electronic-reporting-format-for-netherlands@reti
+ rement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Finance: Audit file (NL) Electronic Reporting format for Netherlan
+ ds
+DESCRIPTION:Deprecation. Replaced with Audit File Financial XAF 4.0 in XML
+  (NL) ER format under the Audit file model model. For more information\, 
+ see Audit file (XML Auditfile Financieel\, XAF).\nhttps://learn.microsoft
+ .com/en-us/dynamics365/finance/get-started/removed-deprecated-features-fi
+ nance#audit-file-nl-electronic-reporting-format-for-netherlands
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#audit-file-nl-electronic-reporting-format
+ -for-netherlands
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-cross-environment-comment-import-and-exp
+ ort@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Power Platform: Deprecation of cross-environment comment import an
+ d export
+DESCRIPTION:Removal. After January 11\, 2027\, the dedicated action for im
+ porting and exporting comments between environments in Power Platform com
+ ponent designers\, including the model-driven app designer\, won't be ava
+ ilable.\nhttps://learn.microsoft.com/en-us/power-platform/important-chang
+ es-coming#deprecation-of-cross-environment-comment-import-and-export
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-cross-environment-comment-import-and-export
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-unmanaged-developer-environments-and-the
+ -power-apps-developer-plan@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Power Platform: Deprecation of unmanaged developer environments an
+ d the Power Apps Developer Plan
+DESCRIPTION:Deprecation. Unmanaged developer environments are deprecated. 
+ This deprecation includes the developer environments that Power Platform 
+ creates when you sign up for the free Power Apps Developer Plan. The depr
+ ecation happens in three phases. You can't create new unmanaged developer
+  environments starting November 15\, 2026.\nhttps://learn.microsoft.com/e
+ n-us/power-platform/important-changes-coming#deprecation-of-unmanaged-dev
+ eloper-environments-and-the-power-apps-developer-plan
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-unmanaged-developer-environments-and-the-power-apps-de
+ veloper-plan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-integration-with-finance-and-
+ operations-applications----december-1-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Field Service: Dynamics 365 Field Service integration with finance
+  and operations applications - December 1\, 2025
+DESCRIPTION:Change. The Field Service integration with finance and operati
+ ons applications won't be available after February 28\, 2027. This capabi
+ lity is transitioning to the Field Service and Project Operations integra
+ tion.\nhttps://learn.microsoft.com/en-us/dynamics365/field-service/deprec
+ ations-field-service#dynamics-365-field-service-integration-with-finance-
+ and-operations-applications----december-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-integration-with-finance-and-
+ operations-applications----december-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supply-chain:data-integrator-templates-for-dynamics-365-field-service@
+ retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Supply Chain Management: Data Integrator templates for Dynamics 36
+ 5 Field Service
+DESCRIPTION:Deprecation. This functionality is scheduled to be replaced by
+  a simpler\, more integrated Field Service experience.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-
+ features-scm-updates#data-integrator-templates-for-dynamics-365-field-ser
+ vice
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#data-integrator-templates-for-dy
+ namics-365-field-service
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:the-data-integrator-templates-for-dynamics-365-field-serv
+ ice-will-no-longer-be-available-after-february-28-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Finance & Operations platform: The Data Integrator templates for D
+ ynamics 365 Field Service will no longer be available after February 28\,
+  2027
+DESCRIPTION:Deprecation. This functionality is scheduled to be replaced by
+  a simpler\, more integrated Field Service experience.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-d
+ eprecated-features-platform-updates#the-data-integrator-templates-for-dyn
+ amics-365-field-service-will-no-longer-be-available-after-february-28-202
+ 7
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-data-integrat
+ or-templates-for-dynamics-365-field-service-will-no-longer-be-available-a
+ fter-february-28-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:amc-fundamentals-app-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: AMC Fundamentals app (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: For years th
+ e AMC Fundamentals app has been published to Marketplace by Microsoft who
+  shared the feature ownership with AMC. AMC has improved the app and will
+  from now on take responsibility for maintaining and shipping the app.\nh
+ ttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/u
+ pgrade/deprecated-features-w1#amc-fundamentals-app-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#amc-fundamentals-app-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-30@r
+ etirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Peppol BIS 2.0 and Peppol BIS 2.1 are
+  replaced by Peppol BIS 3.0
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Support for 
+ Peppol BIS 2.0 and Peppol BIS 2.1 is removed in 2027 release wave 1 (vers
+ ion 29.0) and replaced by the Peppol BIS 3.0 standard.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecate
+ d-features-w1#peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-
+ 30
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#peppol-bis-20-and-peppol-bis-21-are-rep
+ laced-by-peppol-bis-30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-app:finance-reports-api-beta-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Base App: Finance reports API (beta) (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The Finance 
+ reports API is removed in 2027 release wave 1 (version 30.0). The Finance
+  reports API was introduced as a reporting endpoint for finance scenarios
+ \, but the Analytics API now provides read-only endpoints optimized for a
+ nalytical and reporting workloads\, including Power BI apps and custom…
+ \nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpr
+ o/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#finance-reports-api-beta-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-platform:odata-on-baseapp-pages@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Platform: Remove ability to expose a Microsoft 
+ page as an OData endpoint (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: A UI page isn
+ 't an API and therefore changes to them can happen in a release without t
+ his being considered a breaking change.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-plat
+ form#odata-on-baseapp-pages
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#odata-on-baseapp-pages
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc-platform:remove-ability-to-upload-and-install-ptes-from-extension-m
+ anagement-page-replacement@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Platform: Remove ability to upload and install 
+ PTEs from Extension Management page (replacement)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Uploading an
+ d installing per-tenant extensions (PTEs) from the Extension Management p
+ age inside a Business Central environment by using the Extension Manageme
+ nt page or Automation API is being phased out.\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-featur
+ es-platform#remove-ability-to-upload-and-install-ptes-from-extension-mana
+ gement-page-replacement
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#remove-ability-to-upload-and-inst
+ all-ptes-from-extension-management-page-replacement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fno-platform:the-regression-suite-automation-tool-rsat-is-marked-for-d
+ eprecation-and-wont-be-supported-after-may-15-2027@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Finance & Operations platform: The Regression Suite Automation Too
+ l (RSAT) is marked for deprecation and won't be supported after May 15\, 
+ 2027.
+DESCRIPTION:Deprecation. This functionality is no longer supported.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-start
+ ed/removed-deprecated-features-platform-updates#the-regression-suite-auto
+ mation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-after-ma
+ y-15-2027
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#the-regression-su
+ ite-automation-tool-rsat-is-marked-for-deprecation-and-wont-be-supported-
+ after-may-15-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:finance-insights-customer-payment-predictions-and-ai-enhanced-
+ cash-flow-forecasting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Finance: Finance insights: Customer payment predictions and AI-enh
+ anced cash flow forecasting
+DESCRIPTION:Removal. Finance insights is built on legacy AI Builder predic
+ tion models. Microsoft is focusing investment on analytics and agent capa
+ bilities in Dynamics 365 Finance.\nhttps://learn.microsoft.com/en-us/dyna
+ mics365/finance/get-started/removed-deprecated-features-finance#finance-i
+ nsights-customer-payment-predictions-and-ai-enhanced-cash-flow-forecastin
+ g
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#finance-insights-customer-payment-predict
+ ions-and-ai-enhanced-cash-flow-forecasting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supply-chain:global-inventory-accounting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Supply Chain Management: Global Inventory Accounting
+DESCRIPTION:Removal. The Global Inventory Accounting (GIA) solution is bei
+ ng retired to bring modernized inventory costing capability with improved
+  architecture.\nhttps://learn.microsoft.com/en-us/dynamics365/supply-chai
+ n/get-started/removed-deprecated-features-scm-updates#global-inventory-ac
+ counting
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#global-inventory-accounting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-microsoft-dataverse-for-teams-environmen
+ ts@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Power Platform: Deprecation of Microsoft Dataverse for Teams envir
+ onments
+DESCRIPTION:Deprecation. Microsoft Dataverse for Teams environments are de
+ precated. The deprecation process happens in three phases. You can't crea
+ te new Dataverse for Teams environments starting November 15\, 2026. Exis
+ ting Dataverse for Teams environments that aren't upgraded to Dataverse a
+ re marked as suspended starting September 15\, 2027.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-mic
+ rosoft-dataverse-for-teams-environments
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-microsoft-dataverse-for-teams-environments
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finance:esterometro-formats-in-italy-customers-invoices-it-vendor-invo
+ ices-it@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Finance: Esterometro formats in Italy: Customers invoices (IT)\, V
+ endor invoices (IT)
+DESCRIPTION:Deprecation. Regulatory report abolished.\nhttps://learn.micro
+ soft.com/en-us/dynamics365/finance/get-started/removed-deprecated-feature
+ s-finance#esterometro-formats-in-italy-customers-invoices-it-vendor-invoi
+ ces-it
+URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
+ ved-deprecated-features-finance#esterometro-formats-in-italy-customers-in
+ voices-it-vendor-invoices-it
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:whatsapp-channel-through-azure-communication-services-i
+ s-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281001
+SUMMARY:Contact Center: WhatsApp channel through Azure Communication Servi
+ ces is deprecated
+DESCRIPTION:Retirement. Microsoft deprecated support for the WhatsApp chan
+ nel through Azure Communication Services as of September 23\, 2026\, and 
+ will remove it on September 30\, 2028. Existing WhatsApp channels configu
+ red through Azure Communication Services continue to operate until the re
+ moval date.\nhttps://learn.microsoft.com/en-us/dynamics365/contact-center
+ /implement/deprecations-contact-center#whatsapp-channel-through-azure-com
+ munication-services-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#whatsapp-channel-through-azure-communication
+ -services-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contact-center:sms-channel-through-azure-communication-services-is-dep
+ recated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281001
+SUMMARY:Contact Center: SMS channel through Azure Communication Services i
+ s deprecated
+DESCRIPTION:Removal. Microsoft deprecated the SMS channel through Azure Co
+ mmunication Services as of September 23\, 2026\, and will remove it on Se
+ ptember 30\, 2028.\nhttps://learn.microsoft.com/en-us/dynamics365/contact
+ -center/implement/deprecations-contact-center#sms-channel-through-azure-c
+ ommunication-services-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/contact-center/implement
+ /deprecations-contact-center#sms-channel-through-azure-communication-serv
+ ices-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

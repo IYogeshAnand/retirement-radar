@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: User groups
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:user-groups-1@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Business Central - Base App: User groups
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: User groups 
+ let administrators manage permissions for groups of users who have the sa
+ me or similar roles in the business. For example\, you might create a use
+ r group for your sales department\, and one for your purchasers.\nhttps:/
+ /learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade
+ /deprecated-features-w1#user-groups-1
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#user-groups-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

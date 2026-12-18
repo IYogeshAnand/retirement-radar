@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Platform is changing the authe
+ ntication protocol from password based auth to Microsoft Entra ID based a
+ uthentication for 10.0.39 and greater releases
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:platform-is-changing-the-authentication-protocol-from-pas
+ sword-based-auth-to-microsoft-entra-id-based-authentication-for-10039-and
+ -greater-releases@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:Finance & Operations platform: Platform is changing the authentica
+ tion protocol from password based auth to Microsoft Entra ID based authen
+ tication for 10.0.39 and greater releases
+DESCRIPTION:Change. Improve platform security and remove dependency on pas
+ sword-based authentication.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platform
+ -updates#platform-is-changing-the-authentication-protocol-from-password-b
+ ased-auth-to-microsoft-entra-id-based-authentication-for-10039-and-greate
+ r-releases
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#platform-is-chang
+ ing-the-authentication-protocol-from-password-based-auth-to-microsoft-ent
+ ra-id-based-authentication-for-10039-and-greater-releases
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

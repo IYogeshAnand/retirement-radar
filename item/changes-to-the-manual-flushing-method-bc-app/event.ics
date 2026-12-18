@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Changes to the Manual flushing m
+ ethod
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:changes-to-the-manual-flushing-method@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Business Central - Base App: Changes to the Manual flushing method
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: A new Pick +
+  Manual flushing method replaces Manual for locations where the Prod. Con
+ sumption Whse. Handling setting on the Location Card page requires wareho
+ use picking.\nhttps://learn.microsoft.com/en-us/dynamics365/business-cent
+ ral/dev-itpro/upgrade/deprecated-features-w1#changes-to-the-manual-flushi
+ ng-method
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#changes-to-the-manual-flushing-method
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

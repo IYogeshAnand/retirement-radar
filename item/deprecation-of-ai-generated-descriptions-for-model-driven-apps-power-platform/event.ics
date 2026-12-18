@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of AI-generated descriptions for 
+ model-driven apps
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-ai-generated-descriptions-for-model-driv
+ en-apps@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Power Platform: Deprecation of AI-generated descriptions for model
+ -driven apps
+DESCRIPTION:Deprecation. After November 30\, 2026\, the Create description
+ s using AI AI-generated descriptions for model-driven apps option won't b
+ e available.\nhttps://learn.microsoft.com/en-us/power-platform/important-
+ changes-coming#deprecation-of-ai-generated-descriptions-for-model-driven-
+ apps
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-ai-generated-descriptions-for-model-driven-apps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

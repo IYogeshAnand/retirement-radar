@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Low-density headers in model-driven apps aren
+ 't supported as of the October 2021 release
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:low-density-headers-in-model-driven-apps-arent-supporte
+ d-as-of-the-october-2021-release@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Power Platform: Low-density headers in model-driven apps aren't su
+ pported as of the October 2021 release
+DESCRIPTION:Month only (shown on the 1st). Change. Beginning with the Octo
+ ber 2021 release (public preview started in August 2021)\, model-driven a
+ pp forms don't support the low-density header option and runtime experien
+ ce.\nhttps://learn.microsoft.com/en-us/power-platform/important-changes-c
+ oming#low-density-headers-in-model-driven-apps-arent-supported-as-of-the-
+ october-2021-release
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#low-density-headers-in-model-driven-apps-arent-supported-as-of-the-oc
+ tober-2021-release
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

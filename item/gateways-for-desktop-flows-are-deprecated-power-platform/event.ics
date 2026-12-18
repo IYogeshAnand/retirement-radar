@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Gateways for desktop flows are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:gateways-for-desktop-flows-are-deprecated@retirement-ra
+ dar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230930
+DTEND;VALUE=DATE:20231001
+SUMMARY:Power Platform: Gateways for desktop flows are deprecated
+DESCRIPTION:Deprecation. Gateways for desktop flows are deprecated. Direct
+  connectivity is the preferred option to run attended and unattended desk
+ top flows on your machine(s). This feature is no longer supported from Ju
+ ne 30\, 2023\, and for China regions from September 30\, 2023. Switch to 
+ our machine-management capabilities.\nhttps://learn.microsoft.com/en-us/p
+ ower-platform/important-changes-coming#gateways-for-desktop-flows-are-dep
+ recated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#gateways-for-desktop-flows-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

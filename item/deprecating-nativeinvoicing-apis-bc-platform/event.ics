@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Deprecating nativeInvoicing APIs
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:invoicingapi@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:Business Central - Platform: Deprecating nativeInvoicing APIs
+DESCRIPTION:Month only (shown on the 1st). Removal. The following feature 
+ was deprecated with Business Central 2022 release wave 1 and removed with
+  Business Central 2023 release wave 2.\nhttps://learn.microsoft.com/en-us
+ /dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platf
+ orm#invoicingapi
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#invoicingapi
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

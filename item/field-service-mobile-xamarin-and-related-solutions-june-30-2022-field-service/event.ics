@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Field Service Mobile (Xamarin) and related sol
+ utions - June 30\, 2022
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:field-service-mobile-xamarin-and-related-solutions---jun
+ e-30-2022@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220630
+DTEND;VALUE=DATE:20220701
+SUMMARY:Field Service: Field Service Mobile (Xamarin) and related solution
+ s - June 30\, 2022
+DESCRIPTION:Removal. For more information about this deprecation\, see thi
+ s blog post.\nhttps://learn.microsoft.com/en-us/dynamics365/field-service
+ /deprecations-field-service#field-service-mobile-xamarin-and-related-solu
+ tions---june-30-2022
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#field-service-mobile-xamarin-and-related-solutions---jun
+ e-30-2022
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

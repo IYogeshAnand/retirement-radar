@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Remove write access to app datab
+ ase tables from AL (removal)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:writetoappdb@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:Business Central - Platform: Remove write access to app database t
+ ables from AL (removal)
+DESCRIPTION:Month only (shown on the 1st). Removal. Removed: For Business 
+ Central on-premises\, the main difference between running in single tenan
+ cy mode or multitenancy mode is that in the former\, it's possible to wri
+ te to the app database tables from AL. Starting in version 26\, this oper
+ ation is no longer possible.\nhttps://learn.microsoft.com/en-us/dynamics3
+ 65/business-central/dev-itpro/upgrade/deprecated-features-platform#writet
+ oappdb
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#writetoappdb
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

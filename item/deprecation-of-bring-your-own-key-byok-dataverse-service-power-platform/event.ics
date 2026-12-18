@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of bring-your-own-key (BYOK) Data
+ verse service
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-bring-your-own-key-byok-dataverse-servic
+ e@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Power Platform: Deprecation of bring-your-own-key (BYOK) Dataverse
+  service
+DESCRIPTION:Removal. Starting January 6\, 2026\, we'll discontinue support
+  for the bring-your-own-key (BYOK) feature. Customers are encouraged to t
+ ransition to customer-managed keys (CMK)\, an enhanced solution that offe
+ rs improved functionality\, broader support for data sources\, and better
+  performance.\nhttps://learn.microsoft.com/en-us/power-platform/important
+ -changes-coming#deprecation-of-bring-your-own-key-byok-dataverse-service
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-bring-your-own-key-byok-dataverse-service
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

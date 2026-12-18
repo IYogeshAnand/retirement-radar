@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of Viva Engage (Yammer) connector
+  support for open authorization connections
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-viva-engage-yammer-connector-support-for
+ -open-authorization-connections@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Power Platform: Deprecation of Viva Engage (Yammer) connector supp
+ ort for open authorization connections
+DESCRIPTION:Deprecation. Starting September 1\, 2025\, the Viva Engage con
+ nector will no longer support OAuth 2.0 (open authorization) connections.
+  New connections must use Entra ID authentication beginning on this date.
+ \nhttps://learn.microsoft.com/en-us/power-platform/important-changes-comi
+ ng#deprecation-of-viva-engage-yammer-connector-support-for-open-authoriza
+ tion-connections
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-viva-engage-yammer-connector-support-for-open-authoriz
+ ation-connections
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

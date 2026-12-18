@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Exchange email provider
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:exchange-email-provider@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:Finance & Operations platform: Exchange email provider
+DESCRIPTION:Change. The authentication mechanism that the Exchange email p
+ rovider uses is being removed\, and the Exchange provider never supported
+  sovereign clouds.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops
+ -core/dev-itpro/get-started/removed-deprecated-features-platform-updates#
+ exchange-email-provider
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#exchange-email-pr
+ ovider
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

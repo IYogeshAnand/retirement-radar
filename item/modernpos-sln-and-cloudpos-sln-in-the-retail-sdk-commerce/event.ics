@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: ModernPos.Sln and CloudPos.sln in the Retail SDK
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:modernpossln-and-cloudpossln-in-the-retail-sdk@retirement-rad
+ ar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Commerce: ModernPos.Sln and CloudPos.sln in the Retail SDK
+DESCRIPTION:Month only (shown on the 1st). Removal. In earlier versions of
+  the Retail SDK\, if there are POS extensions\, a code merge and repackag
+ ing is required to update to the latest version of the POS. The code merg
+ e was a time-consuming upgrade process and you had to maintain the full R
+ etail SDK in the repository. You also had to compile the core POS.App pro
+ ject.\nhttps://learn.microsoft.com/en-us/dynamics365/commerce/get-started
+ /removed-deprecated-features-commerce#modernpossln-and-cloudpossln-in-the
+ -retail-sdk
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#modernpossln-and-cloudpossln-in-the-ret
+ ail-sdk
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

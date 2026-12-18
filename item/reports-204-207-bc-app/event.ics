@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Reports 204-207
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:reports-204-207@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191001
+DTEND;VALUE=DATE:20191002
+SUMMARY:Business Central - Base App: Reports 204-207
+DESCRIPTION:Month only (shown on the 1st). Removal. You can generate exter
+ nal-facing documents\, such as sales invoices and order confirmations\, t
+ hat you send to customers as PDF files.\nhttps://learn.microsoft.com/en-u
+ s/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1#r
+ eports-204-207
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#reports-204-207
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

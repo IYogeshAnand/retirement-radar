@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: User groups
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:user-groups@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Business Central - Base App: User groups
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: User groups 
+ are replaced by security groups. Security groups were introduced in Busin
+ ess Central in 2023 release wave 1. They make it easier for administrator
+ s to manage user permissions by allowing them to group users by departmen
+ t\, job function\, and so on.\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/business-central/dev-itpro/upgrade/deprecated-features-w1#user-groups
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#user-groups
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

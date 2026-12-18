@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Microsoft will no longer ship 
+ or support the Visual Studio extensions for finance and operations apps\,
+  Power Platform tools\, and Visual Studio versions prior to 2022
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:microsoft-will-no-longer-ship-or-support-the-visual-studi
+ o-extensions-for-finance-and-operations-apps-power-platform-tools-and-vis
+ ual-studio-versions-prior-to-2022@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:Finance & Operations platform: Microsoft will no longer ship or su
+ pport the Visual Studio extensions for finance and operations apps\, Powe
+ r Platform tools\, and Visual Studio versions prior to 2022
+DESCRIPTION:Month only (shown on the 1st). Change. We want to focus our at
+ tention on one platform\, harvesting the benefits provided from the 64-bi
+ t platform.\nhttps://learn.microsoft.com/en-us/dynamics365/fin-ops-core/d
+ ev-itpro/get-started/removed-deprecated-features-platform-updates#microso
+ ft-will-no-longer-ship-or-support-the-visual-studio-extensions-for-financ
+ e-and-operations-apps-power-platform-tools-and-visual-studio-versions-pri
+ or-to-2022
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#microsoft-will-no
+ -longer-ship-or-support-the-visual-studio-extensions-for-finance-and-oper
+ ations-apps-power-platform-tools-and-visual-studio-versions-prior-to-2022
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

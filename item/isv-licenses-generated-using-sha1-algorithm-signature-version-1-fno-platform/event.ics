@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: ISV Licenses generated using S
+ HA1 algorithm (signature version 1)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:isv-licenses-generated-using-sha1-algorithm-signature-ver
+ sion-1@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240201
+DTEND;VALUE=DATE:20240202
+SUMMARY:Finance & Operations platform: ISV Licenses generated using SHA1 a
+ lgorithm (signature version 1)
+DESCRIPTION:Month only (shown on the 1st). Removal. The SHA1 algorithm was
+  widely recognized as vulnerable to security breaches due to its suscepti
+ bility to collision attacks. To address this security requirement\, impor
+ ts for ISV licenses that are generated using the SHA1 cryptographic algor
+ ithm are longer supported.\nhttps://learn.microsoft.com/en-us/dynamics365
+ /fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platform-
+ updates#isv-licenses-generated-using-sha1-algorithm-signature-version-1
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#isv-licenses-gene
+ rated-using-sha1-algorithm-signature-version-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

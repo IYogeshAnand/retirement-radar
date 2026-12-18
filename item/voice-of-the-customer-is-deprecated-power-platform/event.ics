@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Voice of the Customer is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:voice-of-the-customer-is-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20200701
+DTEND;VALUE=DATE:20200702
+SUMMARY:Power Platform: Voice of the Customer is deprecated
+DESCRIPTION:Deprecation. The Voice of the Customer solution is used to cre
+ ate and send surveys for collecting feedback.\nhttps://learn.microsoft.co
+ m/en-us/power-platform/important-changes-coming#voice-of-the-customer-is-
+ deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#voice-of-the-customer-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

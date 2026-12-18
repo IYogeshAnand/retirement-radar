@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Add chat message to Dynamics 365 record in Microsoft T
+ eams
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:add-chat-message-to-dynamics-365-record-in-microsoft-teams@retir
+ ement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Sales: Add chat message to Dynamics 365 record in Microsoft Teams
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective January 
+ 2026\, the ability to add chat messages from Microsoft Teams to Dynamics 
+ 365 records is deprecated. After the deprecation\, you can no longer use 
+ the Add to Dynamics 365 option in Microsoft Teams chat messages to save t
+ hem to Dynamics 365 records.\nhttps://learn.microsoft.com/en-us/dynamics3
+ 65/sales/deprecations-sales#add-chat-message-to-dynamics-365-record-in-mi
+ crosoft-teams
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #add-chat-message-to-dynamics-365-record-in-microsoft-teams
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

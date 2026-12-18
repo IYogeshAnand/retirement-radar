@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: AI-suggested article keywords and descripti
+ ons is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:ai-suggested-article-keywords-and-descriptions-is-dep
+ recated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251215
+DTEND;VALUE=DATE:20251216
+SUMMARY:Customer Service: AI-suggested article keywords and descriptions i
+ s deprecated
+DESCRIPTION:Deprecation. As of December 15\, 2025\, the AI-suggested artic
+ le keywords and descriptions feature is deprecated. Support ends on Jan 3
+ 1\, 2026. We recommend that you use Fill forms using Copilot to automatic
+ ally generate knowledge article keywords and descriptions.\nhttps://learn
+ .microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-s
+ ervice#ai-suggested-article-keywords-and-descriptions-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#ai-suggested-article-keywords-and-descriptions-is-
+ deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

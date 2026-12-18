@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Portal content editor
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:portal-content-editor@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Power Pages: Portal content editor
+DESCRIPTION:Month only (shown on the 1st). Removal. Starting June 2022\, t
+ he portal content editor tool to design your website is deprecated. We re
+ commend using Power Apps portals Studio to edit the portal.\nhttps://lear
+ n.microsoft.com/en-us/power-pages/important-changes-deprecations#portal-c
+ ontent-editor
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#portal-content-editor
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

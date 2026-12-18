@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service integrations with M
+ icrosoft Outlook\, Teams\, Viva Connections\, and Planner - September 1\,
+  2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-integrations-with-microsoft-o
+ utlook-teams-viva-connections-and-planner---september-1-2025@retirement-r
+ adar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:Field Service: Dynamics 365 Field Service integrations with Micros
+ oft Outlook\, Teams\, Viva Connections\, and Planner - September 1\, 2025
+DESCRIPTION:Deprecation. The following Dynamics 365 Field Service integrat
+ ions are deprecated after October 30\, 2025:\nhttps://learn.microsoft.com
+ /en-us/dynamics365/field-service/deprecations-field-service#dynamics-365-
+ field-service-integrations-with-microsoft-outlook-teams-viva-connections-
+ and-planner---september-1-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-integrations-with-microsoft-o
+ utlook-teams-viva-connections-and-planner---september-1-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

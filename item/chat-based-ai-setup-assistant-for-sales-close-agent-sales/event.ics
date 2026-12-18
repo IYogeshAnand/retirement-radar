@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Chat-based AI setup assistant for Sales Close Agent
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:chat-based-ai-setup-assistant-for-sales-close-agent@retirement-r
+ adar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Sales: Chat-based AI setup assistant for Sales Close Agent
+DESCRIPTION:Month only (shown on the 1st). Removal. The setup assistant\, 
+ an AI-assisted chat-based setup feature available in preview for Sales Cl
+ ose Agent\, will not be available after June 2026. After which\, the feat
+ ure will be removed from all environments and no longer appears in the pr
+ oduct.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-
+ sales#chat-based-ai-setup-assistant-for-sales-close-agent
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #chat-based-ai-setup-assistant-for-sales-close-agent
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

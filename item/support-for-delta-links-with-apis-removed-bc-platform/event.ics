@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Support for delta links with API
+ s (removed)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:odata_delta@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Business Central - Platform: Support for delta links with APIs (re
+ moved)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Delta links 
+ are opaque\, service-generated links that a web service client can use to
+  retrieve subsequent changes to a result (see Using Delta Links with APIs
+ ).\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-it
+ pro/upgrade/deprecated-features-platform#odata_delta
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#odata_delta
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

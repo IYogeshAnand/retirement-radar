@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: The Windows Client
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:the-windows-client@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20191001
+DTEND;VALUE=DATE:20191002
+SUMMARY:Business Central - Platform: The Windows Client
+DESCRIPTION:Month only (shown on the 1st). Removal. Use Business Central i
+ n the Windows client that you install on your computer.\nhttps://learn.mi
+ crosoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecat
+ ed-features-platform#the-windows-client
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#the-windows-client
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

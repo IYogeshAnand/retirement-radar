@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Internet Explorer 11 support for Dyn
+ amics 365 is deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:internet-explorer-11-support-for-dynamics-365-is-deprecat
+ ed@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:Supply Chain Management: Internet Explorer 11 support for Dynamics
+  365 is deprecated
+DESCRIPTION:Month only (shown on the 1st). Removal. Effective August 2021\
+ , Microsoft Internet Explorer 11 is no longer supported for use with Dyna
+ mics 365 products.\nhttps://learn.microsoft.com/en-us/dynamics365/supply-
+ chain/get-started/removed-deprecated-features-scm-updates#internet-explor
+ er-11-support-for-dynamics-365-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#internet-explorer-11-support-for
+ -dynamics-365-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

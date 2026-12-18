@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Commerce: Commerce parameters setting - Enable price report f
+ or retail store
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:commerce:commerce-parameters-setting---enable-price-report-for-retail-
+ store@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Commerce: Commerce parameters setting - Enable price report for re
+ tail store
+DESCRIPTION:Month only (shown on the 1st). Removal. We had this setting to
+  control whether the price report function is available for use on the st
+ ore configuration form. We deprecate this setting because the store confi
+ guration form was updated to always provide the price report function as 
+ standard function.\nhttps://learn.microsoft.com/en-us/dynamics365/commerc
+ e/get-started/removed-deprecated-features-commerce#commerce-parameters-se
+ tting---enable-price-report-for-retail-store
+URL:https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/rem
+ oved-deprecated-features-commerce#commerce-parameters-setting---enable-pr
+ ice-report-for-retail-store
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

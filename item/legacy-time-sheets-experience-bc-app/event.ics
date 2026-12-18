@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Legacy time sheets experience
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:legacy-time-sheets-experience@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Business Central - Base App: Legacy time sheets experience
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: You can use 
+ time sheets in Business Central to track absence\, and to track time and 
+ resources that are spent on a project. In 2021 Release Wave 1 we introduc
+ ed a new experience where we converted time sheet pages to document pages
+  (instead of worksheets).\nhttps://learn.microsoft.com/en-us/dynamics365/
+ business-central/dev-itpro/upgrade/deprecated-features-w1#legacy-time-she
+ ets-experience
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#legacy-time-sheets-experience
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

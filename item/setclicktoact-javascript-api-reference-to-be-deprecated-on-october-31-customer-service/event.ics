@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: setClickToAct (JavaScript API Reference) to
+  be deprecated on October 31\, 2025
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:setclicktoact-javascript-api-reference-to-be-deprecat
+ ed-on-october-31-2025@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20251031
+DTEND;VALUE=DATE:20251101
+SUMMARY:Customer Service: setClickToAct (JavaScript API Reference) to be d
+ eprecated on October 31\, 2025
+DESCRIPTION:Deprecation. In Dynamics 365 Channel Integration Framework ver
+ sions 1 and 2\, the setClickToAct (JavaScript API Reference) API will be 
+ deprecated on October 31\, 2025.\nhttps://learn.microsoft.com/en-us/dynam
+ ics365/customer-service/deprecations-customer-service#setclicktoact-javas
+ cript-api-reference-to-be-deprecated-on-october-31-2025
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#setclicktoact-javascript-api-reference-to-be-depre
+ cated-on-october-31-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

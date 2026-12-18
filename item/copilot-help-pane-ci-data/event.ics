@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Insights - Data: Copilot help pane
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ci-data:copilot-help-pane@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Customer Insights - Data: Copilot help pane
+DESCRIPTION:Change. Features in public preview are continuously being eval
+ uated based on the balance between customer value and cost of maintaining
+  the service. To get answers about Customer Insights - Data capabilities\
+ , use Ask Learn\, the AI assistant on Microsoft Learn.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-fe
+ atures-customer-insights#copilot-help-pane
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/r
+ emoved-deprecated-features-customer-insights#copilot-help-pane
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

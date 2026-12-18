@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Dataverse OData v2.0 Service removal
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:dataverse-odata-v20-service-removal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:Power Platform: Dataverse OData v2.0 Service removal
+DESCRIPTION:Removal. We plan to remove the Organization Data Service. Any 
+ code that uses the Organization Data Service should be migrated to use th
+ e Web API before that time.\nhttps://learn.microsoft.com/en-us/power-plat
+ form/important-changes-coming#dataverse-odata-v20-service-removal
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#dataverse-odata-v20-service-removal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

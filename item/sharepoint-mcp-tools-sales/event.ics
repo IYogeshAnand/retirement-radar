@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: SharePoint MCP tools
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:sharepoint-mcp-tools@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Sales: SharePoint MCP tools
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective August 2
+ 026\, the SharePoint MCP tools msdyn_GetDocumentSearchResults and msdyn_S
+ alesAnswerFromDocuments are deprecated. Update any customizations that us
+ e these tools. For more information about Sales MCP server and tools\, se
+ e Dynamics 365 Sales Model Context Protocol (MCP) server overview.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales#sharepo
+ int-mcp-tools
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #sharepoint-mcp-tools
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

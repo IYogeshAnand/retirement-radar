@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Expose UI pages as SOAP endpoint
+ s (warning)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:expose-ui-pages-as-soap-endpoints-warning@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210401
+DTEND;VALUE=DATE:20210402
+SUMMARY:Business Central - Platform: Expose UI pages as SOAP endpoints (wa
+ rning)
+DESCRIPTION:Month only (shown on the 1st). Removal. In Business Central 20
+ 21 release wave 1\, a warning shows if you expose UI pages as SOAP endpoi
+ nts. The capability of exposing UI pages as SOAP endpoints will be remove
+ d in a later release.\nhttps://learn.microsoft.com/en-us/dynamics365/busi
+ ness-central/dev-itpro/upgrade/deprecated-features-platform#expose-ui-pag
+ es-as-soap-endpoints-warning
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#expose-ui-pages-as-soap-endpoints
+ -warning
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Base App: Microsoft SharePoint Connection 
+ Setup
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-app:microsoft-sharepoint-connection-setup@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Business Central - Base App: Microsoft SharePoint Connection Setup
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The SharePoi
+ nt connection setup feature used for OneDrive integration is obsolete and
+  will be removed in 2023 release wave 2 (version 23). In its place\, vers
+ ion 21 offers a new guided setup to configure OneDrive integration for sy
+ stem and application features.\nhttps://learn.microsoft.com/en-us/dynamic
+ s365/business-central/dev-itpro/upgrade/deprecated-features-w1#microsoft-
+ sharepoint-connection-setup
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-w1#microsoft-sharepoint-connection-setup
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

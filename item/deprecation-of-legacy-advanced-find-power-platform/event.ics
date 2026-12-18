@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of legacy advanced find
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-legacy-advanced-find@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20190901
+DTEND;VALUE=DATE:20190902
+SUMMARY:Power Platform: Deprecation of legacy advanced find
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Legacy advanced fi
+ nd in model-driven apps is deprecated.\nhttps://learn.microsoft.com/en-us
+ /power-platform/important-changes-coming#deprecation-of-legacy-advanced-f
+ ind
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-legacy-advanced-find
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

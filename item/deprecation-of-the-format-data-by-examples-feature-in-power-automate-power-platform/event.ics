@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of the format data by examples fe
+ ature in Power Automate
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-the-format-data-by-examples-feature-in-p
+ ower-automate@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Power Platform: Deprecation of the format data by examples feature
+  in Power Automate
+DESCRIPTION:Month only (shown on the 1st). Deprecation. As of the first we
+ ek of August 2025\, the format data by examples feature in the Power Auto
+ mate classic designer is deprecated. The feature was available worldwide 
+ and used the PROSE model to help makers write expressions for a specific 
+ use case of formatting a piece of data in a flow to another permissible d
+ ata type.\nhttps://learn.microsoft.com/en-us/power-platform/important-cha
+ nges-coming#deprecation-of-the-format-data-by-examples-feature-in-power-a
+ utomate
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-the-format-data-by-examples-feature-in-power-automate
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

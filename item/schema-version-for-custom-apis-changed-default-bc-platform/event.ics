@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Schema version for custom APIs (
+ changed default)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:schemaversion@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:Business Central - Platform: Schema version for custom APIs (chang
+ ed default)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: The API capa
+ bility in Business Central is used in many places\, for example\, in the 
+ APIs that come out-of-the-box. For these APIs\, $schemaversion is always 
+ set to 2.0 to get the latest features in the Business Central OData stack
+ .\nhttps://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#schemaversion
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#schemaversion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Field Service: Dynamics 365 Field Service side chat and App S
+ kills - November 23\, 2026
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:field-service:dynamics-365-field-service-side-chat-and-app-skills---no
+ vember-23-2026@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Field Service: Dynamics 365 Field Service side chat and App Skills
+  - November 23\, 2026
+DESCRIPTION:Retirement. Dynamics 365 Field Service side chat and Field Ser
+ vice App Skills (Copilot in Power Apps – Field Service) in the side pan
+ e retire on January 1\, 2027.\nhttps://learn.microsoft.com/en-us/dynamics
+ 365/field-service/deprecations-field-service#dynamics-365-field-service-s
+ ide-chat-and-app-skills---november-23-2026
+URL:https://learn.microsoft.com/en-us/dynamics365/field-service/deprecatio
+ ns-field-service#dynamics-365-field-service-side-chat-and-app-skills---no
+ vember-23-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

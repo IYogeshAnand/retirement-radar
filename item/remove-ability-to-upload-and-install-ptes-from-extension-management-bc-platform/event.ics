@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Business Central - Platform: Remove ability to upload and ins
+ tall PTEs from Extension Management page (replacement)
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bc-platform:remove-ability-to-upload-and-install-ptes-from-extension-m
+ anagement-page-replacement@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Business Central - Platform: Remove ability to upload and install 
+ PTEs from Extension Management page (replacement)
+DESCRIPTION:Month only (shown on the 1st). Removal. Replaced: Uploading an
+ d installing per-tenant extensions (PTEs) from the Extension Management p
+ age inside a Business Central environment by using the Extension Manageme
+ nt page or Automation API is being phased out.\nhttps://learn.microsoft.c
+ om/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-featur
+ es-platform#remove-ability-to-upload-and-install-ptes-from-extension-mana
+ gement-page-replacement
+URL:https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itp
+ ro/upgrade/deprecated-features-platform#remove-ability-to-upload-and-inst
+ all-ptes-from-extension-management-page-replacement
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

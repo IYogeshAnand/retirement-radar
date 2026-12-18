@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finance & Operations platform: Finance and operations (Dynami
+ cs 365) mobile application and mobile platform
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fno-platform:finance-and-operations-dynamics-365-mobile-application-an
+ d-mobile-platform@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:Finance & Operations platform: Finance and operations (Dynamics 36
+ 5) mobile application and mobile platform
+DESCRIPTION:Month only (shown on the 1st). Deprecation. We're deprecating 
+ the finance and operations (Dynamics 365) mobile application and platform
+  to consolidate to a single mobile platform\, which is Power Apps.\nhttps
+ ://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-start
+ ed/removed-deprecated-features-platform-updates#finance-and-operations-dy
+ namics-365-mobile-application-and-mobile-platform
+URL:https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/g
+ et-started/removed-deprecated-features-platform-updates#finance-and-opera
+ tions-dynamics-365-mobile-application-and-mobile-platform
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Global Inventory Accounting
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:global-inventory-accounting@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Supply Chain Management: Global Inventory Accounting
+DESCRIPTION:Removal. The Global Inventory Accounting (GIA) solution is bei
+ ng retired to bring modernized inventory costing capability with improved
+  architecture.\nhttps://learn.microsoft.com/en-us/dynamics365/supply-chai
+ n/get-started/removed-deprecated-features-scm-updates#global-inventory-ac
+ counting
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#global-inventory-accounting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

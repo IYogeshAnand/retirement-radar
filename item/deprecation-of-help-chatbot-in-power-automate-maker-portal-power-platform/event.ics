@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Deprecation of help chatbot in Power Automate
+  maker portal
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:deprecation-of-help-chatbot-in-power-automate-maker-por
+ tal@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Power Platform: Deprecation of help chatbot in Power Automate make
+ r portal
+DESCRIPTION:Removal. Effective September 9\, 2026\, Microsoft is removing 
+ the Power Virtual Agents (PVA) help chatbot in the Power Automate maker p
+ ortal from all pages. This chatbot appears in the lower-left corner. Make
+ rs can use it to ask questions about Power Automate.\nhttps://learn.micro
+ soft.com/en-us/power-platform/important-changes-coming#deprecation-of-hel
+ p-chatbot-in-power-automate-maker-portal
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#deprecation-of-help-chatbot-in-power-automate-maker-portal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Pages: Wildcard value (*) in Web API field configuratio
+ n
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-pages:wildcard-value--in-web-api-field-configuration@retirement-
+ radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Power Pages: Wildcard value (*) in Web API field configuration
+DESCRIPTION:Removal. Support for the wildcard value (*) in the Webapi/<tab
+ le-name>/fields site setting is deprecated. The wildcard value exposes al
+ l columns in a Dataverse table through the Power Pages Web API.\nhttps://
+ learn.microsoft.com/en-us/power-pages/important-changes-deprecations#wild
+ card-value--in-web-api-field-configuration
+URL:https://learn.microsoft.com/en-us/power-pages/important-changes-deprec
+ ations#wildcard-value--in-web-api-field-configuration
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

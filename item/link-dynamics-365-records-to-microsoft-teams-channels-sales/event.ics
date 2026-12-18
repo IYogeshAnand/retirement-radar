@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sales: Link Dynamics 365 records to Microsoft Teams channels
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sales:link-dynamics-365-records-to-microsoft-teams-channels@retirement
+ -radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Sales: Link Dynamics 365 records to Microsoft Teams channels
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective May 2026
+ \, the ability to link Dynamics 365 records to Microsoft Teams channels i
+ s deprecated. After the deprecation\, it is recommended to use Dynamics 3
+ 65 directly in the browser.\nhttps://learn.microsoft.com/en-us/dynamics36
+ 5/sales/deprecations-sales#link-dynamics-365-records-to-microsoft-teams-c
+ hannels
+URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
+ #link-dynamics-365-records-to-microsoft-teams-channels
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

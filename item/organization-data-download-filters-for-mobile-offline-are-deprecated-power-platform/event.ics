@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power Platform: Organization data download filters for mobile
+  offline are deprecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:power-platform:organization-data-download-filters-for-mobile-offline-a
+ re-deprecated@retirement-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20210201
+DTEND;VALUE=DATE:20210202
+SUMMARY:Power Platform: Organization data download filters for mobile offl
+ ine are deprecated
+DESCRIPTION:Month only (shown on the 1st). Deprecation. Effective February
+  2021\, Organization data download filter option that filters the data wh
+ en you set up mobile offline are deprecated.\nhttps://learn.microsoft.com
+ /en-us/power-platform/important-changes-coming#organization-data-download
+ -filters-for-mobile-offline-are-deprecated
+URL:https://learn.microsoft.com/en-us/power-platform/important-changes-com
+ ing#organization-data-download-filters-for-mobile-offline-are-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Supply Chain Management: Scale unit capability for Supply Cha
+ in Management
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:supply-chain:scale-unit-capability-for-supply-chain-management@retirem
+ ent-radar
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20220701
+DTEND;VALUE=DATE:20220702
+SUMMARY:Supply Chain Management: Scale unit capability for Supply Chain Ma
+ nagement
+DESCRIPTION:Month only (shown on the 1st). Removal. The scale unit capabil
+ ity for Microsoft Dynamics 365 Supply Chain Management has been paused fo
+ r new customers since July 2022 and is now deprecated.\nhttps://learn.mic
+ rosoft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-
+ features-scm-updates#scale-unit-capability-for-supply-chain-management
+URL:https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started
+ /removed-deprecated-features-scm-updates#scale-unit-capability-for-supply
+ -chain-management
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
