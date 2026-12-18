@@ -5,6 +5,9 @@ const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
+// Changes whenever the shared files change, so browsers don't keep an old copy.
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
@@ -200,7 +203,7 @@ function buildPages() {
   for (const src of sources) {
     const dir = path.join(ROOT, src.slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), productPage(src, sources, items, data, today));
+    fs.writeFileSync(path.join(dir, "index.html"), bust(productPage(src, sources, items, data, today)));
   }
 
   // Home page: bake the next 12 months and last 90 days into the HTML so search engines see content without JavaScript.
@@ -211,12 +214,12 @@ function buildPages() {
   let home = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
   home = replaceBetween(home, "LIST", section("s_coming12", up, today, "") + section("s_last90", recent, today, ""));
   home = replaceBetween(home, "PRODS", productLinks(sources, items, ""));
-  fs.writeFileSync(path.join(ROOT, "index.html"), home);
+  fs.writeFileSync(path.join(ROOT, "index.html"), bust(home));
 
   const list = feedItems(items, today);
   fs.writeFileSync(path.join(ROOT, "feed.xml"), rssXml(list, data, today));
   fs.mkdirSync(path.join(ROOT, "rss"), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, "rss", "index.html"), rssPage(list, sources, items, today, data));
+  fs.writeFileSync(path.join(ROOT, "rss", "index.html"), bust(rssPage(list, sources, items, today, data)));
 
   const extra = require("./build-extras").buildExtras({ data, sources, items, today, helpers: module.exports });
   const urls = [{ loc: SITE, lastmod: data.updated }, { loc: SITE + "rss/", lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })), extra.urls);
@@ -227,4 +230,4 @@ function buildPages() {
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
+module.exports = { buildPages, bust, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };

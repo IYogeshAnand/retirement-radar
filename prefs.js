@@ -45,6 +45,7 @@
         if (/^\d{4}-\d{2}-\d{2}$/.test(vars[k])) vars[k] = fmtDate(vars[k], false);
         else if (!/_h$/.test(key)) vars[k] = esc(vars[k]);
       }
+      if (!((I[P.lang] && I[P.lang][key]) || (I.en && I.en[key]))) continue; // unknown key: keep the page's own text
       var out = t(key, vars);
       if (el.hasAttribute("data-attr")) el.setAttribute(el.getAttribute("data-attr"), out);
       else if (/_h$/.test(key)) el.innerHTML = out;
