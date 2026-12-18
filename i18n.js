@@ -340,3 +340,16 @@ window.RR_I18N = {
   };
   for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
 })(window.RR_I18N);
+
+// Footer.
+(function (I) {
+  var X = {
+    en: { f_tag: "Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.", f_follow: "Follow updates", f_project: "Project", f_issue: "Report a problem", f_dr: "Dr. CRM for Dynamics 365", f_by: "Made by", f_tm: "Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies." },
+    hi: { f_tag: "Microsoft Dynamics 365 और Power Platform की रिटायरमेंट तारीखें, एक टाइमलाइन पर। हर दिन जाँची जाती हैं।", f_follow: "अपडेट पाएँ", f_project: "प्रोजेक्ट", f_issue: "समस्या बताएँ", f_dr: "Dynamics 365 के लिए Dr. CRM", f_by: "बनाया", f_tm: "स्वतंत्र प्रोजेक्ट, Microsoft से संबद्ध या समर्थित नहीं। Microsoft, Dynamics 365 और Power Platform, Microsoft समूह की कंपनियों के ट्रेडमार्क हैं।" },
+    ro: { f_tag: "Datele de retragere Microsoft Dynamics 365 și Power Platform, pe o singură cronologie. Verificate zilnic.", f_follow: "Urmărește actualizările", f_project: "Proiect", f_issue: "Raportează o problemă", f_dr: "Dr. CRM pentru Dynamics 365", f_by: "Realizat de", f_tm: "Proiect independent, neafiliat și neaprobat de Microsoft. Microsoft, Dynamics 365 și Power Platform sunt mărci comerciale ale grupului de companii Microsoft." },
+    de: { f_tag: "Abkündigungstermine für Microsoft Dynamics 365 und Power Platform auf einer Zeitachse. Täglich geprüft.", f_follow: "Updates verfolgen", f_project: "Projekt", f_issue: "Problem melden", f_dr: "Dr. CRM für Dynamics 365", f_by: "Erstellt von", f_tm: "Unabhängiges Projekt, nicht mit Microsoft verbunden oder von Microsoft unterstützt. Microsoft, Dynamics 365 und Power Platform sind Marken der Microsoft-Unternehmensgruppe." },
+    fr: { f_tag: "Les dates de retrait de Microsoft Dynamics 365 et Power Platform, sur une seule frise. Vérifiées chaque jour.", f_follow: "Suivre les mises à jour", f_project: "Projet", f_issue: "Signaler un problème", f_dr: "Dr. CRM pour Dynamics 365", f_by: "Créé par", f_tm: "Projet indépendant, non affilié à Microsoft ni approuvé par Microsoft. Microsoft, Dynamics 365 et Power Platform sont des marques du groupe Microsoft." },
+    ru: { f_tag: "Даты вывода Microsoft Dynamics 365 и Power Platform на одной шкале. Проверяются ежедневно.", f_follow: "Следить за обновлениями", f_project: "Проект", f_issue: "Сообщить о проблеме", f_dr: "Dr. CRM для Dynamics 365", f_by: "Автор:", f_tm: "Независимый проект, не связан с Microsoft и не одобрен ею. Microsoft, Dynamics 365 и Power Platform — товарные знаки группы компаний Microsoft." }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);

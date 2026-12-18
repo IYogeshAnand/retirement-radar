@@ -57,10 +57,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <header><div class="wrap">
   <div class="brand"><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
 ${body}
-<footer><div class="wrap">
-  <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
-  <p><span data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</span> <span data-i18n="made_by">Made by the creator of</span> <a href="${H.DR}">Dr. CRM</a>. <a href="${REPO}" data-i18n="source">Source on GitHub</a>.</p>
-</div></footer>
+${H.footer(pre, H.status)}
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
 </body></html>
 `;
@@ -148,7 +145,8 @@ function embedPage(H, sources) {
   return shell(H, { pre: "../", title: "Free widget: upcoming Dynamics 365 and Power Platform retirements", desc: "Embed a free, self-updating list of upcoming Dynamics 365 and Power Platform retirements on your blog, intranet or SharePoint page.", url: H.SITE + "embed/", body });
 }
 
-function buildExtras({ data, sources, items, today, helpers: H }) {
+function buildExtras({ data, sources, items, today, helpers }) {
+  const H = { ...helpers, status: helpers.statusLine(data, items, sources) };
   const urls = [];
   const yearAgo = new Date(Date.parse(today) - 365 * 864e5).toISOString().slice(0, 10);
   const calList = p => items.filter(x => x.d && x.d >= yearAgo && (!p || x.p === p)).sort((a, b) => a.d.localeCompare(b.d));

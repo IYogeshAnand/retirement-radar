@@ -117,3 +117,13 @@ select{font:inherit;min-height:36px;border-radius:8px;border:1px solid var(--lin
   .it .meta a::after{content:" (" attr(href) ")";font-weight:400;word-break:break-all}
 }
 .acts{margin-top:10px}.acts .btn{min-height:36px;font-size:14px}
+
+/* Footer */
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-bottom:18px}
+.fbrand .brand{margin-bottom:8px}
+.fgrid h3{font:600 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--fg,inherit);opacity:.75;margin:4px 0 10px}
+.fgrid nav a{display:block;margin:0 0 8px;color:inherit;text-decoration:none}
+.fgrid nav a:hover{text-decoration:underline;color:var(--hot)}
+.fupd{font-size:13px}
+.fbase{border-top:1px solid var(--line);padding-top:16px;font-size:13px}
+@media (max-width:720px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}

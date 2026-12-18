@@ -41,8 +41,19 @@
 <section class="prods"><div class="wrap"><a class="promo" href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a></div></section>
 <script>(function(){var e=document.getElementById("cd"),d=e.getAttribute("data-d");if(!d)return;function f(){var t=new Date();t=Date.UTC(t.getFullYear(),t.getMonth(),t.getDate());var n=Math.round((Date.parse(d)-t)/864e5);e.textContent=" · "+(n>0?(n===1?RR.t("in_day"):RR.t("in_days",{n:n})):n===0?RR.t("today_w"):RR.t("days_ago",{n:-n}))}f();document.addEventListener("rr-prefs",f)})()</script>
 <footer><div class="wrap">
-  <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
-  <p><span data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</span> <span data-i18n="made_by">Made by the creator of</span> <a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec">Dr. CRM</a>. <a href="https://github.com/IYogeshAnand/retirement-radar" data-i18n="source">Source on GitHub</a>.</p>
+  <div class="fgrid">
+    <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
+      <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
+      <p class="fupd" data-i18n="upd" data-i18n-v='{&quot;a&quot;:&quot;18 Dec 2026&quot;,&quot;b&quot;:&quot;18 Dec 2026&quot;,&quot;n&quot;:456,&quot;s&quot;:20}'>Checked 18 Dec 2026. Last change found 18 Dec 2026. 456 items from 20 Microsoft Learn pages.</p></div>
+    <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
+      <a href="../../calendar/" data-i18n="cal">Calendar</a><a href="../../rss/" data-i18n="rss">RSS feed</a><a href="../../embed/" data-i18n="embed">Embed</a><a href="../../all.csv" download data-i18n="csv">Download CSV</a></nav>
+    <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
+      <a href="https://github.com/IYogeshAnand/retirement-radar/issues/new" data-i18n="f_issue">Report a problem</a><a href="https://github.com/IYogeshAnand/retirement-radar" data-i18n="source">Source on GitHub</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
+  </div>
+  <div class="fbase">
+    <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+    <p>© 2026 Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
+  </div>
 </div></footer>
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
 </body></html>

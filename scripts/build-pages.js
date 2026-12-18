@@ -7,6 +7,32 @@ const ROOT = path.join(__dirname, "..");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
+// The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
+const LINKEDIN = "https://www.linkedin.com/in/yogesh-a-07039071/";
+const REPO_URL = "https://github.com/IYogeshAnand/retirement-radar";
+function footer(pre, status, extra = "") {
+  return `<footer><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
+      <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
+      ${status}${extra}</div>
+    <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
+      <a href="${pre}calendar/" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-i18n="csv">Download CSV</a></nav>
+    <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
+      <a href="${REPO_URL}/issues/new" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-i18n="source">Source on GitHub</a><a href="${DR}" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${LINKEDIN}" rel="author"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
+  </div>
+  <div class="fbase">
+    <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+    <p>© ${new Date().getFullYear()} Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
+  </div>
+</div></footer>`;
+}
+const dShort = iso => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "-";
+function statusLine(data, items, sources) {
+  const v = { a: dShort(data.checked), b: dShort(data.updated), n: items.length, s: sources.length };
+  return `<p class="fupd" data-i18n="upd" data-i18n-v='${esc(JSON.stringify(v))}'>Checked ${v.a}. Last change found ${v.b}. ${v.n} items from ${v.s} Microsoft Learn pages.</p>`;
+}
+
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const MON = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
 const DAY = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -84,10 +110,7 @@ ${mine.length ? "" : `<div class="empty" data-i18n="p_none">No items found on th
 <p class="crumb"><a href="../" data-i18n="see_all">See all products on the timeline, filter and search</a></p>
 </div></main>
 <section class="prods"><div class="wrap">${productLinks(sources, items, "../")}</div></section>
-<footer><div class="wrap">
-  <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
-  <p><span data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</span> <span data-i18n="made_by">Made by the creator of</span> <a href="${DR}">Dr. CRM</a>. <a href="https://github.com/IYogeshAnand/retirement-radar" data-i18n="source">Source on GitHub</a>.</p>
-</div></footer>
+${footer("../", statusLine(data, items, sources))}
 </body></html>
 `;
 }
@@ -119,7 +142,7 @@ ${list.map(x => `<item><title>${xml(x.p + ": " + x.t)}</title><link>${xml(x.u)}<
 `;
 }
 
-function rssPage(list, sources, items, today) {
+function rssPage(list, sources, items, today, data) {
   const feed = SITE + "feed.xml";
   const added = list.filter(x => x.n), up = list.filter(x => !x.n);
   return `<!DOCTYPE html>
@@ -157,7 +180,7 @@ ${section("r_soon", up, today)}
 <p class="crumb"><a href="${feed}" data-i18n="r_raw">Open the raw feed (for feed readers)</a></p>
 </div></main>
 <section class="prods"><div class="wrap">${productLinks(sources, items, "../")}</div></section>
-<footer><div class="wrap"><p data-i18n="foot_ind">Independent project, not affiliated with Microsoft.</p></div></footer>
+${footer("../", statusLine(data, items, sources))}
 <script>document.getElementById("copy").onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById("feedurl").textContent.trim()).then(function(){b.textContent=RR.t("r_copied")})}</script>
 </body></html>
 `;
@@ -193,7 +216,7 @@ function buildPages() {
   const list = feedItems(items, today);
   fs.writeFileSync(path.join(ROOT, "feed.xml"), rssXml(list, data, today));
   fs.mkdirSync(path.join(ROOT, "rss"), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, "rss", "index.html"), rssPage(list, sources, items, today));
+  fs.writeFileSync(path.join(ROOT, "rss", "index.html"), rssPage(list, sources, items, today, data));
 
   const extra = require("./build-extras").buildExtras({ data, sources, items, today, helpers: module.exports });
   const urls = [{ loc: SITE, lastmod: data.updated }, { loc: SITE + "rss/", lastmod: data.updated }].concat(sources.map(s => ({ loc: SITE + s.slug + "/", lastmod: data.updated })), extra.urls);
@@ -204,4 +227,4 @@ function buildPages() {
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages, esc, fmt, card, section, productLinks, movedTag, SITE, DR };
+module.exports = { buildPages, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
