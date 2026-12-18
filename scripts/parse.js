@@ -9,7 +9,9 @@ const RE_DMY = new RegExp("(\\d{1,2})\\s+" + M + ",?\\s+(\\d{4})", "gi");
 const RE_MY = new RegExp(M + ",?\\s+(\\d{4})", "gi");
 const RE_WAVE = /(\d{4})\s+release\s+wave\s+([12])/i;
 const END_WORDS = /remov|retire|no longer|end of support|unavailable|won't be|will not be|stop|discontinu|turned off|blocked|delete|sunset|end of life|not available|can't/i;
-const SKIP_TITLE = /^(see also|next steps|related (content|information|articles)|feedback|in this article|additional resources)\b/i;
+const SKIP_TITLE = /^(see also|next steps|related (content|information|articles)|feedback|in this article|additional resources|summary of|other deprecation)/i;
+// Headings that belong to the item above them, not new items.
+const SUBHEAD = /^(what (action|do i|should i|you need)|impact|action required|what you need to do|recommended action|why is|how do i)/i;
 
 const pad = n => String(n).padStart(2, "0");
 const iso = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
@@ -111,7 +113,9 @@ function parsePage(doc, src) {
   let group = "", cur = null;
   const close = () => {
     if (!cur) return;
-    if (!SKIP_TITLE.test(cur.t)) {
+    // Pointer-only sections like "Canvas apps: See Important changes in canvas apps." are not items.
+    const pointer = cur.lines.length <= 1 && /^see\b/i.test(cur.lines[0] || "");
+    if (!SKIP_TITLE.test(cur.t) && !pointer && cur.lines.length) {
       const body = cur.lines.join("\n");
       const kd = keyDate(cur.t, body, group);
       items.push({
@@ -134,6 +138,7 @@ function parsePage(doc, src) {
     if (h) {
       const n = +h[1];
       if (n < level) { close(); group = clean(b.textContent); continue; }
+      if (n === level && cur && SUBHEAD.test(clean(b.textContent))) { cur.lines.push(clean(b.textContent)); continue; }
       if (n === level) { close(); cur = { t: clean(b.textContent), a: b.id || "", lines: [] }; continue; }
     }
     if (cur) {
