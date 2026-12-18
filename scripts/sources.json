@@ -1,0 +1,22 @@
+[
+  {"key": "power-platform", "product": "Power Platform", "family": "Power Platform", "url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming"},
+  {"key": "canvas-apps", "product": "Canvas apps", "family": "Power Platform", "url": "https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/important-changes-deprecations"},
+  {"key": "power-pages", "product": "Power Pages", "family": "Power Platform", "url": "https://learn.microsoft.com/en-us/power-pages/important-changes-deprecations"},
+  {"key": "sales", "product": "Sales", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales"},
+  {"key": "customer-service", "product": "Customer Service", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/deprecations-customer-service"},
+  {"key": "contact-center", "product": "Contact Center", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact-center"},
+  {"key": "field-service", "product": "Field Service", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/deprecations-field-service"},
+  {"key": "ci-data", "product": "Customer Insights - Data", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights"},
+  {"key": "ci-journeys", "product": "Customer Insights - Journeys", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/removed-deprecated-features"},
+  {"key": "project-operations", "product": "Project Operations", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/whats-new/removed-depreciated-features-project"},
+  {"key": "urs", "product": "Universal Resource Scheduling", "family": "Dynamics 365 CE", "url": "https://learn.microsoft.com/en-us/dynamics365/common-scheduler/deprecations"},
+  {"key": "finance", "product": "Finance", "family": "Dynamics 365 ERP", "url": "https://learn.microsoft.com/en-us/dynamics365/finance/get-started/removed-deprecated-features-finance"},
+  {"key": "supply-chain", "product": "Supply Chain Management", "family": "Dynamics 365 ERP", "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/get-started/removed-deprecated-features-scm-updates"},
+  {"key": "fno-platform", "product": "Finance & Operations platform", "family": "Dynamics 365 ERP", "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/get-started/removed-deprecated-features-platform-updates"},
+  {"key": "commerce", "product": "Commerce", "family": "Dynamics 365 ERP", "url": "https://learn.microsoft.com/en-us/dynamics365/commerce/get-started/removed-deprecated-features-commerce"},
+  {"key": "human-resources", "product": "Human Resources", "family": "Dynamics 365 ERP", "url": "https://learn.microsoft.com/en-us/dynamics365/human-resources/get-started/removed-deprecated-features-hr"},
+  {"key": "bc-app", "product": "Business Central - Base App", "family": "Business Central", "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1"},
+  {"key": "bc-platform", "product": "Business Central - Platform", "family": "Business Central", "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platform"},
+  {"key": "fsi-accelerator", "product": "Financial Services accelerator", "family": "Industry", "url": "https://learn.microsoft.com/en-us/dynamics365/industry/financial-services/accelerator-deprecation"},
+  {"key": "health-accelerator", "product": "Healthcare accelerator", "family": "Industry", "url": "https://learn.microsoft.com/en-us/dynamics365/industry/healthcare/accelerator-deprecation"}
+]

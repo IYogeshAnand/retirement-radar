@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retirement Radar - Dynamics 365 and Power Platform deprecations</title>
+<meta name="description" content="Every deprecation and retirement Microsoft announces for Dynamics 365 and Power Platform, on one timeline. Pick your products, see what is retiring next. Updated daily from Microsoft Learn.">
+<link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card:light-dark(#ffffff,#0b2f3d);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e;--soon:light-dark(#c4155a,#ff6fa5);--done:light-dark(#2f6f86,#6fb3c9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{padding:28px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font:700 15px "Space Grotesk",sans-serif}
+.brand a.rss{margin-left:auto;font:500 13px Inter,sans-serif;color:var(--mut)}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 5px color-mix(in srgb,var(--hot) 25%,transparent)}
+h1{font-size:clamp(32px,5.4vw,52px);margin:22px 0 10px;max-width:18ch}
+.lede{color:var(--mut);max-width:66ch;margin:0}
+
+.hero{padding:22px 0 8px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 10px}
+.chart svg{display:block;width:100%;height:230px}
+.chart .cap{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:6px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.k div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.k b{display:block;font:700 34px/1 "Space Grotesk",sans-serif}
+.k b.hot{color:var(--soon)}.k span{font-size:14px;color:var(--mut)}
+.promo{display:flex;align-items:center;gap:14px;margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px}
+.promo .dr{flex:none;width:40px;height:40px;border-radius:10px;background:#2a3550;color:#fff;display:grid;place-items:center;font:700 17px "Space Grotesk",sans-serif;border-bottom:3px solid #5ed4c4}
+.promo .go{flex:none;margin-left:auto;font-weight:600;color:var(--hot)}
+@media(max-width:600px){.promo{flex-wrap:wrap}.promo .go{margin-left:54px}}
+
+.ctl{position:sticky;top:0;z-index:2;background:var(--bg);padding:14px 0;border-bottom:1px solid var(--line)}
+@media(max-width:900px){.ctl{position:static}}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row+.row{margin-top:10px}
+input[type=search]{flex:1 1 260px;min-height:44px;font-size:16px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg .chip[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.pick{min-height:40px;padding:0 14px;border-radius:10px;border:1px dashed var(--line);background:transparent;cursor:pointer;font-size:14px;font-weight:600}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:20px;max-width:640px;width:calc(100% - 24px)}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog h2{font-size:24px;margin-bottom:6px}
+dialog fieldset{border:0;padding:0;margin:14px 0 0}
+dialog legend{font-weight:600;margin-bottom:4px}
+dialog label{display:flex;gap:8px;align-items:center;padding:4px 0;font-size:15px;cursor:pointer}
+dialog label input{width:18px;height:18px}
+dialog .cnt{color:var(--mut);font-size:13px}
+dialog .act{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.btn{min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.pri{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:600}
+
+main{padding:18px 0 40px}
+.m{font:700 14px "Space Grotesk",sans-serif;color:var(--mut);margin:22px 0 8px}
+.it{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 18px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.it .when{font-size:14px}.it .when b{display:block;font:700 18px "Space Grotesk",sans-serif}
+.it.f .when b{color:var(--soon)}.it.p .when b{color:var(--done)}
+.it h3{font-size:18px;line-height:1.25}
+.it p{margin:4px 0 0;color:var(--mut)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px;color:var(--mut)}
+.tag{border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink)}
+.tag.new{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:600}
+.meta a{color:var(--ink);font-weight:600}
+.cta{margin-top:10px;padding:8px 12px;border-radius:8px;background:color-mix(in srgb,var(--hot) 10%,transparent);font-size:14px}
+.cta a{font-weight:600;color:var(--soon)}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+.more{display:block;margin:14px auto 0}
+@media(max-width:600px){.it{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--mut)}
+footer p{margin:0 0 8px;max-width:84ch}
+footer details{margin:8px 0}
+footer ul{margin:6px 0;padding-left:18px}
+footer .bad{color:var(--soon)}
+</style></head><body>
+
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<a class="rss" href="feed.xml">RSS feed</a></div>
+  <h1 id="headline">What Microsoft is retiring in Dynamics 365 and Power Platform</h1>
+  <p class="lede">Every deprecation Microsoft lists on Learn, for every Dynamics 365 app and Power Platform, on one timeline. Pick the products you work with. Checked every day.</p>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="chart"><svg id="tl" role="img" aria-label="Timeline of deprecation dates around today"></svg>
+    <div class="cap"><span>Each mark is one change. Pink: still ahead. Blue: already in effect.</span><span id="range"></span></div></div>
+  <div class="k">
+    <div><b class="hot" id="kNext">-</b><span id="kNextL">coming up</span></div>
+    <div><b id="k90">-</b><span>took effect in the last 90 days</span></div>
+    <div><b id="kNew">-</b><span>newly announced in the last 14 days</span></div>
+    <div><b id="kAll">-</b><span id="kAllL">changes tracked</span></div>
+  </div>
+  <a class="promo" href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec"><span class="dr" aria-hidden="true">Dr</span><span><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go">Get it free</span></a>
+</div></section>
+
+<div class="ctl"><div class="wrap">
+  <div class="row"><input type="search" id="q" placeholder="Search, e.g. grid, connector, Copilot, Outlook" aria-label="Search changes">
+    <div class="row seg" id="views" role="group" aria-label="Show"></div></div>
+  <div class="row" id="fams" role="group" aria-label="Product families"></div>
+</div></div>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <h2 id="dlgT">Choose your products</h2>
+  <p class="cnt">Your choice is saved in this browser. Leave everything unticked to see all products.</p>
+  <div id="boxes"></div>
+  <div class="act"><button class="btn" id="none">Clear all</button><button class="btn pri" id="done">Show my products</button></div>
+</dialog>
+
+<main><div class="wrap"><div id="list"><div class="empty">Loading…</div></div></div></main>
+
+<footer><div class="wrap">
+  <p id="upd">Loading data…</p>
+  <details><summary>Pages we read</summary><ul id="srcs"></ul></details>
+  <p>Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+  <p>Made by the creator of <a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec">Dr. CRM</a>, a free browser toolkit for Dynamics 365. Independent project, not affiliated with Microsoft. <a href="https://github.com/IYogeshAnand/retirement-radar">Source on GitHub</a>.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const DAY=864e5;
+const MON=new Intl.DateTimeFormat("en-GB",{month:"long",year:"numeric"});
+const FMT=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const fmt=x=>x.m?MON.format(x.dt):FMT.format(x.dt);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const DR="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
+const CTA=[
+ [/connector|power automate|flow/i,"Find the flows that use it with Dr. CRM's <b>Search inside flows</b>"],
+ [/client api|xrm\.|jquery|web resource|javascript/i,"Check your scripts with Dr. CRM's <b>Web resources manager</b>"],
+ [/\bgrids?\b|\bcontrols?\b|\bforms?\b/i,"See which controls a form uses with Dr. CRM's <b>Inspect form</b>"]
+];
+const CE=new Set(["Power Platform","Dynamics 365 CE"]);
+const VIEWS=[["now","Around now"],["up","Upcoming"],["new","New"],["past","In effect"],["none","No date"],["all","All"]];
+let D=[],SRC=[],PRODS=[],FAMS=[];
+let st=Object.assign({v:"now",p:[],q:""},store.get("rr",{}));st.q="";
+const save=()=>store.set("rr",{v:st.v,p:st.p});
+
+function famOf(p){return (SRC.find(s=>s.product===p)||{}).family}
+function pick(){
+  const q=st.q.trim().toLowerCase();
+  return D.filter(x=>{
+    if(st.p.length&&!st.p.includes(x.p))return false;
+    if(q&&!(x.t+" "+x.s+" "+x.p+" "+(x.g||"")).toLowerCase().includes(q))return false;
+    const d=x.days;
+    if(st.v==="now")return d!=null&&d>=-365&&d<=730;
+    if(st.v==="up")return d!=null&&d>=0;
+    if(st.v==="new")return x.fresh;
+    if(st.v==="past")return d!=null&&d<0;
+    if(st.v==="none")return d==null;
+    return true;
+  }).sort((a,b)=>{
+    if(st.v==="new")return (b.n||"").localeCompare(a.n||"");
+    if(a.days==null||b.days==null)return (a.days==null)-(b.days==null);
+    return st.v==="up"?a.days-b.days:b.days-a.days;
+  });
+}
+function when(x){
+  if(x.days==null)return `<b>No date</b>given`;
+  if(x.days>0)return `<b>in ${x.days} day${x.days===1?"":"s"}</b>${fmt(x)}`;
+  if(x.days===0)return `<b>today</b>${fmt(x)}`;
+  const a=-x.days;const ago=a<60?a+" days ago":a<730?Math.round(a/30.4)+" months ago":Math.round(a/365)+" years ago";
+  return `<b>${ago}</b>${fmt(x)}`;
+}
+function cta(x){
+  if(!CE.has(x.f))return "";
+  if(/canvas/i.test(x.t))return "";
+  const hit=CTA.find(([re])=>re.test(x.t));
+  return hit?`<div class="cta">${hit[1]}. <a href="${DR}">Get Dr. CRM free</a></div>`:"";
+}
+let limit=150;
+function render(){
+  document.querySelectorAll("#views .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===st.v));
+  document.querySelectorAll("#fams .chip").forEach(b=>{
+    const ps=PRODS.filter(p=>famOf(p)===b.dataset.f);
+    b.setAttribute("aria-pressed",ps.length>0&&ps.every(p=>st.p.includes(p)));
+  });
+  $("pickBtn").textContent=st.p.length?`My products (${st.p.length})`:"Choose products…";
+  const L=pick();let last="",out="";
+  for(const x of L.slice(0,limit)){
+    const grp=st.v==="new"?"Newly listed":x.dt?MON.format(new Date(x.dt.getFullYear(),x.dt.getMonth(),1)):"No date given";
+    if(grp!==last){out+=`<h2 class="m">${esc(grp)}</h2>`;last=grp}
+    out+=`<article class="it ${x.days==null?"":x.days>=0?"f":"p"}"><div class="when">${when(x)}</div><div><h3>${esc(x.t)}</h3><p>${esc(x.s)}</p>
+    <div class="meta">${x.fresh?`<span class="tag new">New</span>`:""}<span class="tag">${esc(x.p)}</span><span>${esc(x.k)}${x.m?" · month only":""}</span><a href="${esc(x.u)}">Microsoft Learn</a></div>${cta(x)}</div></article>`;
+  }
+  if(L.length>limit)out+=`<button class="btn more" id="moreBtn">Show ${Math.min(150,L.length-limit)} more (${L.length-limit} left)</button>`;
+  $("list").innerHTML=out||`<div class="empty">Nothing matches. Try another product or view.</div>`;
+}
+function stats(){
+  const S=st.p.length?D.filter(x=>st.p.includes(x.p)):D;
+  const fut=S.filter(x=>x.days!=null&&x.days>=0).sort((a,b)=>a.days-b.days);
+  $("kNext").textContent=fut.length;
+  $("kNextL").textContent=fut.length?"coming up, next in "+fut[0].days+" day"+(fut[0].days===1?"":"s"):"coming up";
+  $("k90").textContent=S.filter(x=>x.days!=null&&x.days<0&&x.days>=-90).length;
+  $("kNew").textContent=S.filter(x=>x.fresh).length;
+  $("kAll").textContent=S.length;
+  $("kAllL").textContent=st.p.length?"changes in your products":"changes tracked";
+}
+
+const svg=$("tl");
+function draw(){
+  const W=svg.clientWidth||600,H=230,pad=18,axis=150;
+  const from=new Date(today.getFullYear()-1,today.getMonth(),1),to=new Date(today.getFullYear(),today.getMonth()+13,1);
+  const X=d=>pad+(d-from)/(to-from)*(W-2*pad);
+  $("range").textContent="Showing "+MON.format(from)+" to "+MON.format(new Date(to.getFullYear(),to.getMonth()-1,1));
+  const pts=D.filter(x=>x.dt&&x.dt>=from&&x.dt<to&&(!st.p.length||st.p.includes(x.p))).sort((a,b)=>a.dt-b.dt);
+  const stack={};let s="";
+  for(let m=new Date(from);m<=to;m=new Date(m.getFullYear(),m.getMonth()+1,1)){
+    const x=X(m);s+=`<line x1="${x}" x2="${x}" y1="${axis}" y2="${axis+6}" stroke="currentColor" opacity=".35"/>`;
+    if(m.getMonth()%3===0&&m<to)s+=`<text x="${x+3}" y="${axis+22}" font-size="12" fill="currentColor" opacity=".7">${m.toLocaleString("en-GB",{month:"short"})} ${m.getFullYear()}</text>`;
+  }
+  s+=`<line x1="${pad}" x2="${W-pad}" y1="${axis}" y2="${axis}" stroke="currentColor" opacity=".35"/>`;
+  for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>10)continue;const y=axis-6-stack[k]*13;
+    s+=`<circle cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${x.days>=0?"var(--hot)":"var(--done)"}"><title>${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
+  const tx=X(today);
+  s+=`<line x1="${tx}" x2="${tx}" y1="14" y2="${axis+8}" stroke="var(--hot)" stroke-width="2"/><text x="${tx+6}" y="26" font-size="13" font-weight="600" fill="var(--hot)">Today</text>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=s;
+}
+function all(){stats();render();draw()}
+
+function boxes(){
+  $("boxes").innerHTML=FAMS.map(f=>{
+    const ps=PRODS.filter(p=>famOf(p)===f);
+    return `<fieldset><legend>${esc(f)}</legend>`+ps.map(p=>`<label><input type="checkbox" value="${esc(p)}" ${st.p.includes(p)?"checked":""}>${esc(p)} <span class="cnt">${D.filter(x=>x.p===p).length}</span></label>`).join("")+`</fieldset>`;
+  }).join("");
+}
+
+document.addEventListener("click",e=>{
+  const v=e.target.closest("[data-v]"),f=e.target.closest("[data-f]");
+  if(v){st.v=v.dataset.v;limit=150;save();render()}
+  if(f){const ps=PRODS.filter(p=>famOf(p)===f.dataset.f);const on=ps.every(p=>st.p.includes(p));
+    st.p=on?st.p.filter(p=>!ps.includes(p)):[...new Set([...st.p,...ps])];limit=150;save();all()}
+  if(e.target.id==="pickBtn"){boxes();$("dlg").showModal()}
+  if(e.target.id==="none")$("boxes").querySelectorAll("input").forEach(i=>i.checked=false);
+  if(e.target.id==="done"){st.p=[...$("boxes").querySelectorAll("input:checked")].map(i=>i.value);save();$("dlg").close();limit=150;all()}
+  if(e.target.id==="moreBtn"){limit+=150;render()}
+});
+$("q").addEventListener("input",e=>{st.q=e.target.value;limit=150;render()});
+
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
+  SRC=data.sources;D=data.items;
+  FAMS=[...new Set(SRC.map(s=>s.family))];PRODS=SRC.map(s=>s.product);
+  st.p=st.p.filter(p=>PRODS.includes(p));
+  D.forEach(x=>{x.dt=x.d?pd(x.d):null;x.days=x.dt?Math.round((x.dt-today)/DAY):null;x.fresh=!!x.n&&(today-pd(x.n))/DAY<=14});
+  $("views").innerHTML=VIEWS.map(([k,l])=>`<button class="chip" data-v="${k}">${l}</button>`).join("");
+  $("fams").innerHTML=FAMS.map(f=>`<button class="chip" data-f="${esc(f)}">${esc(f)}</button>`).join("")+`<button class="pick" id="pickBtn">Choose products…</button>`;
+  const dt=s=>s?FMT.format(pd(s)):"-";
+  $("upd").textContent=`Checked ${dt(data.checked)}. Last change found ${dt(data.updated)}. ${D.length} items from ${SRC.length} Microsoft Learn pages.`;
+  $("srcs").innerHTML=SRC.map(s=>`<li${s.ok?"":` class="bad"`}><a href="${esc(s.url)}">${esc(s.product)}</a>: ${s.count} items${s.learnUpdated?`, page updated ${dt(s.learnUpdated)}`:""}${s.ok?"":" (could not read today, showing last good copy)"}</li>`).join("");
+  new ResizeObserver(draw).observe(svg);
+  all();
+}).catch(()=>{$("list").innerHTML=`<div class="empty">Could not load data.json.</div>`});
+}
+</script>
+</body></html>

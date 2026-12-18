@@ -1,0 +1,7 @@
+{
+  "name": "retirement-radar",
+  "private": true,
+  "description": "Daily list of Dynamics 365 and Power Platform deprecations from Microsoft Learn",
+  "scripts": { "update": "node scripts/update.js" },
+  "dependencies": { "jsdom": "^24.1.0" }
+}
