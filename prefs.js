@@ -1,0 +1,119 @@
+// Visitor display settings: theme, accent colour, text size, card transparency and language.
+// Saved in this browser only. Loaded in <head> (after i18n.js) so the page never flashes the wrong look.
+(function () {
+  var KEY = "rr-prefs";
+  var ACCENTS = [
+    ["#ff2e7e", "#fff", "Pink"], ["#3b82f6", "#fff", "Blue"], ["#14b8a6", "#06222e", "Teal"], ["#22c55e", "#06222e", "Green"],
+    ["#f59e0b", "#06222e", "Amber"], ["#f97316", "#fff", "Orange"], ["#8b5cf6", "#fff", "Purple"], ["#ef4444", "#fff", "Red"]
+  ];
+  var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
+  var OPACITY = [100, 85, 70, 55];
+  var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
+  var DEF = { theme: "dark", accent: 0, size: 2, op: 0, lang: "en" };
+  var I = window.RR_I18N || { en: {} };
+
+  function load() {
+    var p = {};
+    try { p = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+    try { var old = localStorage.getItem("rr-theme"); if (old && !p.theme) p.theme = old; } catch (e) {}
+    for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
+    if (!I[p.lang]) p.lang = "en";
+    return p;
+  }
+  var P = load();
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
+
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  function t(key, vars) {
+    var s = (I[P.lang] && I[P.lang][key]) || (I.en && I.en[key]) || key;
+    return s.replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] != null ? vars[k] : m; });
+  }
+  function locale() { return LOCALES[P.lang] || "en-GB"; }
+  function fmtDate(iso, monthOnly) {
+    var d = new Date(iso + "T00:00:00Z");
+    var o = monthOnly ? { month: "long", year: "numeric", timeZone: "UTC" } : { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" };
+    return new Intl.DateTimeFormat(locale(), o).format(d);
+  }
+
+  // Swap the site's own text on static parts of the page.
+  function translate(root) {
+    var els = (root || document).querySelectorAll("[data-i18n]");
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], key = el.getAttribute("data-i18n"), vars = null;
+      try { vars = JSON.parse(el.getAttribute("data-i18n-v") || "null"); } catch (e) {}
+      if (vars) for (var k in vars) {
+        if (/^\d{4}-\d{2}-\d{2}$/.test(vars[k])) vars[k] = fmtDate(vars[k], false);
+        else if (!/_h$/.test(key)) vars[k] = esc(vars[k]);
+      }
+      var out = t(key, vars);
+      if (el.hasAttribute("data-attr")) el.setAttribute(el.getAttribute("data-attr"), out);
+      else if (/_h$/.test(key)) el.innerHTML = out;
+      else el.textContent = out;
+    }
+    var ds = (root || document).querySelectorAll("[data-date]");
+    for (var j = 0; j < ds.length; j++) ds[j].textContent = fmtDate(ds[j].getAttribute("data-date"), ds[j].hasAttribute("data-m"));
+  }
+
+  function apply() {
+    var r = document.documentElement, a = ACCENTS[P.accent] || ACCENTS[0];
+    r.setAttribute("data-theme", P.theme);
+    r.setAttribute("lang", P.lang);
+    r.style.setProperty("--hot", a[0]);
+    r.style.setProperty("--on-hot", a[1]);
+    r.style.setProperty("--z", (SIZES[P.size] || SIZES[2])[1]);
+    r.style.setProperty("--op", (OPACITY[P.op] || 100) + "%");
+    if (document.body) {
+      translate();
+      var ts = document.querySelectorAll("[data-theme-toggle]");
+      for (var i = 0; i < ts.length; i++) ts[i].textContent = P.theme === "dark" ? t("light") : t("dark");
+      if (panel) fill();
+      document.dispatchEvent(new CustomEvent("rr-prefs"));
+    }
+  }
+
+  var panel = null;
+  function fill() {
+    var h = '<h2>' + esc(t("set_title")) + '</h2>' +
+      '<fieldset><legend>' + esc(t("theme")) + '</legend><div class="opts">' +
+      ["dark", "light"].map(function (x) { return '<button type="button" class="opt" data-set="theme" data-val="' + x + '" aria-pressed="' + (P.theme === x) + '">' + esc(t(x)) + '</button>'; }).join("") + '</div></fieldset>' +
+      '<fieldset><legend>' + esc(t("accent")) + '</legend><div class="opts">' +
+      ACCENTS.map(function (a, i) { return '<button type="button" class="sw" data-set="accent" data-val="' + i + '" aria-pressed="' + (P.accent === i) + '" aria-label="' + a[2] + '" title="' + a[2] + '" style="background:' + a[0] + '"></button>'; }).join("") + '</div></fieldset>' +
+      '<fieldset><legend>' + esc(t("size")) + '</legend><div class="opts">' +
+      SIZES.map(function (s, i) { return '<button type="button" class="opt" data-set="size" data-val="' + i + '" aria-pressed="' + (P.size === i) + '">' + s[0] + '</button>'; }).join("") + '</div></fieldset>' +
+      '<fieldset><legend>' + esc(t("cards")) + '</legend><div class="opts">' +
+      OPACITY.map(function (o, i) { return '<button type="button" class="opt" data-set="op" data-val="' + i + '" aria-pressed="' + (P.op === i) + '">' + (100 - o) + '%</button>'; }).join("") + '</div></fieldset>' +
+      '<fieldset><legend>' + esc(t("lang")) + '</legend><div class="opts">' +
+      Object.keys(I).map(function (l) { return '<button type="button" class="opt" data-set="lang" data-val="' + l + '" aria-pressed="' + (P.lang === l) + '" lang="' + l + '">' + esc(I[l]._name) + '</button>'; }).join("") + '</div>' +
+      '<p class="cnt">' + esc(t("lang_note")) + '</p></fieldset>' +
+      '<div class="act"><button type="button" class="btn" data-set="reset">' + esc(t("reset")) + '</button><button type="button" class="btn pri" data-set="close">' + esc(t("close")) + '</button></div>';
+    panel.innerHTML = h;
+  }
+  function open() {
+    if (!panel) {
+      panel = document.createElement("dialog");
+      panel.className = "setp";
+      panel.setAttribute("aria-label", t("set_title"));
+      document.body.appendChild(panel);
+      panel.addEventListener("click", function (e) { if (e.target === panel) panel.close(); });
+    }
+    fill();
+    panel.showModal();
+  }
+
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest ? e.target.closest("[data-settings],[data-set],[data-theme-toggle]") : null;
+    if (!el) return;
+    if (el.hasAttribute("data-settings")) return open();
+    if (el.hasAttribute("data-theme-toggle")) { P.theme = P.theme === "dark" ? "light" : "dark"; save(); return apply(); }
+    var k = el.getAttribute("data-set"), v = el.getAttribute("data-val");
+    if (k === "close") return panel.close();
+    if (k === "reset") P = JSON.parse(JSON.stringify(DEF));
+    else if (k === "theme" || k === "lang") P[k] = v;
+    else P[k] = +v;
+    save(); apply();
+  });
+
+  apply();
+  document.addEventListener("DOMContentLoaded", apply);
+  window.RR = { t: t, esc: esc, locale: locale, fmtDate: fmtDate, translate: translate, lang: function () { return P.lang; } };
+})();
