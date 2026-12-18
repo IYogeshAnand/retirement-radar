@@ -63,7 +63,7 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
@@ -129,7 +129,7 @@ function rssPage(list, sources, items, today) {
 <link rel="canonical" href="${SITE}rss/">
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="${feed}">
 <meta property="og:title" content="Retirement Radar RSS feed"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
 </head><body>

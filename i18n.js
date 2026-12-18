@@ -327,3 +327,16 @@ window.RR_I18N = {
   };
   for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
 })(window.RR_I18N);
+
+// Share buttons and the page-not-found page.
+(function (I) {
+  var X = {
+    en: { share_li: "Share on LinkedIn", copy_link: "Copy link", nf_h1: "Page not found", nf_lede: "This item may have been removed by Microsoft, or the link is wrong." },
+    hi: { share_li: "LinkedIn पर शेयर करें", copy_link: "लिंक कॉपी करें", nf_h1: "पेज नहीं मिला", nf_lede: "हो सकता है Microsoft ने यह आइटम हटा दिया हो, या लिंक गलत है।" },
+    ro: { share_li: "Distribuie pe LinkedIn", copy_link: "Copiază linkul", nf_h1: "Pagina nu a fost găsită", nf_lede: "Este posibil ca Microsoft să fi eliminat acest element sau linkul este greșit." },
+    de: { share_li: "Auf LinkedIn teilen", copy_link: "Link kopieren", nf_h1: "Seite nicht gefunden", nf_lede: "Microsoft hat diesen Eintrag eventuell entfernt, oder der Link ist falsch." },
+    fr: { share_li: "Partager sur LinkedIn", copy_link: "Copier le lien", nf_h1: "Page introuvable", nf_lede: "Microsoft a peut-être retiré cet élément, ou le lien est erroné." },
+    ru: { share_li: "Поделиться в LinkedIn", copy_link: "Копировать ссылку", nf_h1: "Страница не найдена", nf_lede: "Возможно, Microsoft удалила этот элемент, или ссылка неверна." }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);

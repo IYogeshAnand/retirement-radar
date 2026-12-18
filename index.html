@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06222e">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
@@ -39,7 +39,7 @@
   <div class="row"><input type="search" id="q" data-i18n="search" data-attr="placeholder" placeholder="Search, e.g. grid, connector, Copilot, Outlook" aria-label="Search changes">
     <div class="row seg" id="views" role="group" aria-label="Show"></div></div>
   <div class="row" id="fams" role="group" aria-label="Product families"></div>
-  <div class="row acts"><button class="btn" type="button" id="csvBtn" data-i18n="csv">Download CSV</button><a class="btn" href="calendar/" data-i18n="cal">Calendar</a><a class="btn" href="rss/" data-i18n="rss">RSS feed</a><a class="btn" href="embed/" data-i18n="embed">Embed</a></div>
+  <div class="row acts"><button class="btn" type="button" id="csvBtn" data-i18n="csv">Download CSV</button><a class="btn" href="calendar/" data-i18n="cal">Calendar</a><a class="btn" href="rss/" data-i18n="rss">RSS feed</a><a class="btn" href="embed/" data-i18n="embed">Embed</a><a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-i18n="share_li">Share on LinkedIn</a></div>
 </div></div>
 
 <dialog id="dlg" aria-labelledby="dlgT">
@@ -210,7 +210,7 @@ function draw(){
   const stack={};let s="";const ms=new Intl.DateTimeFormat(RR.locale(),{month:"short",year:"numeric"});
   for(let m=new Date(from);m<=to;m=new Date(m.getFullYear(),m.getMonth()+1,1)){
     const x=X(m);s+=`<line x1="${x}" x2="${x}" y1="${axis}" y2="${axis+6}" stroke="currentColor" opacity=".35"/>`;
-    if(m.getMonth()%3===0&&m<to)s+=`<text x="${x+3}" y="${axis+22}" font-size="12" fill="currentColor" opacity=".7">${esc(ms.format(m))}</text>`;
+    if(m.getMonth()%(W<520?6:3)===0&&m<to)s+=`<text x="${x+3}" y="${axis+22}" font-size="12" fill="currentColor" opacity=".7">${esc(ms.format(m))}</text>`;
   }
   s+=`<line x1="${pad}" x2="${W-pad}" y1="${axis}" y2="${axis}" stroke="currentColor" opacity=".35"/>`;
   for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>10)continue;const y=axis-6-stack[k]*13;

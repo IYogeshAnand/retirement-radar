@@ -49,7 +49,7 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
 <meta property="og:title" content="${H.esc(title)}"><meta property="og:description" content="${H.esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${pre}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}prefs.js"></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
@@ -92,6 +92,10 @@ function itemPage(H, x, src, related, today) {
     <a class="btn pri" href="${H.esc(x.u)}" data-i18n="it_read">Read on Microsoft Learn</a>
     ${x.d ? `<a class="btn" href="event.ics" data-i18n="it_add">Add to calendar</a>` : ""}
     <a class="btn" href="${H.esc(reportUrl(x))}" data-i18n="report">Report a wrong date</a>
+  </div>
+  <div class="row pact">
+    <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}" target="_blank" rel="noopener" data-i18n="share_li">Share on LinkedIn</a>
+    <button class="btn" type="button" data-copy="${H.esc(url)}" data-i18n="copy_link">Copy link</button>
   </div>
   ${hist ? `<h2 class="m" data-i18n="it_hist">Date history</h2><ul>${hist}</ul>` : ""}
   <p class="cnt">${x.n ? `<span data-i18n="it_seen" data-i18n-v='{"d":"${x.n}"}'>Listed here since ${H.esc(x.n)}</span>` : `<span data-i18n="it_launch">Listed since the site started</span>`}</p>
@@ -172,6 +176,13 @@ function buildExtras({ data, sources, items, today, helpers: H }) {
     n++;
   }
 
+  // Page for broken links: links are absolute because it is shown at any address.
+  write("404.html", shell(H, { pre: H.SITE, title: "Page not found - Retirement Radar", desc: "This page doesn't exist. See every Dynamics 365 and Power Platform retirement date on Retirement Radar.", url: H.SITE + "404.html",
+    body: `  <h1 data-i18n="nf_h1">Page not found</h1>
+  <p class="lede" data-i18n="nf_lede">This item may have been removed by Microsoft, or the link is wrong.</p>
+  <p><a class="btn pri" href="${H.SITE}" data-i18n="back">Back to the timeline</a></p>
+</div></header>` }).replace("<head>", '<head><meta name="robots" content="noindex">'));
+  write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${H.SITE}sitemap.xml\n`);
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
   urls.push({ loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
