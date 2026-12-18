@@ -105,6 +105,41 @@ ${related.length ? `<h2 class="m" data-i18n="it_more" data-i18n-v='${H.esc(JSON.
   return shell(H, { pre: "../../", title, desc, url, ld, body });
 }
 
+
+// ---------- this week ----------
+// What changed in the last 7 days: new items, moved dates, dates that just passed; plus the next 30 days.
+function weekPage(H, items, today) {
+  const ago = n => new Date(Date.parse(today) - n * 864e5).toISOString().slice(0, 10);
+  const ahead = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
+  const from = ago(7);
+  const byDate = (a, b) => (a.d || "9").localeCompare(b.d || "9");
+  const added = items.filter(x => x.n && x.n > from).sort(byDate);
+  const moved = items.filter(x => (x.h || []).some(h => h.on > from)).sort(byDate);
+  const passed = items.filter(x => x.d && x.d > from && x.d <= today).sort(byDate);
+  const soon = items.filter(x => x.d && x.d > today && x.d <= ahead(30)).sort(byDate);
+  const quiet = !added.length && !moved.length && !passed.length;
+  const fmtD = iso => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  const v = H.esc(JSON.stringify({ a: fmtD(ago(6)), b: fmtD(today) }));
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="wk_h1">What changed this week</h1>
+  <p class="lede"><span data-i18n="wk_range" data-i18n-v='${v}'>${fmtD(ago(6))} to ${fmtD(today)}</span>. <span data-i18n="wk_lede">New Microsoft announcements, dates that moved and changes that took effect in Dynamics 365 and Power Platform.</span></p>
+  <div class="k wk">
+    <div><b class="hot">${added.length}</b><span data-i18n="wk_new">Newly announced</span></div>
+    <div><b>${moved.length}</b><span data-i18n="wk_moved">Dates Microsoft moved</span></div>
+    <div><b>${passed.length}</b><span data-i18n="wk_now">Took effect this week</span></div>
+    <div><b>${soon.length}</b><span data-i18n="wk_next30">Retiring in the next 30 days</span></div>
+  </div>
+  <div class="row pact"><a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(H.SITE + "this-week/")}" target="_blank" rel="noopener" data-i18n="share_li">Share on LinkedIn</a><a class="btn" href="../rss/" data-i18n="wk_follow">Get these in a feed reader</a></div>
+</div></header>
+<main><div class="wrap">
+${quiet ? `<div class="empty" data-i18n="wk_quiet">No new announcements or moved dates this week.</div>` : ""}
+${H.section("wk_new", added, today, "../")}
+${H.section("wk_moved", moved, today, "../")}
+${H.section("wk_now", passed, today, "../")}
+${H.section("wk_next30", soon, today, "../")}
+</div></main>`;
+  return shell(H, { pre: "../", title: "What changed this week in Dynamics 365 and Power Platform deprecations", desc: `Weekly summary of Microsoft Dynamics 365 and Power Platform deprecations: ${added.length} new, ${moved.length} dates moved, ${soon.length} retiring in the next 30 days.`, url: H.SITE + "this-week/", body });
+}
 // ---------- calendar page ----------
 function calendarPage(H, sources, items) {
   const http = f => H.SITE + f;
@@ -181,9 +216,10 @@ function buildExtras({ data, sources, items, today, helpers }) {
   <p><a class="btn pri" href="${H.SITE}" data-i18n="back">Back to the timeline</a></p>
 </div></header>` }).replace("<head>", '<head><meta name="robots" content="noindex">'));
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${H.SITE}sitemap.xml\n`);
+  write("this-week/index.html", weekPage(H, items, today));
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
-  urls.push({ loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
   return { urls, items: n };
 }
 

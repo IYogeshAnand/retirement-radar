@@ -353,3 +353,16 @@ window.RR_I18N = {
   };
   for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
 })(window.RR_I18N);
+
+// This week page.
+(function (I) {
+  var X = {
+    en: { wk_h1: "What changed this week", wk_range: "{a} to {b}", wk_lede: "New Microsoft announcements, dates that moved and changes that took effect in Dynamics 365 and Power Platform.", wk_new: "Newly announced", wk_moved: "Dates Microsoft moved", wk_now: "Took effect this week", wk_next30: "Retiring in the next 30 days", wk_follow: "Get these in a feed reader", wk_quiet: "No new announcements or moved dates this week.", wk_btn: "This week" },
+    hi: { wk_h1: "इस हफ़्ते क्या बदला", wk_range: "{a} से {b}", wk_lede: "Dynamics 365 और Power Platform में Microsoft की नई घोषणाएँ, बदली तारीखें और लागू हुए बदलाव।", wk_new: "नई घोषणाएँ", wk_moved: "Microsoft ने तारीख बदली", wk_now: "इस हफ़्ते लागू हुए", wk_next30: "अगले 30 दिनों में रिटायर", wk_follow: "फ़ीड रीडर में पाएँ", wk_quiet: "इस हफ़्ते कोई नई घोषणा या बदली तारीख नहीं।", wk_btn: "इस हफ़्ते" },
+    ro: { wk_h1: "Ce s-a schimbat săptămâna aceasta", wk_range: "{a} – {b}", wk_lede: "Anunțuri noi Microsoft, date mutate și schimbări intrate în vigoare în Dynamics 365 și Power Platform.", wk_new: "Anunțate recent", wk_moved: "Date mutate de Microsoft", wk_now: "Intrate în vigoare săptămâna aceasta", wk_next30: "Se retrag în următoarele 30 de zile", wk_follow: "Primește-le într-un cititor de fluxuri", wk_quiet: "Niciun anunț nou sau dată mutată săptămâna aceasta.", wk_btn: "Săptămâna aceasta" },
+    de: { wk_h1: "Was sich diese Woche geändert hat", wk_range: "{a} bis {b}", wk_lede: "Neue Microsoft-Ankündigungen, verschobene Termine und wirksam gewordene Änderungen in Dynamics 365 und Power Platform.", wk_new: "Neu angekündigt", wk_moved: "Von Microsoft verschobene Termine", wk_now: "Diese Woche wirksam", wk_next30: "Abkündigung in den nächsten 30 Tagen", wk_follow: "Im Feedreader verfolgen", wk_quiet: "Diese Woche keine neuen Ankündigungen oder verschobenen Termine.", wk_btn: "Diese Woche" },
+    fr: { wk_h1: "Ce qui a changé cette semaine", wk_range: "Du {a} au {b}", wk_lede: "Nouvelles annonces Microsoft, dates déplacées et changements entrés en vigueur dans Dynamics 365 et Power Platform.", wk_new: "Nouvellement annoncés", wk_moved: "Dates déplacées par Microsoft", wk_now: "Entrés en vigueur cette semaine", wk_next30: "Retirés dans les 30 prochains jours", wk_follow: "Suivre dans un lecteur de flux", wk_quiet: "Aucune nouvelle annonce ni date déplacée cette semaine.", wk_btn: "Cette semaine" },
+    ru: { wk_h1: "Что изменилось на этой неделе", wk_range: "{a} — {b}", wk_lede: "Новые объявления Microsoft, перенесённые даты и вступившие в силу изменения в Dynamics 365 и Power Platform.", wk_new: "Новые объявления", wk_moved: "Даты, перенесённые Microsoft", wk_now: "Вступили в силу на этой неделе", wk_next30: "Выводятся в ближайшие 30 дней", wk_follow: "Получать в RSS-ридере", wk_quiet: "На этой неделе нет новых объявлений или перенесённых дат.", wk_btn: "Эта неделя" }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);

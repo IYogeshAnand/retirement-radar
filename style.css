@@ -127,3 +127,4 @@ select{font:inherit;min-height:36px;border-radius:8px;border:1px solid var(--lin
 .fupd{font-size:13px}
 .fbase{border-top:1px solid var(--line);padding-top:16px;font-size:13px}
 @media (max-width:720px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+.k.wk{margin:18px 0 8px}

@@ -17,7 +17,7 @@ function footer(pre, status, extra = "") {
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       ${status}${extra}</div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="${pre}calendar/" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-i18n="csv">Download CSV</a></nav>
+      <a href="${pre}this-week/" data-i18n="wk_h1">What changed this week</a><a href="${pre}calendar/" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-i18n="csv">Download CSV</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="${REPO_URL}/issues/new" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-i18n="source">Source on GitHub</a><a href="${DR}" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${LINKEDIN}" rel="author"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
@@ -52,7 +52,7 @@ function card(x, today, pre = "../") {
     `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span><span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
 }
 
-const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months" };
+const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months", wk_new: "Newly announced", wk_moved: "Dates Microsoft moved", wk_now: "Took effect this week", wk_next30: "Retiring in the next 30 days" };
 function section(key, list, today, pre = "../") {
   if (!list.length) return "";
   return `<h2 class="m"><span data-i18n="${key}">${EN[key]}</span> (${list.length})</h2>` + list.map(x => card(x, today, pre)).join("\n");
@@ -227,4 +227,4 @@ function buildPages() {
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
+module.exports = { buildPages, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
