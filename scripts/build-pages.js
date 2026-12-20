@@ -13,8 +13,8 @@ const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-
   if (fixed !== css) fs.writeFileSync(path.join(ROOT, "style.css"), fixed);
 }
 // Changes whenever the shared files change, so browsers don't keep an old copy.
-const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js", "countries.js", "globe.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
-const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js|countries\.js|globe\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js", "countries.js", "globe.js", "dashboard.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js|countries\.js|globe\.js|dashboard\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
@@ -27,7 +27,7 @@ function footer(pre, status, extra = "") {
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       ${status}${extra}</div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="${pre}this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="${pre}compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-ic="code" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
+      <a href="${pre}this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="${pre}dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a href="${pre}compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-ic="code" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="${REPO_URL}/issues/new" data-ic="bug" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-ic="git-branch" data-i18n="source">Source on GitHub</a><a href="${DR}" data-ic="puzzle" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-ic="scale" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-ic="user"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
@@ -136,7 +136,7 @@ function productPage(src, sources, items, data, today) {
   <p class="crumb"><a href="../" data-i18n="all_products">All products</a> / ${esc(src.family)}</p>
   <h1 data-i18n="p_h1" data-i18n-v='${esc(JSON.stringify({ p: src.full }))}'>${esc(src.full)} deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='${esc(JSON.stringify({ p: esc(src.full), u: up.length, x: past.length, learn: `<a href="${esc(src.url)}">Microsoft Learn</a>`, d: data.updated }))}'>Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
-  <div class="row pact noprint"><button class="btn" type="button" onclick="window.print()" data-i18n="print">Print / Save as PDF</button><a class="btn" href="items.csv" download data-i18n="csv">Download CSV</a><a class="btn" href="../calendar/" data-i18n="cal">Calendar</a></div>
+  <div class="row pact noprint"><button class="btn" type="button" onclick="window.print()" data-i18n="print">Print / Save as PDF</button><a class="btn cta-dl" href="items.csv" download data-ic="download" data-i18n="csv">Download CSV</a><a class="btn" href="../calendar/" data-i18n="cal">Calendar</a></div>
   ${RANGE_UI}
   <a class="promo" href="${DR}"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
 </div></header>

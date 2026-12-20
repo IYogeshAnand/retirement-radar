@@ -229,6 +229,32 @@ function comparePage(H, sources) {
 </script>`;
   return shell(H, { pre: "../", title: "Compare Dynamics 365 and Power Platform retirements", desc: "Compare the deprecations and retirement dates of two Microsoft Dynamics 365 or Power Platform products side by side.", url: H.SITE + "compare/", body });
 }
+
+// ---------- dashboard ----------
+// Live charts; all drawing is in dashboard.js (reads data.json in the browser).
+function dashboardPage(H) {
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="db_h1">Dashboard</h1>
+  <p class="lede"><span class="live-dot" aria-hidden="true"></span><span id="dbLive" data-i18n="loading">Loading…</span></p>
+  <div class="dbf noprint">
+    <label class="dt" data-ic="layout-dashboard"><span data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
+    ${H.RANGE_UI.replace('<div class="row range noprint">', '<div class="row range">')}
+    <div class="row"><span class="lbl" data-i18n="db_quick">Quick range</span><button class="btn sm" type="button" data-preset="n6" data-i18n="db_n6">Next 6 months</button><button class="btn sm" type="button" data-preset="n12" data-i18n="db_n12">Next 12 months</button><button class="btn sm" type="button" data-preset="l12" data-i18n="db_l12">Last 12 months</button><button class="btn sm" type="button" data-preset="all" data-i18n="db_all">All dates</button></div>
+  </div>
+</div></header>
+<main><div class="wrap">
+  <div class="resbar"><span></span><button class="btn cta-dl" type="button" id="dbCsv" data-ic="download"><span id="dbCsvLbl">Download as CSV</span></button></div>
+  <div class="k dbtiles" id="dbTiles"></div>
+  <div class="dgrid">
+    <section class="dcard wide"><h2 data-i18n="db_months">Changes per month</h2><div id="dbMonths"></div></section>
+    <section class="dcard"><h2 data-i18n="db_products">By product</h2><div id="dbProducts"></div></section>
+    <section class="dcard"><h2 data-i18n="db_kinds">By type</h2><div id="dbKinds"></div><h2 class="sp" data-i18n="db_regions">Country-specific changes</h2><div id="dbRegions"></div></section>
+    <section class="dcard wide"><h2 data-i18n="db_next">Next up</h2><div id="dbNext"></div></section>
+  </div>
+</div></main>
+<script src="../dashboard.js"></script>`;
+  return shell(H, { pre: "../", title: "Dashboard: Dynamics 365 and Power Platform retirements in charts", desc: "Live charts of Microsoft Dynamics 365 and Power Platform deprecations: per month, by product, by type and by country, filtered your way.", url: H.SITE + "dashboard/", body });
+}
 // ---------- calendar page ----------
 function calendarPage(H, sources, items) {
   const http = f => H.SITE + f;
@@ -308,9 +334,10 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("this-week/index.html", weekPage(H, items, today));
   write("legal/index.html", legalPage(H));
   write("compare/index.html", comparePage(H, sources));
+  write("dashboard/index.html", dashboardPage(H));
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
-  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
   return { urls, items: n };
 }
 

@@ -1,4 +1,4 @@
-@import url(icons.css?v=190f4076);
+@import url(icons.css?v=fc65c158);
 :root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card-solid:light-dark(#ffffff,#0b2f3d);--card:color-mix(in srgb,var(--card-solid) var(--op,100%),transparent);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e;--on-hot:#fff;--soon:light-dark(color-mix(in srgb,var(--hot) 75%,#000),color-mix(in srgb,var(--hot) 70%,#fff));--done:light-dark(#2f6f86,#6fb3c9)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -257,3 +257,41 @@ body{position:relative;isolation:isolate}
 /* Icons that fail to load stay invisible instead of showing a square */
 .tag.cc::before{opacity:.7}
 .dt select{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+/* ---- Dashboard ---- */
+.dbf{margin-top:16px;display:grid;gap:10px}.dbf>.dt{justify-self:start}
+.dbtiles{grid-template-columns:repeat(6,1fr)}
+@media (max-width:1000px){.dbtiles{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.dbtiles{grid-template-columns:repeat(2,1fr)}}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 30px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);min-width:0}
+.dcard.wide{grid-column:1/-1}
+@media (max-width:860px){.dgrid{grid-template-columns:1fr}}
+.dcard h2{font-size:17px;margin:0 0 12px}.dcard h2.sp{margin-top:22px}
+.dcard svg{display:block;max-width:100%;overflow:visible}
+.dcard .grid{stroke:var(--line);stroke-width:1}.dcard .base{stroke:var(--mut);stroke-width:1;opacity:.6}
+.dcard .ax{font:12px Inter,sans-serif;fill:var(--mut)}.dcard .lbl{font:600 12px Inter,sans-serif;fill:var(--ink)}
+.dcard .bar{transition:opacity .15s}.dcard svg rect[fill=transparent]:hover~*{}
+.dcard svg rect[tabindex]:focus{outline:none}
+.dlegend{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:13px;color:var(--mut)}.dlegend span{display:inline-flex;align-items:center;gap:6px}.dlegend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.dseg{display:flex;gap:2px;height:28px}.dseg>div{border-radius:4px;display:flex;align-items:center;padding:0 8px;font:600 12px Inter,sans-serif;min-width:2px;cursor:default}
+.dtable{margin-top:10px;font-size:13px}.dtable summary{cursor:pointer;color:var(--mut)}.dtable table{border-collapse:collapse;margin-top:8px;width:100%}.dtable th,.dtable td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--line)}
+.dnext{margin:0;padding-left:22px}.dnext li{margin:0 0 10px}.dnext .d{display:block;font-size:12px;font-weight:600;color:var(--soon)}.dnext .p{margin-left:8px;font-size:12px;color:var(--mut)}
+.dtip{position:fixed;z-index:60;pointer-events:none;background:var(--card-solid);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:280px}
+.dtip .v{font-weight:700;font-size:15px}.dtip .r{display:flex;align-items:center;gap:6px;color:var(--mut)}.dtip .k{width:12px;height:2px;border-radius:2px;display:inline-block}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2fbf71;margin-right:8px;box-shadow:0 0 0 0 rgba(47,191,113,.6);animation:rr-live 2s infinite}
+@keyframes rr-live{70%{box-shadow:0 0 0 8px rgba(47,191,113,0)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0)}}
+@media (prefers-reduced-motion:reduce){.live-dot{animation:none}}
+body.db-loading .dcard,body.db-loading .dbtiles{opacity:.55;transition:opacity .2s}
+
+/* Download button: filled, with a glitter sweep every few seconds so it's easy to spot */
+.btn.cta-dl{position:relative;overflow:hidden;background:var(--hot-bg)!important;border-color:var(--hot-bg)!important;color:var(--on-hot);font-weight:600;min-height:42px;padding:0 18px;box-shadow:0 6px 18px color-mix(in srgb,var(--hot) 30%,transparent)}
+.btn.cta-dl:disabled{opacity:.5;cursor:not-allowed}
+.btn.cta-dl::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){
+  .btn.cta-dl::after{animation:rr-shine 3.2s ease-in-out infinite}
+  .btn.cta-dl::before{animation:rr-drop 1.6s ease-in-out infinite}
+  .btn.cta-dl:hover{transform:translateY(-2px) scale(1.03)}
+}
+@keyframes rr-shine{0%,55%{left:-60%}85%,100%{left:130%}}
+@keyframes rr-drop{0%,60%,100%{transform:translateY(0)}75%{transform:translateY(3px)}}
