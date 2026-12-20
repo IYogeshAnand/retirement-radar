@@ -55,7 +55,7 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><a class="home-btn" href="${pre}" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="${pre}" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
 ${body}
 ${H.footer(pre, H.status)}
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>

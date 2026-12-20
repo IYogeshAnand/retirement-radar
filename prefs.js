@@ -159,7 +159,7 @@
       var a = document.createElement("a"); a.className = "rss to-foot"; a.href = "#" + foot.id; a.setAttribute("data-ic", "bell"); a.setAttribute("data-i18n", "follow");
       a.textContent = t("follow"); a.addEventListener("click", function (e) { e.preventDefault(); foot.scrollIntoView({ behavior: smooth }); foot.setAttribute("tabindex", "-1"); foot.focus({ preventScroll: true }); });
       // Order: Dashboard, This week, Share & subscribe / RSS, Follow & contact, theme, Settings.
-      tools.insertBefore(a, tools.querySelector("[data-theme-toggle]") || null);
+      tools.insertBefore(a, tools.querySelector("[data-settings]") || null);
       if (!tools.querySelector(".dash") && !/\/dashboard\/?$/.test(location.pathname)) {
         var home = document.querySelector(".home-btn"), d = document.createElement("a");
         d.className = "rss hb dash"; d.href = (home ? home.getAttribute("href") : "") + "dashboard/";

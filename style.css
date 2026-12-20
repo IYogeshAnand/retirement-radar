@@ -347,3 +347,12 @@ footer:focus{outline:none}
 .bgfx .globe-pin::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--hot);animation:rr-pin 1.6s ease-out infinite}
 @keyframes rr-pin{to{transform:scale(2.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){.bgfx .globe-pin::after{animation:none}}
+/* PDF / print: white page, no globe, grid, glows, glitter or floating buttons, whatever theme is chosen */
+@media print{
+  :root,:root[data-theme],:root[data-tint]{color-scheme:light!important;--bg:#fff;--ink:#000;--mut:#333;--card-solid:#fff;--card:#fff;--line:#bbb}
+  html,body{background:#fff!important;color:#000!important}
+  .bgfx,.to-top,.home-btn,.brand .tools,.spark,.globe-pin,.resbar,.range,.dbf,.alert{display:none!important}
+  *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important}
+  .it,.dcard,.k>div,.chart{background:#fff!important}
+}
+@media print{.dcard,.k>div{break-inside:avoid}}
