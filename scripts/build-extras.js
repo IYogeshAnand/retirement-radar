@@ -166,6 +166,7 @@ function legalPage(H) {
 <li>No accounts, no sign-up, no advertising and no tracking cookies.</li>
 <li>Your settings (theme, colour, text size, language, region and chosen products) are saved only in your own browser's local storage (no cookies are needed). They never leave your device; clear your browser data to remove them.</li>
 <li>Fonts and icons are served from this site, so your browser makes no requests to font or icon providers.</li>
+<li>Visits are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, an open-source counter that uses no cookies and stores no personal data. It records only the page, the referring site, browser and screen size, and a rough country; IP addresses are not stored. Ad blockers may block it, and that is fine.</li>
 <li>The site is hosted on GitHub Pages. GitHub may log technical data such as IP addresses to run and secure the service; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
 <li>Links to Microsoft Learn, LinkedIn, GitHub and the Chrome Web Store take you to those sites, which have their own privacy policies.</li>
 </ol>

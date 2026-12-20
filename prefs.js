@@ -211,3 +211,11 @@
     countryName: function (cc) { try { return new Intl.DisplayNames([locale()], { type: "region" }).of(cc); } catch (e) { return cc; } },
     t: t, esc: esc, locale: locale, fmtDate: fmtDate, fmtTime: fmtTime, translate: translate, lang: function () { return P.lang; } };
 })();
+// Visitor counter (GoatCounter: no cookies, no personal data). Skipped on local copies.
+(function () {
+  if (!/(^|\.)retirementradar\.dev$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true; s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://retirementradar.goatcounter.com/count");
+  document.head.appendChild(s);
+})();
