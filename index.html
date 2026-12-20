@@ -15,7 +15,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=7c05b66a"><script src="i18n.js?v=7c05b66a"></script><script src="range.js?v=7c05b66a"></script><script src="countries.js?v=7c05b66a"></script><script src="prefs.js?v=7c05b66a"></script><script src="globe.js?v=7c05b66a" defer></script></head><body>
+<link rel="stylesheet" href="style.css?v=2c161096"><script src="i18n.js?v=2c161096"></script><script src="range.js?v=2c161096"></script><script src="countries.js?v=2c161096"></script><script src="prefs.js?v=2c161096"></script><script src="globe.js?v=2c161096" defer></script></head><body>
 
 <header><div class="wrap">
   <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss hb dash" href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a class="rss hb" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
@@ -24,12 +24,11 @@
 </div></header>
 
 <div class="ctl"><div class="wrap">
-  <div class="row"><span class="search" data-ic="search"><input type="search" id="q" data-i18n="search" data-attr="placeholder" placeholder="Search, e.g. grid, connector, Copilot, Outlook" aria-label="Search changes"></span>
-    <span class="lbl" data-i18n="lbl_show">Show</span><div class="row seg" id="views" role="group" aria-label="Show"></div></div>
-
-
-  <div class="row"><span class="lbl" data-i18n="lbl_products">Products</span><div class="row" id="fams" role="group" aria-label="Product families"></div></div>
-  <div class="row range"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
+  <div class="row bar1"><span class="search" data-ic="search"><input type="search" id="q" data-i18n="search" data-attr="placeholder" placeholder="Search, e.g. grid, connector, Copilot, Outlook" aria-label="Search changes"></span>
+    <label class="dt pick-dd" data-ic="radar"><span class="sr" data-i18n="lbl_show">Show</span><select id="vSel" aria-label="Show"></select></label>
+    <label class="dt pick-dd" data-ic="layout-dashboard"><span class="sr" data-i18n="lbl_products">Products</span><select id="pSel" aria-label="Products"></select></label>
+    <button class="chip ai" id="aiBtn" type="button" data-ic="sparkles" aria-pressed="false">Copilot &amp; AI</button></div>
+  <div class="row range"><label class="dt" data-ic="calendar"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
 </div></div>
 
 <section class="hero"><div class="wrap">
@@ -210,13 +209,17 @@ function cta(x){
   return hit?`<div class="cta">${T(hit[1])}. <a href="${DR}">${esc(T("cta_get"))}</a></div>`:"";
 }
 let limit=150;
+// Show and Products as dropdowns. Products: all, a whole family, your own pick, or "Choose products..." (opens the list).
+function famMatch(){return FAMS.find(f=>{const ps=PRODS.filter(p=>famOf(p)===f);return ps.length===st.p.length&&ps.every(p=>st.p.includes(p))})}
+function dropdowns(){
+  const v=$("vSel");v.innerHTML=VIEWS.map(k=>`<option value="${k}">${esc(T("v_"+k))}</option>`).join("");v.value=st.v;
+  const fm=famMatch(),own=st.p.length&&!fm;
+  $("pSel").innerHTML=`<option value="">${esc(T("all_products"))}</option>`+FAMS.map(f=>`<option value="f:${esc(f)}">${esc(f)}</option>`).join("")+
+    (own?`<option value="mine">${esc(T("my",{n:st.p.length}))}</option>`:"")+`<option value="pick">${esc(T("choose"))}</option>`;
+  $("pSel").value=fm?"f:"+fm:own?"mine":"";
+}
 function render(){
-  document.querySelectorAll("#views .chip").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.v===st.v);b.textContent=T("v_"+b.dataset.v)});
-  document.querySelectorAll("#fams .chip").forEach(b=>{
-    const ps=PRODS.filter(p=>famOf(p)===b.dataset.f);
-    b.setAttribute("aria-pressed",ps.length>0&&ps.every(p=>st.p.includes(p)));
-  });
-  $("pickBtn").textContent=st.p.length?T("my",{n:st.p.length}):T("choose");
+  dropdowns();
   $("aiBtn").textContent=T("ai_chip");
   $("aiBtn").setAttribute("aria-pressed",st.ai);
   const p90=st.v==="past"&&!!st.from&&!!st.to;
@@ -264,7 +267,7 @@ function stats(){
 
 const svg=$("tl");
 function draw(){
-  const W=svg.clientWidth||600,H=230,pad=18,axis=150,mon=MON();
+  const W=svg.clientWidth||600,H=svg.clientHeight||260,pad=18,axis=H-34,mon=MON();
   const from=new Date(today.getFullYear()-1,today.getMonth(),1),to=new Date(today.getFullYear(),today.getMonth()+13,1);
   const X=d=>pad+(d-from)/(to-from)*(W-2*pad);
   $("range").textContent=T("range",{a:mon.format(from),b:mon.format(new Date(to.getFullYear(),to.getMonth()-1,1))});
@@ -275,7 +278,7 @@ function draw(){
     if(m.getMonth()%(W<520?6:3)===0&&m<to)s+=`<text x="${x+3}" y="${axis+22}" font-size="12" fill="currentColor" opacity=".7">${esc(ms.format(m))}</text>`;
   }
   s+=`<line x1="${pad}" x2="${W-pad}" y1="${axis}" y2="${axis}" stroke="currentColor" opacity=".35"/>`;
-  for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>10)continue;const y=axis-6-stack[k]*13;
+  for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>Math.floor((axis-40)/13))continue;const y=axis-6-stack[k]*13;
     s+=`<circle class="tl-dot" data-ym="${x.d.slice(0,7)}" cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${x.days>=0?"var(--hot)":"var(--done)"}"><title>${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
   const tx=X(today);
   s+=`<line x1="${tx}" x2="${tx}" y1="14" y2="${axis+8}" stroke="var(--hot)" stroke-width="2"/><text x="${tx+6}" y="26" font-size="13" font-weight="600" fill="var(--hot)">${esc(T("today"))}</text>`;
@@ -319,7 +322,7 @@ document.addEventListener("click",e=>{
     limit=150;save();all();$("list").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
   }
   if(e.target.closest("#aiBtn")){st.ai=!st.ai;limit=150;save();all()}
-  if(e.target.id==="pickBtn"){boxes();$("dlg").showModal()}
+
   if(e.target.id==="none")$("boxes").querySelectorAll("input").forEach(i=>i.checked=false);
   if(e.target.id==="done"){st.p=[...$("boxes").querySelectorAll("input:checked")].map(i=>i.value);save();$("dlg").close();limit=150;all()}
   if(e.target.id==="moreBtn"){limit+=150;render()}
@@ -338,9 +341,11 @@ fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
   const ccN={};D.forEach(x=>x.cc.forEach(c=>ccN[c]=(ccN[c]||0)+1));RRCountries.fill($("cc"),ccN);
   $("cc").addEventListener("change",e=>{RR.setCountry(e.target.value);limit=150;link()});
   document.addEventListener("rr-prefs",()=>{RRCountries.fill($("cc"),ccN)});
-  const VIC={now:"radar",up:"arrow-right",new:"sparkles",past:"circle-check",none:"circle-help",all:"list"};
-  $("views").innerHTML=VIEWS.map(k=>`<button class="chip" data-v="${k}" data-ic="${VIC[k]}"></button>`).join("");
-  $("fams").innerHTML=FAMS.map(f=>`<button class="chip" data-f="${esc(f)}">${esc(f)}</button>`).join("")+`<button class="chip ai" id="aiBtn" data-ic="sparkles"></button><button class="pick" id="pickBtn" data-ic="sliders-horizontal"></button>`;
+  $("vSel").addEventListener("change",e=>{st.v=e.target.value;limit=150;save();all()});
+  $("pSel").addEventListener("change",e=>{const v=e.target.value;
+    if(v==="pick"){dropdowns();boxes();$("dlg").showModal();return}
+    if(v==="mine")return;
+    st.p=v?PRODS.filter(p=>famOf(p)===v.slice(2)):[];limit=150;save();all()});
   new ResizeObserver(draw).observe(svg);
   all();
 }).catch(e=>{console.error(e);$("list").innerHTML=`<div class="empty">${esc(T("load_fail"))}</div>`});

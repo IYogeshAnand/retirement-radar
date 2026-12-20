@@ -377,3 +377,19 @@ footer:focus{outline:none}
 .k .kt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
 .k .kt b{font:700 34px/1 "Space Grotesk",sans-serif;margin-bottom:6px}
 .tl-dot{cursor:pointer;transition:r .15s}.tl-dot:hover{r:7.5}
+
+/* Compact filters: one line for search + Show + Products + Copilot & AI, one line for dates + region */
+.bar1{flex-wrap:wrap}.bar1 .search{flex:1 1 300px}
+.pick-dd select{min-width:170px;font-weight:600}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dt{position:relative}
+.ctl .row+.row{margin-top:10px}
+.chart svg{height:clamp(260px,34vh,380px)}
+/* No blur anywhere: cards are see-through only. Menus and dialogs are solid so they stay readable over the page. */
+*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.menu-list,.setp,dialog,.dtip{background:var(--card-solid)!important}
+.fgrid{background:none!important}
+/* A soft shadow under text on see-through cards keeps it readable over bright parts of the globe */
+[data-theme="dark"] :is(.it,.k,.chart,.dcard,.promo~*,footer,.lede,h1,.crumb){text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.range .dt select{max-width:190px}.range{gap:8px 10px}
+.dbf .range .dt>span:not(.sr){padding:4px 8px}

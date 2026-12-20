@@ -225,14 +225,14 @@
     RRCountries.fill($("cc"));
     $("cc").onchange = function (e) { RR.setCountry(e.target.value); };
     var rng = RRRange.init({ from: $("dFrom"), to: $("dTo"), clear: $("dClear"), msg: $("dMsg"), value: R, onChange: function (r) { R = r; render(); } });
-    // Presets set both boxes, then go through the same checks as typing.
-    document.querySelectorAll("[data-preset]").forEach(function (b) {
-      b.onclick = function () {
-        var p = b.getAttribute("data-preset"), f = "", t = "";
-        if (p === "n6") { f = today; t = shiftMonths(today, 6); } else if (p === "n12") { f = today; t = shiftMonths(today, 12); } else if (p === "l12") { f = shiftMonths(today, -12); t = today; }
-        $("dFrom").value = f; $("dTo").value = t; $("dFrom").dispatchEvent(new Event("change"));
-      };
-    });
+    // Quick range: sets both date boxes, then goes through the same checks as typing.
+    $("dbQuick").onchange = function () {
+      var p = this.value, f = "", t = "";
+      if (!p) return;
+      if (p === "n6") { f = today; t = shiftMonths(today, 6); } else if (p === "n12") { f = today; t = shiftMonths(today, 12); } else if (p === "l12") { f = shiftMonths(today, -12); t = today; }
+      $("dFrom").value = f; $("dTo").value = t; $("dFrom").dispatchEvent(new Event("change"));
+    };
+    ["dFrom", "dTo"].forEach(function (id) { $(id).addEventListener("input", function () { $("dbQuick").value = ""; }); });
     return rng;
   }
 

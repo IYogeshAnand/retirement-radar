@@ -82,7 +82,8 @@ function productLinks(sources, items, prefix) {
 
 
 // Date range control for pages whose list is already in the HTML (product pages): hides cards outside the range.
-const RANGE_UI = `<div class="row range noprint"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>`;
+const RANGE_INNER = `<label class="dt" data-ic="calendar"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span>`;
+const RANGE_UI = `<div class="row range noprint">${RANGE_INNER}</div>`;
 const RANGE_JS = `<script>
 (function(){
   var $=function(i){return document.getElementById(i)},box=document.querySelector("main .wrap"),empty=null;
@@ -266,4 +267,4 @@ function buildPages() {
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages, bust, RANGE_UI, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
+module.exports = { buildPages, bust, RANGE_UI, RANGE_INNER, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };

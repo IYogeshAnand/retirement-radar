@@ -237,11 +237,11 @@ function dashboardPage(H) {
   const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="db_h1">Dashboard</h1>
   <p class="lede"><span class="live-dot" aria-hidden="true"></span><span id="dbLive" data-i18n="loading">Loading…</span></p>
-  <div class="dbf noprint">
-    <label class="dt" data-ic="layout-dashboard"><span data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
-    ${H.RANGE_UI.replace('<div class="row range noprint">', '<div class="row range">')}
-    <div class="row"><span class="lbl" data-i18n="db_quick">Quick range</span><button class="btn sm" type="button" data-preset="n6" data-i18n="db_n6">Next 6 months</button><button class="btn sm" type="button" data-preset="n12" data-i18n="db_n12">Next 12 months</button><button class="btn sm" type="button" data-preset="l12" data-i18n="db_l12">Last 12 months</button><button class="btn sm" type="button" data-preset="all" data-i18n="db_all">All dates</button></div>
-  </div>
+  <div class="dbf noprint"><div class="row range">
+    <label class="dt" data-ic="layout-dashboard"><span class="sr" data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
+    <label class="dt" data-ic="calendar-clock"><span class="sr" data-i18n="db_quick">Quick range</span><select id="dbQuick" aria-label="Quick range"><option value="" data-i18n="db_custom">Custom dates</option><option value="n6" data-i18n="db_n6">Next 6 months</option><option value="n12" data-i18n="db_n12">Next 12 months</option><option value="l12" data-i18n="db_l12">Last 12 months</option><option value="all" data-i18n="db_all">All dates</option></select></label>
+    ${H.RANGE_INNER}
+  </div></div>
 </div></header>
 <main><div class="wrap">
   <div class="resbar"><span></span><button class="btn cta-dl" type="button" id="dbCsv" data-ic="download"><span id="dbCsvLbl">Download as CSV</span></button></div>

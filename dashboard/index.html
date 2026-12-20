@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://iyogeshanand.github.io/retirement-radar/dashboard/"><meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css?v=7c05b66a"><script src="../i18n.js?v=7c05b66a"></script><script src="../range.js?v=7c05b66a"></script><script src="../countries.js?v=7c05b66a"></script><script src="../prefs.js?v=7c05b66a"></script><script src="../globe.js?v=7c05b66a" defer></script>
+<link rel="stylesheet" href="../style.css?v=2c161096"><script src="../i18n.js?v=2c161096"></script><script src="../range.js?v=2c161096"></script><script src="../countries.js?v=2c161096"></script><script src="../prefs.js?v=2c161096"></script><script src="../globe.js?v=2c161096" defer></script>
 
 </head><body>
 <header><div class="wrap">
@@ -16,11 +16,11 @@
   <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="db_h1">Dashboard</h1>
   <p class="lede"><span class="live-dot" aria-hidden="true"></span><span id="dbLive" data-i18n="loading">Loading…</span></p>
-  <div class="dbf noprint">
-    <label class="dt" data-ic="layout-dashboard"><span data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
-    <div class="row range"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
-    <div class="row"><span class="lbl" data-i18n="db_quick">Quick range</span><button class="btn sm" type="button" data-preset="n6" data-i18n="db_n6">Next 6 months</button><button class="btn sm" type="button" data-preset="n12" data-i18n="db_n12">Next 12 months</button><button class="btn sm" type="button" data-preset="l12" data-i18n="db_l12">Last 12 months</button><button class="btn sm" type="button" data-preset="all" data-i18n="db_all">All dates</button></div>
-  </div>
+  <div class="dbf noprint"><div class="row range">
+    <label class="dt" data-ic="layout-dashboard"><span class="sr" data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
+    <label class="dt" data-ic="calendar-clock"><span class="sr" data-i18n="db_quick">Quick range</span><select id="dbQuick" aria-label="Quick range"><option value="" data-i18n="db_custom">Custom dates</option><option value="n6" data-i18n="db_n6">Next 6 months</option><option value="n12" data-i18n="db_n12">Next 12 months</option><option value="l12" data-i18n="db_l12">Last 12 months</option><option value="all" data-i18n="db_all">All dates</option></select></label>
+    <label class="dt" data-ic="calendar"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span>
+  </div></div>
 </div></header>
 <main><div class="wrap">
   <div class="resbar"><span></span><button class="btn cta-dl" type="button" id="dbCsv" data-ic="download"><span id="dbCsvLbl">Download as CSV</span></button></div>
@@ -32,7 +32,7 @@
     <section class="dcard wide"><h2 data-i18n="db_next">Next up</h2><div id="dbNext"></div></section>
   </div>
 </div></main>
-<script src="../dashboard.js?v=7c05b66a"></script>
+<script src="../dashboard.js?v=2c161096"></script>
 <footer><div class="wrap">
   <div class="fgrid">
     <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
