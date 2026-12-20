@@ -128,3 +128,17 @@ select{font:inherit;min-height:36px;border-radius:8px;border:1px solid var(--lin
 .fbase{border-top:1px solid var(--line);padding-top:16px;font-size:13px}
 @media (max-width:720px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
 .k.wk{margin:18px 0 8px}
+
+/* Filters: labels, and the bar stays on screen while scrolling (wide screens) */
+.lbl{font:600 12px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);min-width:76px}
+@media (min-width:760px){.ctl{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}}
+/* Share & subscribe menu */
+.menu-list a.m-only{display:none}
+details.menu{position:relative}
+details.menu summary{list-style:none;display:inline-flex;align-items:center}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu summary::after{content:"\25BE";margin-left:6px;font-size:11px}
+.menu-list{position:absolute;right:0;top:calc(100% + 6px);z-index:30;min-width:210px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.menu-list a,.menu-list button{display:block;width:100%;text-align:left;padding:9px 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.menu-list a:hover,.menu-list button:hover{background:var(--bg)}
+@media (max-width:600px){.brand{flex-wrap:wrap}.brand .tools{width:100%;margin:12px 0 0;gap:8px;flex-wrap:wrap}.lbl{min-width:0;width:100%}details.menu summary{white-space:nowrap}.brand .tools a.rss{display:none}.menu-list a.m-only{display:block}.menu-list{left:0;right:auto}}

@@ -366,3 +366,16 @@ window.RR_I18N = {
   };
   for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
 })(window.RR_I18N);
+
+// Filter labels and the share menu.
+(function (I) {
+  var X = {
+    en: { lbl_show: "Show", lbl_products: "Products", menu_share: "Share & subscribe" },
+    hi: { lbl_show: "दिखाएँ", lbl_products: "प्रोडक्ट", menu_share: "शेयर और सब्सक्राइब" },
+    ro: { lbl_show: "Afișează", lbl_products: "Produse", menu_share: "Distribuie și abonează-te" },
+    de: { lbl_show: "Anzeigen", lbl_products: "Produkte", menu_share: "Teilen & abonnieren" },
+    fr: { lbl_show: "Afficher", lbl_products: "Produits", menu_share: "Partager et s'abonner" },
+    ru: { lbl_show: "Показать", lbl_products: "Продукты", menu_share: "Поделиться и подписаться" }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);
