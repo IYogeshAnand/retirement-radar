@@ -1,3 +1,85 @@
+// Realistic globe (WebGL): NASA Blue Marble by day, NASA Black Marble city lights on the night side,
+// a thin atmosphere, slowly turning. Images are public domain (NASA), served from this site.
+// Falls back to the dotted globe below when WebGL isn't available.
+function rrHdGlobe(fx, still) {
+  var cv = document.createElement("canvas"), gl = cv.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: true });
+  if (!gl) return false;
+  cv.className = "globe hd"; fx.appendChild(cv);
+  var big = Math.min(innerWidth, innerHeight) * (window.devicePixelRatio || 1) > 1400 && !(navigator.connection && navigator.connection.saveData);
+  var base = (document.querySelector('script[src*="globe.js"]').getAttribute("src") || "").replace(/globe\.js.*$/, "") + "img/";
+  var VS = "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
+  var FS = [
+    "precision highp float;uniform vec2 res;uniform float R,rot,tilt,dark;uniform sampler2D day,night;",
+    "void main(){vec2 c=(gl_FragCoord.xy-res*.5)/R;float d=length(c);",
+    " if(d>1.){float g=exp(-(d-1.)*18.);gl_FragColor=vec4(vec3(.35,.6,1.)*g*.55,g*.55);return;}",
+    " vec3 n=vec3(c,sqrt(1.-d*d));",
+    " float ct=cos(tilt),st=sin(tilt);vec3 a=vec3(n.x,ct*n.y+st*n.z,-st*n.y+ct*n.z);", // undo tilt
+    " float cr=cos(rot),sr=sin(rot);vec3 e=vec3(cr*a.x-sr*a.z,a.y,sr*a.x+cr*a.z);", // undo turn
+    " vec2 uv=vec2(atan(e.x,e.z)/6.2831853+.5,.5-asin(clamp(e.y,-1.,1.))/3.1415927);",
+    " vec3 sun=normalize(vec3(-.55,.35,.75));float l=dot(n,sun);",
+    " vec3 dc=texture2D(day,uv).rgb,nc=texture2D(night,uv).rgb;",
+    " vec3 col=dc*(.08+1.05*max(l,0.))+nc*smoothstep(.15,-.2,l)*mix(.9,1.4,dark);",
+    " float rim=pow(1.-n.z,3.);col+=vec3(.3,.55,1.)*rim*.6;",
+    " float edge=smoothstep(1.,.985,d);gl_FragColor=vec4(col*edge,edge);}"
+  ].join("\n");
+  function sh(t, s) { var o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; }
+  var pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.remove(); return false; }
+  gl.useProgram(pr);
+  var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  var loc = gl.getAttribLocation(pr, "p"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  var U = {}; ["res", "R", "rot", "tilt", "dark", "day", "night"].forEach(function (k) { U[k] = gl.getUniformLocation(pr, k); });
+  var ready = 0, W = 0, H = 0, R = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), rot = 2.0, tilt = 0.35, last = 0;
+  function tex(unit, src) {
+    var t = gl.createTexture(), img = new Image();
+    gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([10, 30, 60, 255]));
+    img.onload = function () {
+      gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, img);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      ready++; draw(); cv.classList.add("on");
+    };
+    img.src = base + src + (big ? "-4k.jpg" : "-2k.jpg");
+  }
+  gl.uniform1i(U.day, 0); gl.uniform1i(U.night, 1); tex(0, "earth"); tex(1, "night");
+  // "You are here": a pulsing marker on the chosen region, placed with the same turn and tilt as the shader.
+  var pin = document.createElement("span"); pin.className = "globe-pin"; pin.hidden = true; fx.appendChild(pin);
+  function size() {
+    W = innerWidth; H = innerHeight; R = Math.min(W, H) * 0.47;
+    cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
+    gl.viewport(0, 0, cv.width, cv.height);
+  }
+  function place() {
+    var cc = window.RR && RR.country && RR.country(), at = cc && window.RRCountries && RRCountries.at[cc];
+    if (!at) { pin.hidden = true; return; }
+    var la = at[0] * Math.PI / 180, lo = at[1] * Math.PI / 180;
+    var ex = Math.cos(la) * Math.sin(lo), ey = Math.sin(la), ez = Math.cos(la) * Math.cos(lo);
+    var cr = Math.cos(rot), sr = Math.sin(rot), ax = cr * ex + sr * ez, az = -sr * ex + cr * ez, ay = ey; // turn
+    var ct = Math.cos(tilt), st = Math.sin(tilt), ny = ct * ay - st * az, nz = st * ay + ct * az; // tilt
+    pin.hidden = nz < 0.05;
+    pin.style.left = (W / 2 + ax * R) + "px"; pin.style.top = (H / 2 - ny * R) + "px";
+  }
+  function draw() {
+    if (ready < 2) return;
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(U.res, cv.width, cv.height); gl.uniform1f(U.R, R * dpr); gl.uniform1f(U.rot, rot); gl.uniform1f(U.tilt, tilt);
+    gl.uniform1f(U.dark, document.documentElement.getAttribute("data-theme") === "light" ? 0 : 1);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); place();
+  }
+  function loop(t) {
+    requestAnimationFrame(loop);
+    if (document.hidden || t - last < 33) return;
+    rot += (t - last > 200 ? 0 : (t - last) * 0.00004); last = t; draw(); // one turn about every 2.5 minutes
+  }
+  size();
+  addEventListener("resize", function () { size(); draw(); });
+  document.addEventListener("rr-prefs", draw);
+  if (still) draw(); else requestAnimationFrame(loop);
+  return true;
+}
+
 // Background globe: land as dots on a slowly turning sphere, in the accent colour, with a "you are here"
 // marker on the region the visitor picked. Land outline: Natural Earth via world-atlas (ISC). No network requests.
 (function () {
@@ -6,13 +88,14 @@
   function start() {
     var fx = document.querySelector(".bgfx");
     if (!fx || fx.querySelector("canvas")) return;
+    if (rrHdGlobe(fx, still)) return; // realistic globe; the dotted one below is the fallback
     var cv = document.createElement("canvas"), ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     cv.className = "globe"; fx.appendChild(cv);
     var R = 0, W = 0, H = 0, rot = -1.2, tilt = 0.32, col = "#ff2e7e", last = 0;
     var pts = [];
     for (var i = 0; i < LAND.length; i += 2) { var la = LAND[i] / 2 * Math.PI / 180, lo = LAND[i + 1] / 2 * Math.PI / 180; pts.push([Math.cos(la), Math.sin(la), lo]); }
     function size() {
-      var s = Math.min(Math.max(window.innerWidth, window.innerHeight) * 0.98, 1700); // fills the screen behind everything
+      var s = Math.min(window.innerWidth, window.innerHeight) * 0.94; // the whole globe fits the screen, on any page and window size
       W = H = s; R = s * 0.46;
       cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

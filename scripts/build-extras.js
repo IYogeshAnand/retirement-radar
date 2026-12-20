@@ -173,6 +173,7 @@ function legalPage(H) {
 <ol>
 <li>Inter and Space Grotesk fonts, <a href="../licenses/LICENSE-Inter.txt">SIL Open Font License 1.1</a> (<a href="../licenses/LICENSE-SpaceGrotesk.txt">Space Grotesk</a>).</li>
 <li>Lucide icons, <a href="../licenses/LICENSE-Lucide.txt">ISC License</a>.</li>
+<li>Globe images: NASA Blue Marble and Black Marble (public domain, courtesy NASA Earth Observatory), as packaged by three-globe (MIT).</li>
 <li>Globe outline from <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain) via world-atlas, <a href="../licenses/LICENSE-world-atlas.txt">ISC License</a>.</li>
 <li>Region filter: the site reads country names and codes in Microsoft's text to tag country-specific items. This can miss or over-match; check the linked Microsoft page.</li>
 </ol>
