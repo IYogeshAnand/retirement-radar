@@ -158,7 +158,14 @@
     if (tools) {
       var a = document.createElement("a"); a.className = "rss to-foot"; a.href = "#" + foot.id; a.setAttribute("data-ic", "bell"); a.setAttribute("data-i18n", "follow");
       a.textContent = t("follow"); a.addEventListener("click", function (e) { e.preventDefault(); foot.scrollIntoView({ behavior: smooth }); foot.setAttribute("tabindex", "-1"); foot.focus({ preventScroll: true }); });
-      tools.insertBefore(a, tools.firstChild);
+      // Order: Dashboard, This week, Share & subscribe / RSS, Follow & contact, theme, Settings.
+      tools.insertBefore(a, tools.querySelector("[data-theme-toggle]") || null);
+      if (!tools.querySelector(".dash") && !/\/dashboard\/?$/.test(location.pathname)) {
+        var home = document.querySelector(".home-btn"), d = document.createElement("a");
+        d.className = "rss hb dash"; d.href = (home ? home.getAttribute("href") : "") + "dashboard/";
+        d.setAttribute("data-ic", "chart-column"); d.setAttribute("data-i18n", "db_h1"); d.textContent = t("db_h1");
+        tools.insertBefore(d, tools.firstChild);
+      }
     }
     var up = document.createElement("button"); up.type = "button"; up.className = "to-top"; up.setAttribute("data-ic", "arrow-up"); up.setAttribute("data-i18n", "to_top"); up.textContent = t("to_top"); up.hidden = true;
     up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: smooth }); var h = document.querySelector("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } });
