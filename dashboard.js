@@ -203,6 +203,7 @@
     if (!DATA) return;
     var S = scope();
     tiles(S); months(S); products(S); kinds(S); regions(S); next(S);
+    if (!R.from && !R.to) $("dbQuick").value = "all"; else if ($("dbQuick").value === "all") $("dbQuick").value = "";
     $("dbCsvLbl").textContent = T("csv_n", { n: num(S.length) }); $("dbCsv").disabled = !S.length; $("dbCsv").onclick = function () { csv(S); };
     $("dbLive").textContent = T("db_live", { t: DATA.checkedAt ? RR.fmtTime(DATA.checkedAt) : RR.fmtDate(DATA.checked) });
     var u = new URLSearchParams(); if (PROD) u.set("p", PROD); if (R.from) u.set("from", R.from); if (R.to) u.set("to", R.to); if (RR.country()) u.set("cc", RR.country());
@@ -233,6 +234,7 @@
       $("dFrom").value = f; $("dTo").value = t; $("dFrom").dispatchEvent(new Event("change"));
     };
     ["dFrom", "dTo"].forEach(function (id) { $(id).addEventListener("input", function () { $("dbQuick").value = ""; }); });
+    $("dbQuick").value = R.from || R.to ? "" : "all"; // no dates chosen: "All dates"
     return rng;
   }
 

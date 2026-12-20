@@ -393,3 +393,33 @@ footer:focus{outline:none}
 [data-theme="dark"] :is(.it,.k,.chart,.dcard,.promo~*,footer,.lede,h1,.crumb){text-shadow:0 1px 3px rgba(0,0,0,.55)}
 .range .dt select{max-width:190px}.range{gap:8px 10px}
 .dbf .range .dt>span:not(.sr){padding:4px 8px}
+
+/* ================= One control style everywhere =================
+   Every button, chip, dropdown, date box and search box: same height, same pill shape, same border,
+   same text size. Dropdowns and date boxes carry their icon and label inside the pill. */
+:root{--ctl-h:42px;--ctl-font:500 14px/1 Inter,system-ui,sans-serif}
+.chip,.pick,.btn,.theme-btn,.home-btn,.brand .tools a.rss,details.menu summary,.setp .opt,.to-top{
+  height:var(--ctl-h)!important;min-height:var(--ctl-h)!important;padding:0 16px!important;border-radius:999px!important;
+  border:1px solid var(--line)!important;font:var(--ctl-font)!important;display:inline-flex!important;align-items:center;gap:0;white-space:nowrap}
+.chip:not([aria-pressed=true]),.pick,.btn:not(.pri):not(.cta-dl),.theme-btn,.home-btn,.brand .tools a.rss:not(.dash),details.menu summary,.setp .opt:not([aria-pressed=true]),.to-top{background:var(--card-solid)!important;color:var(--ink)!important}
+.chip.ai{border-style:solid!important}
+.btn.pri,.btn.cta-dl,.brand .tools a.dash,.chip[aria-pressed=true],.seg .chip[aria-pressed=true]{font-weight:600!important;border-color:var(--hot-bg)!important}
+.search input[type=search]{height:var(--ctl-h)!important;min-height:var(--ctl-h)!important;font:var(--ctl-font)!important;border:1px solid var(--line)!important;background:var(--card-solid)!important}
+.dt{display:inline-flex!important;align-items:center;gap:8px;height:var(--ctl-h);padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card-solid);color:var(--mut);font:var(--ctl-font);cursor:pointer}
+.dt::before{margin:0!important;opacity:.75}
+.dt>span:not(.sr){background:none!important;padding:0!important;border-radius:0!important;color:var(--mut)!important;font:var(--ctl-font)!important}
+.dt input,.dt select,.ctl .dt input,.ctl .dt select,.dbf .dt input,.dbf .dt select{border:0!important;background:transparent!important;height:100%!important;min-height:0!important;padding:0!important;margin:0;color:var(--ink)!important;font:600 14px/1 Inter,system-ui,sans-serif!important;outline:none;box-shadow:none!important;max-width:none}
+.dt select{-webkit-appearance:none;appearance:none;padding-right:4px!important;cursor:pointer;min-width:0}
+.dt:has(select)::after{content:"";width:12px;height:12px;flex:none;background:var(--mut);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22m6 9 6 6 6-6%22 /%3E %3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22m6 9 6 6 6-6%22 /%3E %3C/svg%3E") center/contain no-repeat}
+.dt select option{background:var(--card-solid);color:var(--ink)}
+.dt:hover{border-color:color-mix(in srgb,var(--hot) 55%,var(--line))}
+.dt:focus-within{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 25%,transparent)}
+.dt input[type=date]::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.7}
+.dt input[aria-invalid=true]{color:light-dark(#b42318,#ff8a80)!important}
+.dt:has(input[aria-invalid=true]){border-color:#e5484d}
+.range .dt select{max-width:180px}
+.pick-dd select{min-width:120px}
+.setp .opt{padding:0 14px!important}
+.setp .sw{width:36px;height:36px}
+@media (max-width:600px){:root{--ctl-h:40px}}
+.btn[hidden],.chip[hidden],.pick[hidden],.to-top[hidden],.dt[hidden],a[hidden].rss{display:none!important}
