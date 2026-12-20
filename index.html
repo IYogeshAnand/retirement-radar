@@ -15,7 +15,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=1a86017e"><script src="i18n.js?v=1a86017e"></script><script src="range.js?v=1a86017e"></script><script src="countries.js?v=1a86017e"></script><script src="prefs.js?v=1a86017e"></script><script src="globe.js?v=1a86017e" defer></script></head><body>
+<link rel="stylesheet" href="style.css?v=3be2f090"><script src="i18n.js?v=3be2f090"></script><script src="range.js?v=3be2f090"></script><script src="countries.js?v=3be2f090"></script><script src="prefs.js?v=3be2f090"></script><script src="globe.js?v=3be2f090" defer></script></head><body>
 
 <header><div class="wrap">
   <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss hb dash" href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a class="rss hb" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
@@ -34,7 +34,7 @@
 <section class="hero"><div class="wrap">
   <button type="button" class="urgent-bar" id="urgBar" data-ic="triangle-alert" hidden></button>
   <div class="chart"><svg id="tl" role="img" aria-label="Timeline of deprecation dates around today"></svg>
-    <div class="cap"><span data-i18n="cap">Each mark is one change. Coloured: still ahead. Muted: already in effect.</span><span id="range"></span></div></div>
+    <div class="cap"><span data-i18n="cap2">Each mark is one change. Coloured: still ahead. Red: due in the next 15 days. Muted: already in effect.</span><span id="range"></span></div></div>
   <div class="k">
     <button type="button" class="kt" data-k="up" aria-pressed="false"><b class="hot" id="kNext">-</b><span id="kNextL">coming up</span></button>
     <button type="button" class="kt" data-k="p90" aria-pressed="false"><b id="k90">-</b><span data-i18n="k_90">took effect in the last 90 days</span></button>
@@ -287,8 +287,13 @@ function draw(){
     if(m.getMonth()%(W<520?6:3)===0&&m<to)s+=`<text x="${x+3}" y="${axis+22}" font-size="12" fill="currentColor" opacity=".7">${esc(ms.format(m))}</text>`;
   }
   s+=`<line x1="${pad}" x2="${W-pad}" y1="${axis}" y2="${axis}" stroke="currentColor" opacity=".35"/>`;
+  // Next 15 days: a red band from today, the dots inside it red with a pulse, and a "Due soon" label.
+  const tx0=X(today),tx15=X(new Date(today.getTime()+URGENT*DAY)),nDue=pts.filter(x=>x.days>=0&&x.days<=URGENT).length;
+  if(nDue){s+=`<rect x="${tx0}" y="14" width="${Math.max(6,tx15-tx0)}" height="${axis-14}" fill="var(--due-line)" opacity=".16"/><text x="${tx15+6}" y="46" font-size="12.5" font-weight="700" fill="var(--due)">⚠ ${esc(T("due_chart",{n:nDue,d:URGENT}))}</text>`}
   for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>Math.floor((axis-40)/13))continue;const y=axis-6-stack[k]*13;
-    s+=`<circle class="tl-dot" data-ym="${x.d.slice(0,7)}" cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${x.days>=0?"var(--hot)":"var(--done)"}"><title>${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
+    const u=x.days>=0&&x.days<=URGENT;
+    if(u)s+=`<circle class="tl-ring" cx="${X(x.dt)}" cy="${y}" r="5.5" fill="none" stroke="var(--due-line)" stroke-width="2"/>`;
+    s+=`<circle class="tl-dot" data-ym="${x.d.slice(0,7)}" cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${u?"var(--due-line)":x.days>=0?"var(--hot)":"var(--done)"}"><title>${u?esc(T("due_tag"))+": ":""}${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
   const tx=X(today);
   s+=`<line x1="${tx}" x2="${tx}" y1="14" y2="${axis+8}" stroke="var(--hot)" stroke-width="2"/><text x="${tx+6}" y="26" font-size="13" font-weight="600" fill="var(--hot)">${esc(T("today"))}</text>`;
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=s;

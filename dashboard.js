@@ -84,6 +84,8 @@
     var from = (R.from || addMonths(today, -12)).slice(0, 7) + "-01", to = (R.to || addMonths(today, 12)).slice(0, 7) + "-01";
     var ms = []; for (var m = from; m <= to && ms.length < 60; m = addMonths(m, 1)) ms.push(m);
     var counts = ms.map(function (m) { var k = m.slice(0, 7); return S.filter(function (x) { return x.d && x.d.slice(0, 7) === k; }).length; });
+    var d15 = addDays(today, 15), dueN = ms.map(function (m) { var k = m.slice(0, 7); return S.filter(function (x) { return x.d && x.d.slice(0, 7) === k && x.d >= today && x.d <= d15; }).length; });
+    var red = col("--due-line");
     var thisM = today.slice(0, 7) + "-01", hot = col("--hot"), done = col("--done");
     var W = box.clientWidth || 600, H = 240, L = 34, B = 26, top = 16, pw = W - L - 6, ph = H - B - top;
     var max = Math.max(1, Math.max.apply(null, counts)), tk = ticks(max), ymax = tk[tk.length - 1] || 1;
@@ -99,14 +101,22 @@
         p.style.transformOrigin = "0 " + (top + ph) + "px"; svg.appendChild(p); grow(p, "h");
         if (i === iMax) svg.appendChild(el("text", { x: x + bw / 2, y: y - 5, "text-anchor": "middle", class: "lbl" }, num(c)));
       }
+      if (dueN[i]) { // bottom part of the bar: due in the next 15 days
+        var dh = dueN[i] / ymax * ph, dr = el("rect", { x: x, y: top + ph - dh, width: bw, height: dh, fill: red, class: "bar" });
+        dr.style.transformOrigin = "0 " + (top + ph) + "px"; svg.appendChild(dr); grow(dr, "h");
+        if (c > dueN[i]) svg.appendChild(el("line", { x1: x, x2: x + bw, y1: top + ph - dh, y2: top + ph - dh, stroke: col("--card-solid"), "stroke-width": 2 })); // 2px gap between the two parts
+        svg.appendChild(el("text", { x: x + bw / 2, y: y - (i === iMax ? 20 : 5), "text-anchor": "middle", class: "lbl due" }, "⚠ " + num(dueN[i])));
+      }
       var hit = el("rect", { x: L + i * band, y: top, width: band, height: ph + 2, fill: "transparent" }); svg.appendChild(hit);
-      hover(hit, [[num(c)], [monthName(m) + " · " + T(fut ? "db_coming" : "db_effect"), fill]]);
+      var tl = [[num(c)], [monthName(m) + " · " + T(fut ? "db_coming" : "db_effect"), fill]];
+      if (dueN[i]) tl.push([num(dueN[i]) + " " + T("due_tag").toLowerCase(), red]);
+      hover(hit, tl);
       if (i % every === 0) svg.appendChild(el("text", { x: x + bw / 2, y: H - 8, "text-anchor": "middle", class: "ax" }, monthName(m)));
     });
     svg.appendChild(el("line", { x1: L, x2: W - 6, y1: top + ph, y2: top + ph, class: "base" }));
     box.appendChild(svg);
-    legend(box, [[T("db_coming"), hot], [T("db_effect"), done]]);
-    table(box, [T("db_month"), T("db_changes")], ms.map(function (m, i) { return [monthName(m), counts[i]]; }));
+    legend(box, [[T("db_coming"), hot], [T("due_legend"), red], [T("db_effect"), done]]);
+    table(box, [T("db_month"), T("db_changes"), T("due_legend")], ms.map(function (m, i) { return [monthName(m), counts[i], dueN[i]]; }));
   }
 
   // ---- horizontal stacked bars: by product (coming | in effect) ----
