@@ -8,20 +8,26 @@
     ["#8b5cf6", "#fff", "Violet"], ["#f43f5e", "#fff", "Rose"], ["#10b981", "#04201a", "Emerald"]
   ];
   var OLD_ACCENT = [4, 2, 1, 5, 0, 0, 3, 4]; // saved colours from the earlier list of 8 -> nearest in this list
-  var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
-  var OPACITY = [100, 85, 70, 55];
+  var SIZES = [85, 92, 100, 112, 125]; // older saved text sizes (A-- to A++) in %
+  var OPACITY = [0, 15, 30, 45];        // older saved card transparency choices in %
+  var Z = [85, 130], TR = [0, 60];       // slider ranges: text size %, card transparency %
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 3, cc: "" };
+  var DEF = { theme: "dark", accent: 0, zs: 100, tr: 30, lang: "en", tint: 1, v: 4, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
+  function clamp(v, r) { return Math.min(r[1], Math.max(r[0], Math.round(v / 5) * 5)); }
   function load() {
     var p = {};
     try { p = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
     try { var old = localStorage.getItem("rr-theme"); if (old && !p.theme) p.theme = old; } catch (e) {}
     if (p.v === undefined) delete p.op; // saved before glass tiles became the default: take the new default once
-    if (p.v !== 3 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
+    if (p.zs === undefined && SIZES[p.size] !== undefined) p.zs = SIZES[p.size]; // buttons -> sliders
+    if (p.tr === undefined && OPACITY[p.op] !== undefined) p.tr = OPACITY[p.op];
+    delete p.size; delete p.op;
+    if (p.v !== 3 && p.v !== 4 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
     if (!ACCENTS[p.accent]) delete p.accent;
-    p.v = 3;
+    p.v = 4;
+    p.zs = clamp(+p.zs || 100, Z); p.tr = clamp(p.tr === undefined ? 30 : +p.tr, TR);
     for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
     if (!I[p.lang]) p.lang = "en";
     return p;
@@ -88,6 +94,7 @@
     for (var j = 0; j < ds.length; j++) ds[j].textContent = fmtDate(ds[j].getAttribute("data-date"), ds[j].hasAttribute("data-m"));
   }
 
+  function vars() { var r = document.documentElement; r.style.setProperty("--z", P.zs / 100); r.style.setProperty("--op", (100 - P.tr) + "%"); }
   function apply() {
     var r = document.documentElement, a = ACCENTS[P.accent] || ACCENTS[0];
     r.setAttribute("data-theme", P.theme);
@@ -98,8 +105,7 @@
     r.style.setProperty("--on-hot", a[1]);
     // Button colour behind accent-coloured text: darker for white text, lighter for dark text, so it stays readable.
     r.style.setProperty("--hot-bg", a[1] === "#fff" ? "color-mix(in srgb," + a[0] + " 80%,#000)" : "color-mix(in srgb," + a[0] + " 88%,#fff)");
-    r.style.setProperty("--z", (SIZES[P.size] || SIZES[2])[1]);
-    r.style.setProperty("--op", (OPACITY[P.op] || 100) + "%");
+    vars();
     if (document.body) {
       translate();
       var ts = document.querySelectorAll("[data-theme-toggle]");
@@ -110,6 +116,27 @@
   }
 
   var panel = null;
+  // A slider: drag, click the line, arrow keys, or the mouse wheel. Updates the page live, saves when let go.
+  function slider(key, label, r, v, left, right, hint) {
+    var p = (v - r[0]) / (r[1] - r[0]) * 100, q = [r[0], r[0] + (r[1] - r[0]) / 3, r[0] + 2 * (r[1] - r[0]) / 3, r[1]].map(function (x) { return Math.round(x / 5) * 5 + "%"; });
+    return '<fieldset class="sl"><legend>' + esc(t(label)) + '<span class="sv" id="sv-' + key + '">' + v + '%</span></legend>' +
+      '<div class="slr">' + left + '<input type="range" data-slide="' + key + '" min="' + r[0] + '" max="' + r[1] + '" step="5" value="' + v + '" aria-label="' + esc(t(label)) + '" style="--p:' + p + '%">' + right + '</div>' +
+      '<div class="ticks">' + q.map(function (x) { return "<span>" + x + "</span>"; }).join("") + '</div>' + (hint ? '<p class="cnt">' + esc(t(hint)) + '</p>' : "") + '</fieldset>';
+  }
+  function slid(el) {
+    var k = el.getAttribute("data-slide"), v = +el.value, r = k === "zs" ? Z : TR;
+    P[k] = v; el.style.setProperty("--p", (v - r[0]) / (r[1] - r[0]) * 100 + "%");
+    var s = document.getElementById("sv-" + k); if (s) s.textContent = v + "%";
+    if (k !== "zs") vars(); // text size zooms the whole page, so it applies when you let go (the slider would move under the pointer)
+  }
+  document.addEventListener("input", function (e) { if (e.target.matches && e.target.matches("[data-slide]")) slid(e.target); });
+  document.addEventListener("change", function (e) { if (e.target.matches && e.target.matches("[data-slide]")) { vars(); save(); document.dispatchEvent(new CustomEvent("rr-prefs")); } });
+  document.addEventListener("wheel", function (e) {
+    var el = e.target.closest && e.target.closest("[data-slide]"); if (!el) return;
+    e.preventDefault();
+    el.value = +el.value + (e.deltaY < 0 || e.deltaX > 0 ? 5 : -5); slid(el);
+    clearTimeout(el._t); el._t = setTimeout(function () { vars(); save(); document.dispatchEvent(new CustomEvent("rr-prefs")); }, 400);
+  }, { passive: false });
   function fill() {
     var h = '<h2>' + esc(t("set_title")) + '</h2>' +
       '<fieldset><legend>' + esc(t("lang")) + '</legend><div class="opts">' +
@@ -121,11 +148,8 @@
       ACCENTS.map(function (a, i) { return '<button type="button" class="sw" data-set="accent" data-val="' + i + '" aria-pressed="' + (P.accent === i) + '" aria-label="' + a[2] + '" title="' + a[2] + '" style="background:' + a[0] + '"></button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("tint")) + '</legend><div class="opts">' +
       [[1, "tint_on"], [0, "tint_off"]].map(function (o) { return '<button type="button" class="opt" data-set="tint" data-val="' + o[0] + '" aria-pressed="' + ((P.tint !== 0 ? 1 : 0) === o[0]) + '">' + esc(t(o[1])) + '</button>'; }).join("") + '</div></fieldset>' +
-      '<fieldset><legend>' + esc(t("size")) + '</legend><div class="opts">' +
-      SIZES.map(function (s, i) { return '<button type="button" class="opt" data-set="size" data-val="' + i + '" aria-pressed="' + (P.size === i) + '">' + s[0] + '</button>'; }).join("") + '</div></fieldset>' +
-      '<fieldset><legend>' + esc(t("cards")) + '</legend><div class="opts">' +
-      OPACITY.map(function (o, i) { return '<button type="button" class="opt" data-set="op" data-val="' + i + '" aria-pressed="' + (P.op === i) + '">' + (100 - o) + '%</button>'; }).join("") + '</div></fieldset>' +
-
+      slider("zs", "size", Z, P.zs, '<span class="a1">A</span>', '<span class="a2">A</span>', "sl_hint") +
+      slider("tr", "cards", TR, P.tr, '<span class="a1">' + esc(t("solid")) + '</span>', '<span class="a1">' + esc(t("clear_c")) + '</span>', "") +
       '<div class="act"><button type="button" class="btn" data-set="reset">' + esc(t("reset")) + '</button><button type="button" class="btn pri" data-set="close">' + esc(t("close")) + '</button></div>';
     panel.innerHTML = h;
   }
