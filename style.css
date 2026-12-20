@@ -368,3 +368,12 @@ footer:focus{outline:none}
 .setp .ticks{display:flex;justify-content:space-between;padding:0 28px;font-size:11px;color:var(--mut)}
 
 .bgfx .globe.flat{left:0!important;top:0!important;transform:none!important;opacity:.7}
+
+/* Clickable number tiles */
+.k .kt{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;transition:border-color .15s,transform .15s,box-shadow .15s}
+.k .kt b,.k .kt span{display:block}
+.k .kt:hover{border-color:color-mix(in srgb,var(--hot) 60%,var(--line));transform:translateY(-2px)}
+.k .kt[aria-pressed=true]{border-color:var(--hot);box-shadow:0 0 0 2px color-mix(in srgb,var(--hot) 45%,transparent)}
+.k .kt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+.k .kt b{font:700 34px/1 "Space Grotesk",sans-serif;margin-bottom:6px}
+.tl-dot{cursor:pointer;transition:r .15s}.tl-dot:hover{r:7.5}

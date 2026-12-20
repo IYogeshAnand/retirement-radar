@@ -12,7 +12,7 @@
   var OPACITY = [0, 15, 30, 45];        // older saved card transparency choices in %
   var Z = [85, 130], TR = [0, 60];       // slider ranges: text size %, card transparency %
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, zs: 100, tr: 30, lang: "en", tint: 1, v: 4, cc: "" };
+  var DEF = { theme: "dark", accent: 0, zs: 100, tr: 60, lang: "en", tint: 1, v: 5, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
   function clamp(v, r) { return Math.min(r[1], Math.max(r[0], Math.round(v / 5) * 5)); }
@@ -24,10 +24,11 @@
     if (p.zs === undefined && SIZES[p.size] !== undefined) p.zs = SIZES[p.size]; // buttons -> sliders
     if (p.tr === undefined && OPACITY[p.op] !== undefined) p.tr = OPACITY[p.op];
     delete p.size; delete p.op;
-    if (p.v !== 3 && p.v !== 4 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
+    if (p.v !== 3 && p.v !== 4 && p.v !== 5 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
     if (!ACCENTS[p.accent]) delete p.accent;
-    p.v = 4;
-    p.zs = clamp(+p.zs || 100, Z); p.tr = clamp(p.tr === undefined ? 30 : +p.tr, TR);
+    if (p.v !== 5) p.tr = 60; // most see-through cards became the default: take it once
+    p.v = 5;
+    p.zs = clamp(+p.zs || 100, Z); p.tr = clamp(p.tr === undefined ? 60 : +p.tr, TR);
     for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
     if (!I[p.lang]) p.lang = "en";
     return p;

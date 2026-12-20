@@ -15,7 +15,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=6b1f57b9"><script src="i18n.js?v=6b1f57b9"></script><script src="range.js?v=6b1f57b9"></script><script src="countries.js?v=6b1f57b9"></script><script src="prefs.js?v=6b1f57b9"></script><script src="globe.js?v=6b1f57b9" defer></script></head><body>
+<link rel="stylesheet" href="style.css?v=7c05b66a"><script src="i18n.js?v=7c05b66a"></script><script src="range.js?v=7c05b66a"></script><script src="countries.js?v=7c05b66a"></script><script src="prefs.js?v=7c05b66a"></script><script src="globe.js?v=7c05b66a" defer></script></head><body>
 
 <header><div class="wrap">
   <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss hb dash" href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a class="rss hb" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
@@ -36,10 +36,10 @@
   <div class="chart"><svg id="tl" role="img" aria-label="Timeline of deprecation dates around today"></svg>
     <div class="cap"><span data-i18n="cap">Each mark is one change. Coloured: still ahead. Muted: already in effect.</span><span id="range"></span></div></div>
   <div class="k">
-    <div><b class="hot" id="kNext">-</b><span id="kNextL">coming up</span></div>
-    <div><b id="k90">-</b><span data-i18n="k_90">took effect in the last 90 days</span></div>
-    <div><b id="kNew">-</b><span data-i18n="k_new">newly announced in the last 14 days</span></div>
-    <div><b id="kAll">-</b><span id="kAllL">changes tracked</span></div>
+    <button type="button" class="kt" data-k="up" aria-pressed="false"><b class="hot" id="kNext">-</b><span id="kNextL">coming up</span></button>
+    <button type="button" class="kt" data-k="p90" aria-pressed="false"><b id="k90">-</b><span data-i18n="k_90">took effect in the last 90 days</span></button>
+    <button type="button" class="kt" data-k="new" aria-pressed="false"><b id="kNew">-</b><span data-i18n="k_new">newly announced in the last 14 days</span></button>
+    <button type="button" class="kt" data-k="all" aria-pressed="false"><b id="kAll">-</b><span id="kAllL">changes tracked</span></button>
   </div>
   <a class="alert" id="movedAlert" href="this-week/" data-ic="history" hidden></a>
   <a class="promo" href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
@@ -168,11 +168,11 @@ const inRange=x=>RRRange.has(x.d,st);
 const inScope=x=>(!st.p.length||st.p.includes(x.p))&&(!st.ai||AI_RE.test(x.t+" "+x.s))&&inRange(x)&&RRCountries.fits(x.cc,RR.country());
 
 function famOf(p){return (SRC.find(s=>s.product===p)||{}).family}
+// Search text: also scopes the counts and the timeline, so every number matches what you searched.
+const hit=x=>{const q=st.q.trim().toLowerCase();return !q||(x.t+" "+x.s+" "+x.p+" "+(x.g||"")).toLowerCase().includes(q)};
 function pick(){
-  const q=st.q.trim().toLowerCase();
   return D.filter(x=>{
-    if(!inScope(x))return false;
-    if(q&&!(x.t+" "+x.s+" "+x.p+" "+(x.g||"")).toLowerCase().includes(q))return false;
+    if(!inScope(x)||!hit(x))return false;
     const d=x.days;
     if(st.v==="now")return d!=null&&d>=-365&&d<=730;
     if(st.v==="up")return d!=null&&d>=0;
@@ -219,6 +219,8 @@ function render(){
   $("pickBtn").textContent=st.p.length?T("my",{n:st.p.length}):T("choose");
   $("aiBtn").textContent=T("ai_chip");
   $("aiBtn").setAttribute("aria-pressed",st.ai);
+  const p90=st.v==="past"&&!!st.from&&!!st.to;
+  document.querySelectorAll(".kt").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k==="p90"?p90:!p90&&!st.from&&!st.to&&b.dataset.k===st.v));
   const L=pick();let last="",out="";const mon=MON();
   heading(L.length);
   for(const x of L.slice(0,limit)){
@@ -247,7 +249,7 @@ function heading(n){
   h.textContent=s;h.classList.toggle("long",s.length>64);
 }
 function stats(){
-  const S=D.filter(inScope);
+  const S=D.filter(x=>inScope(x)&&hit(x));
   const fut=S.filter(x=>x.days!=null&&x.days>=0).sort((a,b)=>a.days-b.days);
   $("kNext").textContent=fut.length;
   $("kNextL").textContent=fut.length?T("k_next_n",{n:fut[0].days}):T("k_next");
@@ -266,7 +268,7 @@ function draw(){
   const from=new Date(today.getFullYear()-1,today.getMonth(),1),to=new Date(today.getFullYear(),today.getMonth()+13,1);
   const X=d=>pad+(d-from)/(to-from)*(W-2*pad);
   $("range").textContent=T("range",{a:mon.format(from),b:mon.format(new Date(to.getFullYear(),to.getMonth()-1,1))});
-  const pts=D.filter(x=>x.dt&&x.dt>=from&&x.dt<to&&inScope(x)).sort((a,b)=>a.dt-b.dt);
+  const pts=D.filter(x=>x.dt&&x.dt>=from&&x.dt<to&&inScope(x)&&hit(x)).sort((a,b)=>a.dt-b.dt);
   const stack={};let s="";const ms=new Intl.DateTimeFormat(RR.locale(),{month:"short",year:"numeric"});
   for(let m=new Date(from);m<=to;m=new Date(m.getFullYear(),m.getMonth()+1,1)){
     const x=X(m);s+=`<line x1="${x}" x2="${x}" y1="${axis}" y2="${axis+6}" stroke="currentColor" opacity=".35"/>`;
@@ -274,7 +276,7 @@ function draw(){
   }
   s+=`<line x1="${pad}" x2="${W-pad}" y1="${axis}" y2="${axis}" stroke="currentColor" opacity=".35"/>`;
   for(const x of pts){const k=Math.round(X(x.dt)/9);stack[k]=(stack[k]||0)+1;if(stack[k]>10)continue;const y=axis-6-stack[k]*13;
-    s+=`<circle cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${x.days>=0?"var(--hot)":"var(--done)"}"><title>${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
+    s+=`<circle class="tl-dot" data-ym="${x.d.slice(0,7)}" cx="${X(x.dt)}" cy="${y}" r="5.5" fill="${x.days>=0?"var(--hot)":"var(--done)"}"><title>${esc(x.p+": "+x.t)} (${esc(fmt(x))})</title></circle>`;}
   const tx=X(today);
   s+=`<line x1="${tx}" x2="${tx}" y1="14" y2="${axis+8}" stroke="var(--hot)" stroke-width="2"/><text x="${tx+6}" y="26" font-size="13" font-weight="600" fill="var(--hot)">${esc(T("today"))}</text>`;
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=s;
@@ -300,6 +302,22 @@ document.addEventListener("click",e=>{
   if(v){st.v=v.dataset.v;limit=150;save();render()}
   if(f){const ps=PRODS.filter(p=>famOf(p)===f.dataset.f);const on=ps.every(p=>st.p.includes(p));
     st.p=on?st.p.filter(p=>!ps.includes(p)):[...new Set([...st.p,...ps])];limit=150;save();all()}
+  // Click a mark on the timeline: show that month's changes.
+  const dot=e.target.closest(".tl-dot");
+  if(dot){
+    const ym=dot.dataset.ym,y=+ym.slice(0,4),m=+ym.slice(5,7),last=new Date(Date.UTC(y,m,0)).getUTCDate();
+    st.v="all";$("dFrom").value=ym+"-01";$("dTo").value=ym+"-"+String(last).padStart(2,"0");$("dFrom").dispatchEvent(new Event("change"));
+    save();$("list").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+  }
+  const kt=e.target.closest(".kt");
+  if(kt){
+    const k=kt.dataset.k,iso=d=>d.toISOString().slice(0,10),loc=d=>iso(new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())));
+    st.from=st.to="";
+    if(k==="up")st.v="up";else if(k==="new")st.v="new";else if(k==="all")st.v="all";
+    else if(k==="p90"){st.v="past";st.from=loc(new Date(today-90*DAY));st.to=loc(new Date(today-DAY))}
+    $("dFrom").value=st.from;$("dTo").value=st.to;$("dFrom").dispatchEvent(new Event("change"));
+    limit=150;save();all();$("list").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+  }
   if(e.target.closest("#aiBtn")){st.ai=!st.ai;limit=150;save();all()}
   if(e.target.id==="pickBtn"){boxes();$("dlg").showModal()}
   if(e.target.id==="none")$("boxes").querySelectorAll("input").forEach(i=>i.checked=false);
@@ -307,7 +325,7 @@ document.addEventListener("click",e=>{
   if(e.target.id==="moreBtn"){limit+=150;render()}
   if(e.target.closest("#csvBtn,#csvBtn2")&&DATA)downloadCsv();
 });
-$("q").addEventListener("input",e=>{st.q=e.target.value;limit=150;link();render()});
+$("q").addEventListener("input",e=>{st.q=e.target.value;limit=150;link();all()});
 document.addEventListener("rr-prefs",all);
 
 fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
