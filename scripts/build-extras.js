@@ -50,12 +50,12 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 <meta property="og:title" content="${H.esc(title)}"><meta property="og:description" content="${H.esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="${pre}fonts/fonts.css">
 <link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}prefs.js"></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
 ${body}
 ${H.footer(pre, H.status)}
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
@@ -140,6 +140,46 @@ ${H.section("wk_next30", soon, today, "../")}
 </div></main>`;
   return shell(H, { pre: "../", title: "What changed this week in Dynamics 365 and Power Platform deprecations", desc: `Weekly summary of Microsoft Dynamics 365 and Power Platform deprecations: ${added.length} new, ${moved.length} dates moved, ${soon.length} retiring in the next 30 days.`, url: H.SITE + "this-week/", body });
 }
+
+// ---------- legal ----------
+function legalPage(H) {
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="f_legal">Legal and privacy</h1>
+  <p class="lede" data-i18n="legal_lede">How this site uses Microsoft's content, what it does with your data (almost nothing), and the terms for using it.</p>
+</div></header>
+<main><div class="wrap legal" lang="en">
+<h2>1. About this site</h2>
+<p>Retirement Radar is a free, independent project by Yogesh Anand. It lists deprecations and retirements that Microsoft publishes for Dynamics 365 and Power Platform, so people can plan ahead. It is not affiliated with, sponsored by or endorsed by Microsoft.</p>
+<h2>2. Where the content comes from</h2>
+<ol>
+<li>Item titles and summaries are taken from Microsoft Learn documentation pages listed under "Pages we read" on the home page. That documentation is © Microsoft Corporation and is published by Microsoft under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licence.</li>
+<li>Changes we make: we split the pages into separate items, shorten summaries, merge sub-sections into the item they belong to, and work out a single date per item. Every item links to the exact Microsoft Learn section it came from.</li>
+<li>No endorsement by Microsoft is implied. Microsoft Learn remains the authoritative source; always check it before making decisions.</li>
+<li>The site's own code, design and the date calculations are by Yogesh Anand. The source code is public on <a href="${REPO}">GitHub</a>.</li>
+</ol>
+<h2>3. Trademarks</h2>
+<p>Microsoft, Dynamics 365, Power Platform, Power Apps, Power Automate, Power BI, Copilot, Dataverse and Business Central are trademarks of the Microsoft group of companies. They are used here only to name the products the information is about.</p>
+<h2>4. No warranty</h2>
+<p>The information is provided "as is", without warranty of any kind. Dates are read automatically and can be wrong, late or incomplete. This site is not legal, licensing or technical advice. To the extent the law allows, the author is not liable for any loss arising from use of the site. If you find a mistake, please <a href="${REPO}/issues/new">report it</a>.</p>
+<h2>5. Privacy</h2>
+<ol>
+<li>No accounts, no sign-up, no advertising and no tracking cookies.</li>
+<li>Your settings (theme, colour, text size, language and chosen products) are saved only in your own browser's local storage. They never leave your device; clear your browser data to remove them.</li>
+<li>Fonts and icons are served from this site, so your browser makes no requests to font or icon providers.</li>
+<li>The site is hosted on GitHub Pages. GitHub may log technical data such as IP addresses to run and secure the service; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+<li>Links to Microsoft Learn, LinkedIn, GitHub and the Chrome Web Store take you to those sites, which have their own privacy policies.</li>
+</ol>
+<h2>6. Third-party components</h2>
+<ol>
+<li>Inter and Space Grotesk fonts, <a href="../licenses/LICENSE-Inter.txt">SIL Open Font License 1.1</a> (<a href="../licenses/LICENSE-SpaceGrotesk.txt">Space Grotesk</a>).</li>
+<li>Lucide icons, <a href="../licenses/LICENSE-Lucide.txt">ISC License</a>.</li>
+</ol>
+<h2>7. Contact</h2>
+<p>Questions, corrections or takedown requests: open an issue on <a href="${REPO}/issues/new">GitHub</a> or contact <a href="https://www.linkedin.com/in/yogesh-a-07039071/">Yogesh Anand on LinkedIn</a>.</p>
+<p class="cnt">Last updated 20 December 2026.</p>
+</div></main>`;
+  return shell(H, { pre: "../", title: "Legal and privacy - Retirement Radar", desc: "Content licence (Microsoft Learn, CC BY 4.0), trademarks, no-warranty notice and privacy for Retirement Radar.", url: H.SITE + "legal/", body });
+}
 // ---------- calendar page ----------
 function calendarPage(H, sources, items) {
   const http = f => H.SITE + f;
@@ -217,9 +257,10 @@ function buildExtras({ data, sources, items, today, helpers }) {
 </div></header>` }).replace("<head>", '<head><meta name="robots" content="noindex">'));
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${H.SITE}sitemap.xml\n`);
   write("this-week/index.html", weekPage(H, items, today));
+  write("legal/index.html", legalPage(H));
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
-  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
   return { urls, items: n };
 }
 

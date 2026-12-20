@@ -6,7 +6,7 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
 // Changes whenever the shared files change, so browsers don't keep an old copy.
-const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
 const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
@@ -20,12 +20,12 @@ function footer(pre, status, extra = "") {
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       ${status}${extra}</div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="${pre}this-week/" data-i18n="wk_h1">What changed this week</a><a href="${pre}calendar/" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-i18n="csv">Download CSV</a></nav>
+      <a href="${pre}this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="${pre}calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-ic="code" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
-      <a href="${REPO_URL}/issues/new" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-i18n="source">Source on GitHub</a><a href="${DR}" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${LINKEDIN}" rel="author"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
+      <a href="${REPO_URL}/issues/new" data-ic="bug" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-ic="git-branch" data-i18n="source">Source on GitHub</a><a href="${DR}" data-ic="puzzle" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-ic="scale" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-ic="user"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
   <div class="fbase">
-    <p data-i18n="foot_src">Titles, dates and summaries are taken from Microsoft Learn as written; the date shown is the latest removal or end date mentioned for each item. Always check the linked Microsoft page before planning work.</p>
+    <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
     <p>© ${new Date().getFullYear()} Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
   </div>
 </div></footer>`;
@@ -93,12 +93,12 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="all_products">All products</a> / ${esc(src.family)}</p>
   <h1 data-i18n="p_h1" data-i18n-v='${esc(JSON.stringify({ p: src.full }))}'>${esc(src.full)} deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='${esc(JSON.stringify({ p: esc(src.full), u: up.length, x: past.length, learn: `<a href="${esc(src.url)}">Microsoft Learn</a>`, d: data.updated }))}'>Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
@@ -156,11 +156,11 @@ function rssPage(list, sources, items, today, data) {
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="${feed}">
 <meta property="og:title" content="Retirement Radar RSS feed"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="r_h1">Get retirements in your feed</h1>
   <p class="lede" data-i18n="r_lede">One free feed with every deprecation Microsoft newly adds for Dynamics 365 and Power Platform, plus everything retiring in the next 6 months. Updated every day, so you hear about changes without checking the site.</p>

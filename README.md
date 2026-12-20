@@ -39,3 +39,10 @@ Add a line to `scripts/sources.json` with a `key`, `product`, `family` and the M
 ---
 
 Independent project, not affiliated with Microsoft. Made by the creator of [Dr. CRM](https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec), a free browser toolkit for Dynamics 365.
+
+## Content and licences
+
+- Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The site splits, shortens, merges and dates them, and links every item to its source section.
+- Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies. This project is not affiliated with or endorsed by Microsoft.
+- Fonts (Inter, Space Grotesk: SIL OFL 1.1) and icons (Lucide: ISC) are served from this repository; their licences are in `licenses/`.
+- See the site's [Legal and privacy](https://iyogeshanand.github.io/retirement-radar/legal/) page.
