@@ -51,11 +51,11 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png">
 <link rel="stylesheet" href="${pre}fonts/fonts.css">
-<link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}prefs.js"></script>
+<link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}range.js"></script><script src="${pre}prefs.js"></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="${pre}" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="${pre}" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
 ${body}
 ${H.footer(pre, H.status)}
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
@@ -193,24 +193,25 @@ function comparePage(H, sources) {
     <label><span class="lbl">B</span><select id="cb" aria-label="Second product">${opts}</select></label>
     <label class="chk"><input type="checkbox" id="cpast"> <span data-i18n="cmp_past">Include changes already in effect</span></label>
   </div>
+  ${H.RANGE_UI}
 </div></header>
 <main><div class="wrap"><div class="cmp" id="cmp"><p class="cnt" data-i18n="loading">Loading…</p></div></div></main>
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)},D=[],today=new Date().toISOString().slice(0,10);
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
-  var q=new URLSearchParams(location.search);
+  var q=new URLSearchParams(location.search),R=RRRange.fromUrl();
   function col(p){
-    var mine=D.filter(function(x){return x.p===p}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
+    var mine=D.filter(function(x){return x.p===p&&RRRange.has(x.d,R)}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
     var past=mine.filter(function(x){return x.d&&x.d<today}).sort(function(a,b){return a.d>b.d?-1:1});
-    var list=$("cpast").checked?up.concat(past):up;
+    var list=$("cpast").checked||((R.from||R.to)&&(R.from||"")<today)?up.concat(past):up; // a range reaching into the past shows past items too
     var rows=list.map(function(x){return '<li class="'+(x.d>=today?"f":"p")+'"><span class="d">'+esc(RR.fmtDate(x.d,!!x.m))+'</span><a href="../item/'+esc(x.l)+'/">'+esc(x.t)+'</a></li>'}).join("");
     return '<section><h2>'+esc(p)+'</h2><div class="cmp-k"><div><b class="hot">'+up.length+'</b><span>'+esc(RR.t("cmp_up"))+'</span></div><div><b>'+past.length+'</b><span>'+esc(RR.t("cmp_done"))+'</span></div><div><b>'+mine.length+'</b><span>'+esc(RR.t("cmp_all"))+'</span></div></div>'+
       (rows?'<ol>'+rows+'</ol>':'<p class="cnt">'+esc(RR.t("cmp_none"))+'</p>')+'</section>';
   }
   function draw(){
     var a=$("ca").value,b=$("cb").value;
-    history.replaceState(null,"","?a="+encodeURIComponent(a)+"&b="+encodeURIComponent(b));
+    history.replaceState(null,"","?a="+encodeURIComponent(a)+"&b="+encodeURIComponent(b)+(R.from?"&from="+R.from:"")+(R.to?"&to="+R.to:""));
     $("cmp").innerHTML=col(a)+col(b);
   }
   fetch("../data.json").then(function(r){return r.json()}).then(function(d){
@@ -218,6 +219,7 @@ function comparePage(H, sources) {
     $("ca").value=ps.includes(q.get("a"))?q.get("a"):"Power Platform";
     $("cb").value=ps.includes(q.get("b"))?q.get("b"):"Sales";
     ["ca","cb","cpast"].forEach(function(i){$(i).addEventListener("change",draw)});
+    RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:R,onChange:function(r){R=r;draw()}});
     document.addEventListener("rr-prefs",draw);draw();
   });
 })();

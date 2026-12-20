@@ -4,23 +4,42 @@
   var KEY = "rr-prefs";
   var ACCENTS = [
     ["#ff2e7e", "#fff", "Pink"], ["#3b82f6", "#fff", "Blue"], ["#14b8a6", "#06222e", "Teal"], ["#22c55e", "#06222e", "Green"],
-    ["#f59e0b", "#06222e", "Amber"], ["#f97316", "#fff", "Orange"], ["#8b5cf6", "#fff", "Purple"], ["#ef4444", "#fff", "Red"]
+    ["#f59e0b", "#06222e", "Amber"], ["#f97316", "#06222e", "Orange"], ["#8b5cf6", "#fff", "Purple"], ["#ef4444", "#fff", "Red"]
   ];
   var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
   var OPACITY = [100, 85, 70, 55];
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, size: 2, op: 0, lang: "en", tint: 1 };
+  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 2 };
   var I = window.RR_I18N || { en: {} };
 
   function load() {
     var p = {};
     try { p = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
     try { var old = localStorage.getItem("rr-theme"); if (old && !p.theme) p.theme = old; } catch (e) {}
+    if (p.v !== 2) { delete p.op; p.v = 2; } // saved before glass tiles became the default: take the new default once
     for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
     if (!I[p.lang]) p.lang = "en";
     return p;
   }
   var P = load();
+
+  // Living background on every page: drifting glows, a light that follows the pointer, a radar ping where you click.
+  function bg() {
+    if (document.querySelector(".bgfx")) return;
+    var fx = document.createElement("div"), raf = 0, mx = 0, my = 0;
+    fx.className = "bgfx"; fx.setAttribute("aria-hidden", "true"); fx.innerHTML = '<span class="b1"></span><span class="b2"></span>';
+    document.body.insertBefore(fx, document.body.firstChild);
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (still) return;
+    document.addEventListener("pointermove", function (e) {
+      mx = e.clientX; my = e.clientY;
+      if (!raf) raf = requestAnimationFrame(function () { raf = 0; fx.style.setProperty("--mx", mx + "px"); fx.style.setProperty("--my", my + "px"); });
+    }, { passive: true });
+    document.addEventListener("pointerdown", function (e) {
+      var p = document.createElement("span"); p.className = "ping"; p.style.left = e.clientX + "px"; p.style.top = e.clientY + "px";
+      fx.appendChild(p); setTimeout(function () { p.remove(); }, 1200);
+    }, { passive: true });
+  }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
 
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
@@ -68,6 +87,8 @@
     r.setAttribute("lang", P.lang);
     r.style.setProperty("--hot", a[0]);
     r.style.setProperty("--on-hot", a[1]);
+    // Button colour behind accent-coloured text: darker for white text, lighter for dark text, so it stays readable.
+    r.style.setProperty("--hot-bg", a[1] === "#fff" ? "color-mix(in srgb," + a[0] + " 80%,#000)" : "color-mix(in srgb," + a[0] + " 88%,#fff)");
     r.style.setProperty("--z", (SIZES[P.size] || SIZES[2])[1]);
     r.style.setProperty("--op", (OPACITY[P.op] || 100) + "%");
     if (document.body) {
@@ -124,6 +145,7 @@
   });
 
   apply();
-  document.addEventListener("DOMContentLoaded", apply);
+  document.addEventListener("DOMContentLoaded", function () { bg(); apply(); });
+  if (document.body) bg();
   window.RR = { t: t, esc: esc, locale: locale, fmtDate: fmtDate, fmtTime: fmtTime, translate: translate, lang: function () { return P.lang; } };
 })();

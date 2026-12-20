@@ -6,8 +6,8 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
 // Changes whenever the shared files change, so browsers don't keep an old copy.
-const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
-const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css)(\?v=\w+)?"/g, `$1?v=${V}"`);
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
@@ -60,7 +60,7 @@ function card(x, today, pre = "../") {
 const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months", wk_new: "Newly announced", wk_moved: "Dates Microsoft moved", wk_now: "Took effect this week", wk_next30: "Retiring in the next 30 days" };
 function section(key, list, today, pre = "../") {
   if (!list.length) return "";
-  return `<h2 class="m"><span data-i18n="${key}">${EN[key]}</span> (${list.length})</h2>` + list.map(x => card(x, today, pre)).join("\n");
+  return `<h2 class="m"><span data-i18n="${key}">${EN[key]}</span> (<span class="n">${list.length}</span>)</h2>` + list.map(x => card(x, today, pre)).join("\n");
 }
 
 function productLinks(sources, items, prefix) {
@@ -72,6 +72,26 @@ function productLinks(sources, items, prefix) {
     }).join("") + `</ul>`).join("");
 }
 
+
+// Date range control for pages whose list is already in the HTML (product pages): hides cards outside the range.
+const RANGE_UI = `<div class="row range noprint"><span class="lbl" data-i18n="lbl_dates">Dates</span><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>`;
+const RANGE_JS = `<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},box=document.querySelector("main .wrap"),empty=null;
+  function apply(r){
+    var on=!!(r.from||r.to),shown=0;
+    box.querySelectorAll("article.it").forEach(function(a){var s=a.querySelector("[data-date]"),ok=RRRange.has(s&&s.getAttribute("data-date"),r);a.hidden=!ok;if(ok)shown++});
+    box.querySelectorAll("h2.m").forEach(function(h){var n=0,e=h.nextElementSibling;while(e&&e.tagName==="ARTICLE"){if(!e.hidden)n++;e=e.nextElementSibling}h.hidden=!n;var c=h.querySelector(".n");if(c)c.textContent=n});
+    if(!empty){empty=document.createElement("div");empty.className="empty";empty.setAttribute("data-i18n","dr_none");box.insertBefore(empty,box.firstChild)}
+    empty.textContent=RR.t("dr_none");empty.hidden=!on||shown>0;
+    var u=new URLSearchParams(location.search);r.from?u.set("from",r.from):u.delete("from");r.to?u.set("to",r.to):u.delete("to");
+    history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
+  }
+  var r=RRRange.fromUrl();
+  RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
+  apply(r);
+})();
+</script>`;
 function productPage(src, sources, items, data, today) {
   const mine = items.filter(x => x.p === src.product);
   const up = mine.filter(x => x.d && x.d >= today).sort((a, b) => a.d.localeCompare(b.d));
@@ -97,15 +117,16 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${ogImage}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
+<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../range.js"></script><script src="../prefs.js"></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="../" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="all_products">All products</a> / ${esc(src.family)}</p>
   <h1 data-i18n="p_h1" data-i18n-v='${esc(JSON.stringify({ p: src.full }))}'>${esc(src.full)} deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='${esc(JSON.stringify({ p: esc(src.full), u: up.length, x: past.length, learn: `<a href="${esc(src.url)}">Microsoft Learn</a>`, d: data.updated }))}'>Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
   <div class="row pact noprint"><button class="btn" type="button" onclick="window.print()" data-i18n="print">Print / Save as PDF</button><a class="btn" href="items.csv" download data-i18n="csv">Download CSV</a><a class="btn" href="../calendar/" data-i18n="cal">Calendar</a></div>
+  ${RANGE_UI}
   <a class="promo" href="${DR}"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
 </div></header>
 <main><div class="wrap">
@@ -117,6 +138,7 @@ ${mine.length ? "" : `<div class="empty" data-i18n="p_none">No items found on th
 </div></main>
 <section class="prods"><div class="wrap">${productLinks(sources, items, "../")}</div></section>
 ${footer("../", statusLine(data, items, sources))}
+${RANGE_JS}
 </body></html>
 `;
 }
@@ -163,7 +185,7 @@ function rssPage(list, sources, items, today, data) {
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="../" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="r_h1">Get retirements in your feed</h1>
   <p class="lede" data-i18n="r_lede">One free feed with every deprecation Microsoft newly adds for Dynamics 365 and Power Platform, plus everything retiring in the next 6 months. Updated every day, so you hear about changes without checking the site.</p>
@@ -233,4 +255,4 @@ function buildPages() {
 }
 
 if (require.main === module) buildPages();
-module.exports = { buildPages, bust, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
+module.exports = { buildPages, bust, RANGE_UI, EN, esc, fmt, card, section, productLinks, movedTag, footer, statusLine, SITE, DR };
