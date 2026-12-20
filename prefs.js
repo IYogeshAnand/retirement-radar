@@ -107,6 +107,9 @@
   var panel = null;
   function fill() {
     var h = '<h2>' + esc(t("set_title")) + '</h2>' +
+      '<fieldset><legend>' + esc(t("lang")) + '</legend><div class="opts">' +
+      Object.keys(I).map(function (l) { return '<button type="button" class="opt" data-set="lang" data-val="' + l + '" aria-pressed="' + (P.lang === l) + '" lang="' + l + '">' + esc(I[l]._name) + '</button>'; }).join("") + '</div>' +
+      '<p class="cnt">' + esc(t("lang_note")) + '</p></fieldset>' +
       '<fieldset><legend>' + esc(t("theme")) + '</legend><div class="opts">' +
       ["dark", "light"].map(function (x) { return '<button type="button" class="opt" data-set="theme" data-val="' + x + '" aria-pressed="' + (P.theme === x) + '">' + esc(t(x)) + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("accent")) + '</legend><div class="opts">' +
@@ -117,9 +120,7 @@
       SIZES.map(function (s, i) { return '<button type="button" class="opt" data-set="size" data-val="' + i + '" aria-pressed="' + (P.size === i) + '">' + s[0] + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("cards")) + '</legend><div class="opts">' +
       OPACITY.map(function (o, i) { return '<button type="button" class="opt" data-set="op" data-val="' + i + '" aria-pressed="' + (P.op === i) + '">' + (100 - o) + '%</button>'; }).join("") + '</div></fieldset>' +
-      '<fieldset><legend>' + esc(t("lang")) + '</legend><div class="opts">' +
-      Object.keys(I).map(function (l) { return '<button type="button" class="opt" data-set="lang" data-val="' + l + '" aria-pressed="' + (P.lang === l) + '" lang="' + l + '">' + esc(I[l]._name) + '</button>'; }).join("") + '</div>' +
-      '<p class="cnt">' + esc(t("lang_note")) + '</p></fieldset>' +
+
       '<div class="act"><button type="button" class="btn" data-set="reset">' + esc(t("reset")) + '</button><button type="button" class="btn pri" data-set="close">' + esc(t("close")) + '</button></div>';
     panel.innerHTML = h;
   }
