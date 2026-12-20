@@ -2,21 +2,26 @@
 // Saved in this browser only. Loaded in <head> (after i18n.js) so the page never flashes the wrong look.
 (function () {
   var KEY = "rr-prefs";
+  // A short, curated set that looks good tinted on dark and light. Amber is the site's colour.
   var ACCENTS = [
-    ["#ff2e7e", "#fff", "Pink"], ["#3b82f6", "#fff", "Blue"], ["#14b8a6", "#06222e", "Teal"], ["#22c55e", "#06222e", "Green"],
-    ["#f59e0b", "#06222e", "Amber"], ["#f97316", "#06222e", "Orange"], ["#8b5cf6", "#fff", "Purple"], ["#ef4444", "#fff", "Red"]
+    ["#f5a524", "#1a1405", "Amber"], ["#14b8a6", "#04201c", "Teal"], ["#38bdf8", "#04202e", "Sky"],
+    ["#8b5cf6", "#fff", "Violet"], ["#f43f5e", "#fff", "Rose"], ["#10b981", "#04201a", "Emerald"]
   ];
+  var OLD_ACCENT = [4, 2, 1, 5, 0, 0, 3, 4]; // saved colours from the earlier list of 8 -> nearest in this list
   var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
   var OPACITY = [100, 85, 70, 55];
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 4, size: 2, op: 2, lang: "en", tint: 1, v: 2, cc: "" };
+  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 3, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
   function load() {
     var p = {};
     try { p = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
     try { var old = localStorage.getItem("rr-theme"); if (old && !p.theme) p.theme = old; } catch (e) {}
-    if (p.v !== 2) { delete p.op; p.v = 2; } // saved before glass tiles became the default: take the new default once
+    if (p.v === undefined) delete p.op; // saved before glass tiles became the default: take the new default once
+    if (p.v !== 3 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
+    if (!ACCENTS[p.accent]) delete p.accent;
+    p.v = 3;
     for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
     if (!I[p.lang]) p.lang = "en";
     return p;
@@ -86,8 +91,8 @@
   function apply() {
     var r = document.documentElement, a = ACCENTS[P.accent] || ACCENTS[0];
     r.setAttribute("data-theme", P.theme);
-    // "Match accent": the page background, cards and lines take the accent's colour (Pink keeps the classic look).
-    if (P.tint !== 0 && P.accent !== 0) r.setAttribute("data-tint", ""); else r.removeAttribute("data-tint");
+    // "Match accent": the page background, cards and lines take the accent's colour.
+    if (P.tint !== 0) r.setAttribute("data-tint", ""); else r.removeAttribute("data-tint");
     r.setAttribute("lang", P.lang);
     r.style.setProperty("--hot", a[0]);
     r.style.setProperty("--on-hot", a[1]);
