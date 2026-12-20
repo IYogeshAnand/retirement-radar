@@ -392,3 +392,42 @@ window.RR_I18N = {
   };
   for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
 })(window.RR_I18N);
+
+// Moved-dates alert and compare page.
+(function (I) {
+  var X = {
+    en: { moved_alert: "{n} dates were moved by Microsoft in the last 30 days. See what changed.", cmp_h1: "Compare products", cmp_lede: "Pick two products to see their retirements side by side.", cmp_past: "Include changes already in effect", cmp_up: "still ahead", cmp_done: "already in effect", cmp_all: "tracked", cmp_none: "Nothing to show for this product.", loading: "Loading…" },
+    hi: { moved_alert: "पिछले 30 दिनों में Microsoft ने {n} तारीखें बदलीं। देखें क्या बदला।", cmp_h1: "प्रोडक्ट की तुलना करें", cmp_lede: "दो प्रोडक्ट चुनें और उनके रिटायरमेंट साथ-साथ देखें।", cmp_past: "पहले से लागू बदलाव भी दिखाएँ", cmp_up: "आने वाले", cmp_done: "लागू हो चुके", cmp_all: "कुल", cmp_none: "इस प्रोडक्ट के लिए कुछ नहीं है।", loading: "लोड हो रहा है…" },
+    ro: { moved_alert: "Microsoft a mutat {n} date în ultimele 30 de zile. Vezi ce s-a schimbat.", cmp_h1: "Compară produse", cmp_lede: "Alege două produse pentru a le vedea retragerile alăturat.", cmp_past: "Include schimbările deja în vigoare", cmp_up: "urmează", cmp_done: "deja în vigoare", cmp_all: "urmărite", cmp_none: "Nimic de afișat pentru acest produs.", loading: "Se încarcă…" },
+    de: { moved_alert: "Microsoft hat in den letzten 30 Tagen {n} Termine verschoben. Sieh dir die Änderungen an.", cmp_h1: "Produkte vergleichen", cmp_lede: "Wähle zwei Produkte, um ihre Abkündigungen nebeneinander zu sehen.", cmp_past: "Bereits wirksame Änderungen einbeziehen", cmp_up: "noch offen", cmp_done: "bereits wirksam", cmp_all: "erfasst", cmp_none: "Für dieses Produkt gibt es nichts anzuzeigen.", loading: "Wird geladen…" },
+    fr: { moved_alert: "Microsoft a déplacé {n} dates au cours des 30 derniers jours. Voir ce qui a changé.", cmp_h1: "Comparer des produits", cmp_lede: "Choisissez deux produits pour voir leurs retraits côte à côte.", cmp_past: "Inclure les changements déjà en vigueur", cmp_up: "à venir", cmp_done: "déjà en vigueur", cmp_all: "suivis", cmp_none: "Rien à afficher pour ce produit.", loading: "Chargement…" },
+    ru: { moved_alert: "За последние 30 дней Microsoft перенесла {n} дат. Посмотрите, что изменилось.", cmp_h1: "Сравнить продукты", cmp_lede: "Выберите два продукта, чтобы сравнить их выводы из эксплуатации.", cmp_past: "Показать уже вступившие в силу", cmp_up: "впереди", cmp_done: "уже действуют", cmp_all: "всего", cmp_none: "Для этого продукта ничего нет.", loading: "Загрузка…" }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);
+
+// Page colour setting, disclaimer.
+(function (I) {
+  var X = {
+    en: { tint: "Page colour", tint_on: "Match accent", tint_off: "Accent only", moved_alert: "Date changes by Microsoft in the last 30 days: {n}. See what changed.", f_disc: "Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn." },
+    hi: { tint: "पेज का रंग", tint_on: "मुख्य रंग जैसा", tint_off: "सिर्फ़ मुख्य रंग", moved_alert: "पिछले 30 दिनों में Microsoft द्वारा बदली गई तारीखें: {n}। देखें क्या बदला।", f_disc: "केवल जानकारी के लिए, कोई वारंटी नहीं। इस साइट के आधार पर किसी नुकसान या निर्णय के लिए हम ज़िम्मेदार नहीं हैं; हमेशा Microsoft Learn पर पुष्टि करें।" },
+    ro: { tint: "Culoarea paginii", tint_on: "Ca accentul", tint_off: "Doar accentul", moved_alert: "Date modificate de Microsoft în ultimele 30 de zile: {n}. Vezi ce s-a schimbat.", f_disc: "Doar informativ, fără garanție. Nu răspundem pentru pierderi sau decizii bazate pe acest site; verifică întotdeauna pe Microsoft Learn." },
+    de: { tint: "Seitenfarbe", tint_on: "Wie Akzent", tint_off: "Nur Akzent", moved_alert: "Von Microsoft geänderte Termine in den letzten 30 Tagen: {n}. Änderungen ansehen.", f_disc: "Nur zur Information, ohne Gewähr. Wir haften nicht für Schäden oder Entscheidungen auf Grundlage dieser Seite; prüfe immer Microsoft Learn." },
+    fr: { tint: "Couleur de la page", tint_on: "Comme l'accent", tint_off: "Accent seulement", moved_alert: "Dates modifiées par Microsoft au cours des 30 derniers jours : {n}. Voir ce qui a changé.", f_disc: "À titre informatif, sans garantie. Nous ne sommes pas responsables des pertes ou décisions fondées sur ce site ; vérifiez toujours sur Microsoft Learn." },
+    ru: { tint: "Цвет страницы", tint_on: "Как акцент", tint_off: "Только акцент", moved_alert: "Даты, изменённые Microsoft за последние 30 дней: {n}. Посмотреть изменения.", f_disc: "Только для информации, без гарантий. Мы не отвечаем за убытки или решения на основе этого сайта; всегда проверяйте на Microsoft Learn." }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);
+
+// Last-read time, chart caption.
+(function (I) {
+  var X = {
+    en: { upd_time: "Data last read from Microsoft Learn: {t} (your local time)", cap: "Each mark is one change. Coloured: still ahead. Muted: already in effect." },
+    hi: { upd_time: "Microsoft Learn से डेटा आख़िरी बार पढ़ा गया: {t} (आपके समय अनुसार)", cap: "हर निशान एक बदलाव है। रंगीन: आने वाला। फीका: लागू हो चुका।" },
+    ro: { upd_time: "Date citite ultima dată din Microsoft Learn: {t} (ora ta locală)", cap: "Fiecare semn e o schimbare. Colorat: urmează. Estompat: deja în vigoare." },
+    de: { upd_time: "Daten zuletzt von Microsoft Learn gelesen: {t} (deine Ortszeit)", cap: "Jede Markierung ist eine Änderung. Farbig: steht noch bevor. Gedämpft: bereits wirksam." },
+    fr: { upd_time: "Données lues sur Microsoft Learn le : {t} (votre heure locale)", cap: "Chaque point est un changement. En couleur : à venir. Atténué : déjà en vigueur." },
+    ru: { upd_time: "Данные последний раз получены с Microsoft Learn: {t} (ваше местное время)", cap: "Каждая отметка — одно изменение. Цветные: впереди. Приглушённые: уже действуют." }
+  };
+  for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k];
+})(window.RR_I18N);

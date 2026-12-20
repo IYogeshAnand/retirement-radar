@@ -170,3 +170,21 @@ body::before{content:"";position:absolute;inset:0 0 auto 0;height:1100px;z-index
 .legal h2{font-size:22px;margin:30px 0 8px}.legal p,.legal li{max-width:760px;color:var(--mut)}.legal ol{padding-left:22px}
 @media print{body::before{display:none}body{background:none}}
 .fgrid nav a span{margin-right:.3em}
+.alert{display:flex;align-items:center;gap:4px;margin:14px 0 0;padding:12px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--hot) 45%,var(--line));background:color-mix(in srgb,var(--hot) 10%,var(--card));text-decoration:none;font-weight:500}
+.alert[hidden]{display:none}
+
+/* Compare page */
+.cmp-pick{margin-top:16px;gap:14px}.cmp-pick label{display:flex;align-items:center;gap:8px}
+.cmp-pick select{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;max-width:300px}
+.cmp-pick .chk{font-size:14px;color:var(--mut)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+.cmp section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.cmp h2{font-size:22px;margin-bottom:12px}
+.cmp-k{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.cmp-k div{border:1px solid var(--line);border-radius:12px;padding:8px 10px}.cmp-k b{display:block;font:700 22px "Space Grotesk",sans-serif}.cmp-k span{font-size:12px;color:var(--mut)}
+.cmp ol{margin:0;padding-left:22px}.cmp li{margin:0 0 10px}.cmp li .d{display:block;font-size:12px;font-weight:600;color:var(--hot)}.cmp li.p .d{color:var(--mut)}
+@media (max-width:760px){.cmp{grid-template-columns:1fr}}
+
+/* Whole theme in the accent colour (Settings > Page colour: Match accent) */
+:root[data-tint]{--bg:light-dark(color-mix(in srgb,var(--hot) 9%,#f7f8f9),color-mix(in srgb,var(--hot) 11%,#0c0e11));--card-solid:light-dark(color-mix(in srgb,var(--hot) 3%,#fff),color-mix(in srgb,var(--hot) 13%,#15181c));--line:light-dark(color-mix(in srgb,var(--hot) 30%,#d9dee1),color-mix(in srgb,var(--hot) 32%,#252a2f));--ink:light-dark(#15181b,#f2f4f5);--mut:light-dark(color-mix(in srgb,var(--hot) 22%,#4a545b),color-mix(in srgb,var(--hot) 22%,#aab3b9));--done:light-dark(#5d6870,#8f9aa2);--glow2:color-mix(in srgb,var(--hot) 10%,transparent)}
+.cmp-pick .lbl{min-width:0}
+.disc{color:var(--ink);font-weight:500}

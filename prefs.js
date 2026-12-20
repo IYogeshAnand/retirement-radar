@@ -9,7 +9,7 @@
   var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
   var OPACITY = [100, 85, 70, 55];
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, size: 2, op: 0, lang: "en" };
+  var DEF = { theme: "dark", accent: 0, size: 2, op: 0, lang: "en", tint: 1 };
   var I = window.RR_I18N || { en: {} };
 
   function load() {
@@ -29,6 +29,10 @@
     return s.replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] != null ? vars[k] : m; });
   }
   function locale() { return LOCALES[P.lang] || "en-GB"; }
+  // A UTC time shown in the visitor's own time zone, e.g. "20 Dec 2026, 07:48 IST".
+  function fmtTime(iso) {
+    return new Intl.DateTimeFormat(locale(), { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZoneName: "short" }).format(new Date(iso));
+  }
   function fmtDate(iso, monthOnly) {
     var d = new Date(iso + "T00:00:00Z");
     var o = monthOnly ? { month: "long", year: "numeric", timeZone: "UTC" } : { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" };
@@ -43,6 +47,7 @@
       try { vars = JSON.parse(el.getAttribute("data-i18n-v") || "null"); } catch (e) {}
       if (vars) for (var k in vars) {
         if (/^\d{4}-\d{2}-\d{2}$/.test(vars[k])) vars[k] = fmtDate(vars[k], false);
+        else if (/^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(vars[k])) vars[k] = fmtTime(vars[k]);
         else if (!/_h$/.test(key)) vars[k] = esc(vars[k]);
       }
       if (!((I[P.lang] && I[P.lang][key]) || (I.en && I.en[key]))) continue; // unknown key: keep the page's own text
@@ -58,6 +63,8 @@
   function apply() {
     var r = document.documentElement, a = ACCENTS[P.accent] || ACCENTS[0];
     r.setAttribute("data-theme", P.theme);
+    // "Match accent": the page background, cards and lines take the accent's colour (Pink keeps the classic look).
+    if (P.tint !== 0 && P.accent !== 0) r.setAttribute("data-tint", ""); else r.removeAttribute("data-tint");
     r.setAttribute("lang", P.lang);
     r.style.setProperty("--hot", a[0]);
     r.style.setProperty("--on-hot", a[1]);
@@ -79,6 +86,8 @@
       ["dark", "light"].map(function (x) { return '<button type="button" class="opt" data-set="theme" data-val="' + x + '" aria-pressed="' + (P.theme === x) + '">' + esc(t(x)) + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("accent")) + '</legend><div class="opts">' +
       ACCENTS.map(function (a, i) { return '<button type="button" class="sw" data-set="accent" data-val="' + i + '" aria-pressed="' + (P.accent === i) + '" aria-label="' + a[2] + '" title="' + a[2] + '" style="background:' + a[0] + '"></button>'; }).join("") + '</div></fieldset>' +
+      '<fieldset><legend>' + esc(t("tint")) + '</legend><div class="opts">' +
+      [[1, "tint_on"], [0, "tint_off"]].map(function (o) { return '<button type="button" class="opt" data-set="tint" data-val="' + o[0] + '" aria-pressed="' + ((P.tint !== 0 ? 1 : 0) === o[0]) + '">' + esc(t(o[1])) + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("size")) + '</legend><div class="opts">' +
       SIZES.map(function (s, i) { return '<button type="button" class="opt" data-set="size" data-val="' + i + '" aria-pressed="' + (P.size === i) + '">' + s[0] + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("cards")) + '</legend><div class="opts">' +
@@ -116,5 +125,5 @@
 
   apply();
   document.addEventListener("DOMContentLoaded", apply);
-  window.RR = { t: t, esc: esc, locale: locale, fmtDate: fmtDate, translate: translate, lang: function () { return P.lang; } };
+  window.RR = { t: t, esc: esc, locale: locale, fmtDate: fmtDate, fmtTime: fmtTime, translate: translate, lang: function () { return P.lang; } };
 })();

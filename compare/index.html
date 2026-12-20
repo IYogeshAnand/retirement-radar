@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare Dynamics 365 and Power Platform retirements | Retirement Radar</title>
+<meta name="description" content="Compare the deprecations and retirement dates of two Microsoft Dynamics 365 or Power Platform products side by side.">
+<link rel="canonical" href="https://iyogeshanand.github.io/retirement-radar/compare/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
+<meta property="og:title" content="Compare Dynamics 365 and Power Platform retirements"><meta property="og:description" content="Compare the deprecations and retirement dates of two Microsoft Dynamics 365 or Power Platform products side by side.">
+<meta property="og:url" content="https://iyogeshanand.github.io/retirement-radar/compare/"><meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../style.css?v=985b4f1e"><script src="../i18n.js?v=985b4f1e"></script><script src="../prefs.js?v=985b4f1e"></script>
+
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="cmp_h1">Compare products</h1>
+  <p class="lede" data-i18n="cmp_lede">Pick two products to see their retirements side by side.</p>
+  <div class="row cmp-pick">
+    <label><span class="lbl">A</span><select id="ca" aria-label="First product"><option value="Power Platform">Power Platform</option><option value="Canvas apps">Canvas apps</option><option value="Power Pages">Power Pages</option><option value="Sales">Sales</option><option value="Customer Service">Customer Service</option><option value="Contact Center">Contact Center</option><option value="Field Service">Field Service</option><option value="Customer Insights - Data">Customer Insights - Data</option><option value="Customer Insights - Journeys">Customer Insights - Journeys</option><option value="Project Operations">Project Operations</option><option value="Universal Resource Scheduling">Universal Resource Scheduling</option><option value="Finance">Finance</option><option value="Supply Chain Management">Supply Chain Management</option><option value="Finance &amp; Operations platform">Finance &amp; Operations platform</option><option value="Commerce">Commerce</option><option value="Human Resources">Human Resources</option><option value="Business Central - Base App">Business Central - Base App</option><option value="Business Central - Platform">Business Central - Platform</option><option value="Financial Services accelerator">Financial Services accelerator</option><option value="Healthcare accelerator">Healthcare accelerator</option></select></label>
+    <label><span class="lbl">B</span><select id="cb" aria-label="Second product"><option value="Power Platform">Power Platform</option><option value="Canvas apps">Canvas apps</option><option value="Power Pages">Power Pages</option><option value="Sales">Sales</option><option value="Customer Service">Customer Service</option><option value="Contact Center">Contact Center</option><option value="Field Service">Field Service</option><option value="Customer Insights - Data">Customer Insights - Data</option><option value="Customer Insights - Journeys">Customer Insights - Journeys</option><option value="Project Operations">Project Operations</option><option value="Universal Resource Scheduling">Universal Resource Scheduling</option><option value="Finance">Finance</option><option value="Supply Chain Management">Supply Chain Management</option><option value="Finance &amp; Operations platform">Finance &amp; Operations platform</option><option value="Commerce">Commerce</option><option value="Human Resources">Human Resources</option><option value="Business Central - Base App">Business Central - Base App</option><option value="Business Central - Platform">Business Central - Platform</option><option value="Financial Services accelerator">Financial Services accelerator</option><option value="Healthcare accelerator">Healthcare accelerator</option></select></label>
+    <label class="chk"><input type="checkbox" id="cpast"> <span data-i18n="cmp_past">Include changes already in effect</span></label>
+  </div>
+</div></header>
+<main><div class="wrap"><div class="cmp" id="cmp"><p class="cnt" data-i18n="loading">Loading…</p></div></div></main>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},D=[],today=new Date().toISOString().slice(0,10);
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+  var q=new URLSearchParams(location.search);
+  function col(p){
+    var mine=D.filter(function(x){return x.p===p}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
+    var past=mine.filter(function(x){return x.d&&x.d<today}).sort(function(a,b){return a.d>b.d?-1:1});
+    var list=$("cpast").checked?up.concat(past):up;
+    var rows=list.map(function(x){return '<li class="'+(x.d>=today?"f":"p")+'"><span class="d">'+esc(RR.fmtDate(x.d,!!x.m))+'</span><a href="../item/'+esc(x.l)+'/">'+esc(x.t)+'</a></li>'}).join("");
+    return '<section><h2>'+esc(p)+'</h2><div class="cmp-k"><div><b class="hot">'+up.length+'</b><span>'+esc(RR.t("cmp_up"))+'</span></div><div><b>'+past.length+'</b><span>'+esc(RR.t("cmp_done"))+'</span></div><div><b>'+mine.length+'</b><span>'+esc(RR.t("cmp_all"))+'</span></div></div>'+
+      (rows?'<ol>'+rows+'</ol>':'<p class="cnt">'+esc(RR.t("cmp_none"))+'</p>')+'</section>';
+  }
+  function draw(){
+    var a=$("ca").value,b=$("cb").value;
+    history.replaceState(null,"","?a="+encodeURIComponent(a)+"&b="+encodeURIComponent(b));
+    $("cmp").innerHTML=col(a)+col(b);
+  }
+  fetch("../data.json").then(function(r){return r.json()}).then(function(d){
+    D=d.items;var ps=[...new Set(D.map(function(x){return x.p}))];
+    $("ca").value=ps.includes(q.get("a"))?q.get("a"):"Power Platform";
+    $("cb").value=ps.includes(q.get("b"))?q.get("b"):"Sales";
+    ["ca","cb","cpast"].forEach(function(i){$(i).addEventListener("change",draw)});
+    document.addEventListener("rr-prefs",draw);draw();
+  });
+})();
+</script>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
+      <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
+      <p class="fupd" data-i18n="upd" data-i18n-v='{&quot;a&quot;:&quot;20 Dec 2026&quot;,&quot;b&quot;:&quot;18 Dec 2026&quot;,&quot;n&quot;:456,&quot;s&quot;:20}'>Checked 20 Dec 2026. Last change found 18 Dec 2026. 456 items from 20 Microsoft Learn pages.</p><p class="fupd" data-ic="history" data-i18n="upd_time" data-i18n-v='{&quot;t&quot;:&quot;2026-12-20T08:14Z&quot;}'>Data last read from Microsoft Learn: 2026-12-20 08:14 UTC (your local time)</p></div>
+    <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
+      <a href="../this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="../compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="../calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="../embed/" data-ic="code" data-i18n="embed">Embed</a><a href="../all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
+    <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
+      <a href="https://github.com/IYogeshAnand/retirement-radar/issues/new" data-ic="bug" data-i18n="f_issue">Report a problem</a><a href="https://github.com/IYogeshAnand/retirement-radar" data-ic="git-branch" data-i18n="source">Source on GitHub</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-ic="puzzle" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="../legal/" data-ic="scale" data-i18n="f_legal">Legal and privacy</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author" data-ic="user"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
+  </div>
+  <div class="fbase">
+    <p class="disc" data-ic="scale"><span data-i18n="f_disc">Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn.</span> <a href="../legal/" data-i18n="f_legal">Legal and privacy</a></p>
+    <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
+    <p>© 2026 Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
+  </div>
+</div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
+</body></html>

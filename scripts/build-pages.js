@@ -20,11 +20,12 @@ function footer(pre, status, extra = "") {
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       ${status}${extra}</div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="${pre}this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="${pre}calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-ic="code" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
+      <a href="${pre}this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="${pre}compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="${pre}embed/" data-ic="code" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="${REPO_URL}/issues/new" data-ic="bug" data-i18n="f_issue">Report a problem</a><a href="${REPO_URL}" data-ic="git-branch" data-i18n="source">Source on GitHub</a><a href="${DR}" data-ic="puzzle" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-ic="scale" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-ic="user"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
   <div class="fbase">
+    <p class="disc" data-ic="scale"><span data-i18n="f_disc">Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn.</span> <a href="${pre}legal/" data-i18n="f_legal">Legal and privacy</a></p>
     <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
     <p>© ${new Date().getFullYear()} Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
   </div>
@@ -33,7 +34,8 @@ function footer(pre, status, extra = "") {
 const dShort = iso => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "-";
 function statusLine(data, items, sources) {
   const v = { a: dShort(data.checked), b: dShort(data.updated), n: items.length, s: sources.length };
-  return `<p class="fupd" data-i18n="upd" data-i18n-v='${esc(JSON.stringify(v))}'>Checked ${v.a}. Last change found ${v.b}. ${v.n} items from ${v.s} Microsoft Learn pages.</p>`;
+  const at = data.checkedAt ? `<p class="fupd" data-ic="history" data-i18n="upd_time" data-i18n-v='${esc(JSON.stringify({ t: data.checkedAt }))}'>Data last read from Microsoft Learn: ${data.checkedAt.replace("T", " ").replace("Z", " UTC")} (your local time)</p>` : "";
+  return `<p class="fupd" data-i18n="upd" data-i18n-v='${esc(JSON.stringify(v))}'>Checked ${v.a}. Last change found ${v.b}. ${v.n} items from ${v.s} Microsoft Learn pages.</p>` + at;
 }
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -76,6 +78,7 @@ function productPage(src, sources, items, data, today) {
   const past = mine.filter(x => x.d && x.d < today).sort((a, b) => b.d.localeCompare(a.d));
   const none = mine.filter(x => !x.d);
   const url = SITE + src.slug + "/";
+  const ogImage = fs.existsSync(path.join(ROOT, "og", src.slug + ".png")) ? `og/${src.slug}.png` : "og.png"; // made by scripts/make-og.mjs
   const title = `${src.full} deprecations and retirement dates`;
   const next = up[0] ? ` Next: ${up[0].t} (${fmt(up[0])}).` : "";
   const desc = `${mine.length} ${src.full} deprecations, removals and retirements with dates, from Microsoft Learn. ${up.length} still ahead.${next} Updated daily.`.slice(0, 300);
@@ -91,7 +94,7 @@ function productPage(src, sources, items, data, today) {
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${ogImage}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>

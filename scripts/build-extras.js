@@ -155,7 +155,7 @@ function legalPage(H) {
 <li>Item titles and summaries are taken from Microsoft Learn documentation pages listed under "Pages we read" on the home page. That documentation is © Microsoft Corporation and is published by Microsoft under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licence.</li>
 <li>Changes we make: we split the pages into separate items, shorten summaries, merge sub-sections into the item they belong to, and work out a single date per item. Every item links to the exact Microsoft Learn section it came from.</li>
 <li>No endorsement by Microsoft is implied. Microsoft Learn remains the authoritative source; always check it before making decisions.</li>
-<li>The site's own code, design and the date calculations are by Yogesh Anand. The source code is public on <a href="${REPO}">GitHub</a>.</li>
+<li>The site's own code, design and the date calculations are by Yogesh Anand. The source code is public on <a href="${REPO}">GitHub</a> under the <a href="${REPO}/blob/main/LICENSE">MIT licence</a>; that licence does not cover Microsoft's text.</li>
 </ol>
 <h2>3. Trademarks</h2>
 <p>Microsoft, Dynamics 365, Power Platform, Power Apps, Power Automate, Power BI, Copilot, Dataverse and Business Central are trademarks of the Microsoft group of companies. They are used here only to name the products the information is about.</p>
@@ -179,6 +179,50 @@ function legalPage(H) {
 <p class="cnt">Last updated 20 December 2026.</p>
 </div></main>`;
   return shell(H, { pre: "../", title: "Legal and privacy - Retirement Radar", desc: "Content licence (Microsoft Learn, CC BY 4.0), trademarks, no-warranty notice and privacy for Retirement Radar.", url: H.SITE + "legal/", body });
+}
+
+// ---------- compare ----------
+// Two products side by side. Runs in the browser from data.json; ?a=&b= keeps the choice in the link.
+function comparePage(H, sources) {
+  const opts = sources.map(s => `<option value="${H.esc(s.product)}">${H.esc(s.product)}</option>`).join("");
+  const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
+  <h1 data-i18n="cmp_h1">Compare products</h1>
+  <p class="lede" data-i18n="cmp_lede">Pick two products to see their retirements side by side.</p>
+  <div class="row cmp-pick">
+    <label><span class="lbl">A</span><select id="ca" aria-label="First product">${opts}</select></label>
+    <label><span class="lbl">B</span><select id="cb" aria-label="Second product">${opts}</select></label>
+    <label class="chk"><input type="checkbox" id="cpast"> <span data-i18n="cmp_past">Include changes already in effect</span></label>
+  </div>
+</div></header>
+<main><div class="wrap"><div class="cmp" id="cmp"><p class="cnt" data-i18n="loading">Loading…</p></div></div></main>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},D=[],today=new Date().toISOString().slice(0,10);
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+  var q=new URLSearchParams(location.search);
+  function col(p){
+    var mine=D.filter(function(x){return x.p===p}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
+    var past=mine.filter(function(x){return x.d&&x.d<today}).sort(function(a,b){return a.d>b.d?-1:1});
+    var list=$("cpast").checked?up.concat(past):up;
+    var rows=list.map(function(x){return '<li class="'+(x.d>=today?"f":"p")+'"><span class="d">'+esc(RR.fmtDate(x.d,!!x.m))+'</span><a href="../item/'+esc(x.l)+'/">'+esc(x.t)+'</a></li>'}).join("");
+    return '<section><h2>'+esc(p)+'</h2><div class="cmp-k"><div><b class="hot">'+up.length+'</b><span>'+esc(RR.t("cmp_up"))+'</span></div><div><b>'+past.length+'</b><span>'+esc(RR.t("cmp_done"))+'</span></div><div><b>'+mine.length+'</b><span>'+esc(RR.t("cmp_all"))+'</span></div></div>'+
+      (rows?'<ol>'+rows+'</ol>':'<p class="cnt">'+esc(RR.t("cmp_none"))+'</p>')+'</section>';
+  }
+  function draw(){
+    var a=$("ca").value,b=$("cb").value;
+    history.replaceState(null,"","?a="+encodeURIComponent(a)+"&b="+encodeURIComponent(b));
+    $("cmp").innerHTML=col(a)+col(b);
+  }
+  fetch("../data.json").then(function(r){return r.json()}).then(function(d){
+    D=d.items;var ps=[...new Set(D.map(function(x){return x.p}))];
+    $("ca").value=ps.includes(q.get("a"))?q.get("a"):"Power Platform";
+    $("cb").value=ps.includes(q.get("b"))?q.get("b"):"Sales";
+    ["ca","cb","cpast"].forEach(function(i){$(i).addEventListener("change",draw)});
+    document.addEventListener("rr-prefs",draw);draw();
+  });
+})();
+</script>`;
+  return shell(H, { pre: "../", title: "Compare Dynamics 365 and Power Platform retirements", desc: "Compare the deprecations and retirement dates of two Microsoft Dynamics 365 or Power Platform products side by side.", url: H.SITE + "compare/", body });
 }
 // ---------- calendar page ----------
 function calendarPage(H, sources, items) {
@@ -258,9 +302,10 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${H.SITE}sitemap.xml\n`);
   write("this-week/index.html", weekPage(H, items, today));
   write("legal/index.html", legalPage(H));
+  write("compare/index.html", comparePage(H, sources));
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
-  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
   return { urls, items: n };
 }
 

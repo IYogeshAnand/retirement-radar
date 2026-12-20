@@ -94,7 +94,9 @@ async function main() {
   }
 
   const changed = JSON.stringify(unique) !== JSON.stringify(old.items) || JSON.stringify(status) !== JSON.stringify(old.sources);
-  const out = { updated: changed ? today : old.updated || today, checked: today, sources: status, items: unique };
+  // checkedAt: exact time of this run (UTC); pages show it in each visitor's own time zone.
+  const checkedAt = offline || fromDir ? old.checkedAt || null : new Date().toISOString().slice(0, 16) + "Z";
+  const out = { updated: changed ? today : old.updated || today, checked: today, checkedAt, sources: status, items: unique };
   fs.writeFileSync(DATA, JSON.stringify(out, null, 0) + "\n");
 
   buildPages();

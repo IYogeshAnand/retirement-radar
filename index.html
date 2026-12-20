@@ -15,10 +15,10 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=0b528ed4"><script src="i18n.js?v=0b528ed4"></script><script src="prefs.js?v=0b528ed4"></script></head><body>
+<link rel="stylesheet" href="style.css?v=985b4f1e"><script src="i18n.js?v=985b4f1e"></script><script src="prefs.js?v=985b4f1e"></script></head><body>
 
 <header><div class="wrap">
-  <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <h1 id="headline" data-i18n="h1">What Microsoft is retiring in Dynamics 365 and Power Platform</h1>
   <p class="lede" data-i18n="lede">Every deprecation Microsoft lists on Learn, for every Dynamics 365 app and Power Platform, on one timeline. Pick the products you work with. Checked every day.</p>
 </div></header>
@@ -33,13 +33,14 @@
 
 <section class="hero"><div class="wrap">
   <div class="chart"><svg id="tl" role="img" aria-label="Timeline of deprecation dates around today"></svg>
-    <div class="cap"><span data-i18n="cap">Each mark is one change. Coloured: still ahead. Blue: already in effect.</span><span id="range"></span></div></div>
+    <div class="cap"><span data-i18n="cap">Each mark is one change. Coloured: still ahead. Muted: already in effect.</span><span id="range"></span></div></div>
   <div class="k">
     <div><b class="hot" id="kNext">-</b><span id="kNextL">coming up</span></div>
     <div><b id="k90">-</b><span data-i18n="k_90">took effect in the last 90 days</span></div>
     <div><b id="kNew">-</b><span data-i18n="k_new">newly announced in the last 14 days</span></div>
     <div><b id="kAll">-</b><span id="kAllL">changes tracked</span></div>
   </div>
+  <a class="alert" id="movedAlert" href="this-week/" data-ic="history" hidden></a>
   <a class="promo" href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
 </div></section>
 
@@ -104,13 +105,14 @@
   <div class="fgrid">
     <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
-      <p class="fupd" id="upd">Loading data…</p><details><summary data-i18n="pages_read">Pages we read</summary><ul id="srcs"></ul></details></div>
+      <p class="fupd" id="upd">Loading data…</p><p class="fupd" id="updAt" data-ic="history" hidden></p><details><summary data-i18n="pages_read">Pages we read</summary><ul id="srcs"></ul></details></div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
+      <a href="this-week/" data-ic="calendar-clock" data-i18n="wk_h1">What changed this week</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="all.csv" download data-ic="download" data-i18n="csv">Download CSV</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="https://github.com/IYogeshAnand/retirement-radar/issues/new" data-ic="bug" data-i18n="f_issue">Report a problem</a><a href="https://github.com/IYogeshAnand/retirement-radar" data-ic="git-branch" data-i18n="source">Source on GitHub</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-ic="puzzle" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="legal/" data-ic="scale" data-i18n="f_legal">Legal and privacy</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author" data-ic="user"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
   <div class="fbase">
+    <p class="disc" data-ic="scale"><span data-i18n="f_disc">Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn.</span> <a href="legal/" data-i18n="f_legal">Legal and privacy</a></p>
     <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
     <p>© 2026 Yogesh Anand. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
   </div>
@@ -209,6 +211,9 @@ function stats(){
   $("kNew").textContent=S.filter(x=>x.fresh).length;
   $("kAll").textContent=S.length;
   $("kAllL").textContent=st.p.length?T("k_all_mine"):T("k_all");
+  const ago=new Date(today-30*864e5).toISOString().slice(0,10);
+  const mv=S.filter(x=>(x.h||[]).some(m=>m.on>=ago)).length,al=$("movedAlert");
+  al.hidden=!mv;al.textContent=mv?T("moved_alert",{n:mv}):"";
 }
 
 const svg=$("tl");
@@ -234,6 +239,7 @@ function footer(){
   if(!DATA)return;
   const dt=s=>s?RR.fmtDate(s,false):"-";
   $("upd").textContent=T("upd",{a:dt(DATA.checked),b:dt(DATA.updated),n:D.length,s:SRC.length});
+  $("updAt").hidden=!DATA.checkedAt;if(DATA.checkedAt)$("updAt").textContent=T("upd_time",{t:RR.fmtTime(DATA.checkedAt)});
   $("srcs").innerHTML=SRC.map(s=>`<li${s.ok?"":` class="bad"`}><a href="${esc(s.url)}">${esc(s.product)}</a>: ${esc(T("items_n",{n:s.count}))}${s.learnUpdated?esc(T("src_upd",{d:dt(s.learnUpdated)})):""}${s.ok?"":esc(T("src_bad"))}</li>`).join("");
 }
 function all(){if(!DATA)return;stats();render();draw();footer()}
