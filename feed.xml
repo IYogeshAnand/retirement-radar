@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Retirement Radar - Dynamics 365 and Power Platform deprecations</title>
-<link>https://iyogeshanand.github.io/retirement-radar/</link>
-<atom:link href="https://iyogeshanand.github.io/retirement-radar/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://retirementradar.dev/</link>
+<atom:link href="https://retirementradar.dev/feed.xml" rel="self" type="application/rss+xml"/>
 <description>New deprecations and retirements from Microsoft Learn, plus everything retiring in the next 6 months. Checked every day.</description>
 <language>en</language>
 <lastBuildDate>Fri, 18 Dec 2026 06:00:00 GMT</lastBuildDate>

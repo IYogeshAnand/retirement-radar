@@ -10,7 +10,7 @@ const { buildPages } = require("./build-pages");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data.json");
-const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
+const SITE = process.env.SITE_URL || "https://retirementradar.dev/";
 const sources = JSON.parse(fs.readFileSync(path.join(__dirname, "sources.json"), "utf8"));
 const fromDir = process.argv.includes("--from") ? process.argv[process.argv.indexOf("--from") + 1] : null;
 

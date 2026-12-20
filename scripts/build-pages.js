@@ -5,7 +5,7 @@ const path = require("path");
 const C = require("../countries.js");
 
 const ROOT = path.join(__dirname, "..");
-const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
+const SITE = process.env.SITE_URL || "https://retirementradar.dev/";
 // style.css imports icons.css: give that import the icons' own version so a new icon is never served from an old copy.
 {
   const iv = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "icons.css"))).digest("hex").slice(0, 8);
