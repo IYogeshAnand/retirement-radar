@@ -149,7 +149,23 @@
   });
 
   apply();
-  document.addEventListener("DOMContentLoaded", function () { bg(); apply(); });
+  // On every page: a "Follow & contact" link at the top that jumps to the footer, and a "Back to top" button once you scroll.
+  function nav() {
+    var foot = document.querySelector("footer"), tools = document.querySelector(".brand .tools");
+    if (!foot || document.querySelector(".to-foot")) return;
+    foot.id = foot.id || "contact";
+    var smooth = !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) ? "smooth" : "auto";
+    if (tools) {
+      var a = document.createElement("a"); a.className = "rss to-foot"; a.href = "#" + foot.id; a.setAttribute("data-ic", "bell"); a.setAttribute("data-i18n", "follow");
+      a.textContent = t("follow"); a.addEventListener("click", function (e) { e.preventDefault(); foot.scrollIntoView({ behavior: smooth }); foot.setAttribute("tabindex", "-1"); foot.focus({ preventScroll: true }); });
+      tools.insertBefore(a, tools.firstChild);
+    }
+    var up = document.createElement("button"); up.type = "button"; up.className = "to-top"; up.setAttribute("data-ic", "arrow-up"); up.setAttribute("data-i18n", "to_top"); up.textContent = t("to_top"); up.hidden = true;
+    up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: smooth }); var h = document.querySelector("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } });
+    document.body.appendChild(up);
+    var on = function () { up.hidden = window.scrollY < 600; }; window.addEventListener("scroll", on, { passive: true }); on();
+  }
+  document.addEventListener("DOMContentLoaded", function () { bg(); nav(); apply(); });
   if (document.body) bg();
   window.RR = {
     country: function () { return P.cc || ""; },

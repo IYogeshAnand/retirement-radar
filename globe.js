@@ -6,13 +6,13 @@
   function start() {
     var fx = document.querySelector(".bgfx");
     if (!fx || fx.querySelector("canvas")) return;
-    var cv = document.createElement("canvas"), ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var cv = document.createElement("canvas"), ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     cv.className = "globe"; fx.appendChild(cv);
     var R = 0, W = 0, H = 0, rot = -1.2, tilt = 0.32, col = "#ff2e7e", last = 0;
     var pts = [];
     for (var i = 0; i < LAND.length; i += 2) { var la = LAND[i] / 2 * Math.PI / 180, lo = LAND[i + 1] / 2 * Math.PI / 180; pts.push([Math.cos(la), Math.sin(la), lo]); }
     function size() {
-      var s = Math.min(Math.max(window.innerWidth * 0.62, 420), 980);
+      var s = Math.min(Math.max(window.innerWidth, window.innerHeight) * 0.98, 1700); // fills the screen behind everything
       W = H = s; R = s * 0.46;
       cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

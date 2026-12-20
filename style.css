@@ -1,4 +1,4 @@
-@import url(icons.css?v=fc65c158);
+@import url(icons.css?v=b1271466);
 :root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card-solid:light-dark(#ffffff,#0b2f3d);--card:color-mix(in srgb,var(--card-solid) var(--op,100%),transparent);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e;--on-hot:#fff;--soon:light-dark(color-mix(in srgb,var(--hot) 75%,#000),color-mix(in srgb,var(--hot) 70%,#fff));--done:light-dark(#2f6f86,#6fb3c9)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -295,3 +295,42 @@ body.db-loading .dcard,body.db-loading .dbtiles{opacity:.55;transition:opacity .
 }
 @keyframes rr-shine{0%,55%{left:-60%}85%,100%{left:130%}}
 @keyframes rr-drop{0%,60%,100%{transform:translateY(0)}75%{transform:translateY(3px)}}
+
+/* Globe fills the whole page, centred, behind every page */
+.bgfx .globe{left:50%;top:50%;right:auto;transform:translate(-50%,-50%);opacity:.42}
+@media (max-width:760px){.bgfx .globe{left:50%;top:50%;right:auto;opacity:.3}}
+/* Filter bar: no band of its own, the background shows; only the controls themselves are solid */
+.ctl{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important}
+.ctl .chip,.ctl .pick,.ctl .btn:not(.pri),.ctl .search input[type=search],.ctl .dt input,.ctl .dt select,.dbf .chip,.dbf .btn:not(.pri),.dbf .dt input,.dbf .dt select{background:var(--card-solid)!important}
+.ctl .seg .chip[aria-pressed=true]{background:var(--hot-bg)!important}
+.ctl .lbl,.ctl .dt>span,.dbf .lbl,.dbf .dt>span{background:var(--card-solid);padding:4px 10px;border-radius:999px;min-width:0}
+/* Download button: stays in place but keeps gently moving (up and down, a little forward and back) */
+@media (prefers-reduced-motion:no-preference){
+  .btn.cta-dl{animation:rr-float 2.4s ease-in-out infinite}
+  .btn.cta-dl:hover{animation-play-state:paused}
+}
+@keyframes rr-float{0%,100%{transform:translateY(0) scale(1) rotate(0)}25%{transform:translateY(-3px) scale(1.03) rotate(-1deg)}50%{transform:translateY(0) scale(1)}75%{transform:translateY(2px) scale(.98) rotate(1deg)}}
+/* Without its own band the filter bar would overlap the list while scrolling, so it now scrolls with the page. */
+.ctl{position:static!important}
+
+/* Back to top (appears after scrolling) */
+.to-top{position:fixed;right:22px;bottom:22px;z-index:40;display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card-solid);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.to-top:hover{border-color:color-mix(in srgb,var(--hot) 55%,var(--line));transform:translateY(-2px)}
+@media (max-width:600px){.to-top{right:12px;bottom:12px;padding:0 12px}}
+@media print{.to-top{display:none}}
+footer:focus{outline:none}
+@media (max-width:600px){.brand .tools a.rss.to-foot{display:inline-flex}}
+
+/* Header links as buttons, like Settings */
+.brand .tools a.rss{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card-solid);color:var(--ink);text-decoration:none;font:500 13px Inter,sans-serif}
+.brand .tools a.rss:hover{border-color:color-mix(in srgb,var(--hot) 55%,var(--line))}
+.brand .tools{gap:10px}
+/* Dashboard: filled, glitter sweep, gentle movement in place (same as the download button) */
+.brand .tools a.dash{position:relative;overflow:hidden;background:var(--hot-bg);border-color:var(--hot-bg);color:var(--on-hot);font-weight:600;box-shadow:0 6px 18px color-mix(in srgb,var(--hot) 30%,transparent)}
+.brand .tools a.dash::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){
+  .brand .tools a.dash{animation:rr-float 2.4s ease-in-out infinite}
+  .brand .tools a.dash::after{animation:rr-shine 3.2s ease-in-out infinite}
+  .brand .tools a.dash:hover{animation-play-state:paused}
+}
+@media (max-width:600px){.brand .tools a.rss.dash{display:inline-flex}}
