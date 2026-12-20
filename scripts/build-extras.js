@@ -51,7 +51,7 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png">
 <link rel="stylesheet" href="${pre}fonts/fonts.css">
-<link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}range.js"></script><script src="${pre}prefs.js"></script>
+<link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}range.js"></script><script src="${pre}countries.js"></script><script src="${pre}prefs.js"></script><script src="${pre}globe.js" defer></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
 </head><body>
 <header><div class="wrap">
@@ -164,7 +164,7 @@ function legalPage(H) {
 <h2>5. Privacy</h2>
 <ol>
 <li>No accounts, no sign-up, no advertising and no tracking cookies.</li>
-<li>Your settings (theme, colour, text size, language and chosen products) are saved only in your own browser's local storage. They never leave your device; clear your browser data to remove them.</li>
+<li>Your settings (theme, colour, text size, language, region and chosen products) are saved only in your own browser's local storage (no cookies are needed). They never leave your device; clear your browser data to remove them.</li>
 <li>Fonts and icons are served from this site, so your browser makes no requests to font or icon providers.</li>
 <li>The site is hosted on GitHub Pages. GitHub may log technical data such as IP addresses to run and secure the service; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
 <li>Links to Microsoft Learn, LinkedIn, GitHub and the Chrome Web Store take you to those sites, which have their own privacy policies.</li>
@@ -173,6 +173,8 @@ function legalPage(H) {
 <ol>
 <li>Inter and Space Grotesk fonts, <a href="../licenses/LICENSE-Inter.txt">SIL Open Font License 1.1</a> (<a href="../licenses/LICENSE-SpaceGrotesk.txt">Space Grotesk</a>).</li>
 <li>Lucide icons, <a href="../licenses/LICENSE-Lucide.txt">ISC License</a>.</li>
+<li>Globe outline from <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain) via world-atlas, <a href="../licenses/LICENSE-world-atlas.txt">ISC License</a>.</li>
+<li>Region filter: the site reads country names and codes in Microsoft's text to tag country-specific items. This can miss or over-match; check the linked Microsoft page.</li>
 </ol>
 <h2>7. Contact</h2>
 <p>Questions, corrections or takedown requests: open an issue on <a href="${REPO}/issues/new">GitHub</a> or contact <a href="https://www.linkedin.com/in/yogesh-a-07039071/">Yogesh Anand on LinkedIn</a>.</p>
@@ -202,7 +204,7 @@ function comparePage(H, sources) {
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
   var q=new URLSearchParams(location.search),R=RRRange.fromUrl();
   function col(p){
-    var mine=D.filter(function(x){return x.p===p&&RRRange.has(x.d,R)}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
+    var mine=D.filter(function(x){return x.p===p&&RRRange.has(x.d,R)&&RRCountries.fits(RRCountries.detect(x.t+" "+x.s),RR.country())}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
     var past=mine.filter(function(x){return x.d&&x.d<today}).sort(function(a,b){return a.d>b.d?-1:1});
     var list=$("cpast").checked||((R.from||R.to)&&(R.from||"")<today)?up.concat(past):up; // a range reaching into the past shows past items too
     var rows=list.map(function(x){return '<li class="'+(x.d>=today?"f":"p")+'"><span class="d">'+esc(RR.fmtDate(x.d,!!x.m))+'</span><a href="../item/'+esc(x.l)+'/">'+esc(x.t)+'</a></li>'}).join("");
@@ -220,6 +222,7 @@ function comparePage(H, sources) {
     $("cb").value=ps.includes(q.get("b"))?q.get("b"):"Sales";
     ["ca","cb","cpast"].forEach(function(i){$(i).addEventListener("change",draw)});
     RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:R,onChange:function(r){R=r;draw()}});
+    RRCountries.fill($("cc"));$("cc").addEventListener("change",function(e){RR.setCountry(e.target.value)});document.addEventListener("rr-prefs",function(){RRCountries.fill($("cc"))});
     document.addEventListener("rr-prefs",draw);draw();
   });
 })();

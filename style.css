@@ -1,4 +1,4 @@
-@import url(icons.css);
+@import url(icons.css?v=190f4076);
 :root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card-solid:light-dark(#ffffff,#0b2f3d);--card:color-mix(in srgb,var(--card-solid) var(--op,100%),transparent);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e;--on-hot:#fff;--soon:light-dark(color-mix(in srgb,var(--hot) 75%,#000),color-mix(in srgb,var(--hot) 70%,#fff));--done:light-dark(#2f6f86,#6fb3c9)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -191,7 +191,6 @@ html{background:var(--bg)}
 body{position:relative;isolation:isolate}
 .bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .bgfx::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 30%,transparent 85%);mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 30%,transparent 85%)}
-.bgfx::after{content:"";position:absolute;inset:0;background:radial-gradient(520px circle at var(--mx,70%) var(--my,15%),color-mix(in srgb,var(--hot) 13%,transparent),transparent 65%);transition:opacity .4s}
 .bgfx .b1,.bgfx .b2{position:absolute;width:62vmax;height:62vmax;border-radius:50%;filter:blur(60px);opacity:.55}
 .bgfx .b1{left:-22vmax;top:-26vmax;background:radial-gradient(circle,var(--glow1),transparent 65%);animation:rr-drift1 38s ease-in-out infinite alternate}
 .bgfx .b2{right:-24vmax;top:-10vmax;background:radial-gradient(circle,var(--glow2),transparent 65%);animation:rr-drift2 46s ease-in-out infinite alternate}
@@ -248,3 +247,13 @@ body{position:relative;isolation:isolate}
 .cmp li .d{color:var(--soon)}
 .fgrid h3{opacity:1;color:var(--mut)}
 .k b.hot{color:var(--soon)}
+
+/* Globe and glitter */
+.bgfx .globe{position:absolute;right:-8vw;top:8vh;opacity:.55}
+@media (max-width:760px){.bgfx .globe{right:-30vw;top:30vh;opacity:.35}}
+.bgfx .spark{position:absolute;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--hot);box-shadow:0 0 8px 2px color-mix(in srgb,var(--hot) 60%,transparent);animation:rr-spark .75s ease-out forwards}
+@keyframes rr-spark{0%{transform:scale(1);opacity:.9}100%{transform:translateY(10px) scale(.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.bgfx .spark{display:none}}
+/* Icons that fail to load stay invisible instead of showing a square */
+.tag.cc::before{opacity:.7}
+.dt select{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}

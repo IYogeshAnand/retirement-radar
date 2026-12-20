@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://iyogeshanand.github.io/retirement-radar/compare/"><meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css?v=0b2b3946"><script src="../i18n.js?v=0b2b3946"></script><script src="../range.js?v=0b2b3946"></script><script src="../prefs.js?v=0b2b3946"></script>
+<link rel="stylesheet" href="../style.css?v=fcb8664b"><script src="../i18n.js?v=fcb8664b"></script><script src="../range.js?v=fcb8664b"></script><script src="../countries.js?v=fcb8664b"></script><script src="../prefs.js?v=fcb8664b"></script><script src="../globe.js?v=fcb8664b" defer></script>
 
 </head><body>
 <header><div class="wrap">
@@ -21,7 +21,7 @@
     <label><span class="lbl">B</span><select id="cb" aria-label="Second product"><option value="Power Platform">Power Platform</option><option value="Canvas apps">Canvas apps</option><option value="Power Pages">Power Pages</option><option value="Sales">Sales</option><option value="Customer Service">Customer Service</option><option value="Contact Center">Contact Center</option><option value="Field Service">Field Service</option><option value="Customer Insights - Data">Customer Insights - Data</option><option value="Customer Insights - Journeys">Customer Insights - Journeys</option><option value="Project Operations">Project Operations</option><option value="Universal Resource Scheduling">Universal Resource Scheduling</option><option value="Finance">Finance</option><option value="Supply Chain Management">Supply Chain Management</option><option value="Finance &amp; Operations platform">Finance &amp; Operations platform</option><option value="Commerce">Commerce</option><option value="Human Resources">Human Resources</option><option value="Business Central - Base App">Business Central - Base App</option><option value="Business Central - Platform">Business Central - Platform</option><option value="Financial Services accelerator">Financial Services accelerator</option><option value="Healthcare accelerator">Healthcare accelerator</option></select></label>
     <label class="chk"><input type="checkbox" id="cpast"> <span data-i18n="cmp_past">Include changes already in effect</span></label>
   </div>
-  <div class="row range noprint"><span class="lbl" data-i18n="lbl_dates">Dates</span><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
+  <div class="row range noprint"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
 </div></header>
 <main><div class="wrap"><div class="cmp" id="cmp"><p class="cnt" data-i18n="loading">Loading…</p></div></div></main>
 <script>
@@ -30,7 +30,7 @@
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
   var q=new URLSearchParams(location.search),R=RRRange.fromUrl();
   function col(p){
-    var mine=D.filter(function(x){return x.p===p&&RRRange.has(x.d,R)}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
+    var mine=D.filter(function(x){return x.p===p&&RRRange.has(x.d,R)&&RRCountries.fits(RRCountries.detect(x.t+" "+x.s),RR.country())}),up=mine.filter(function(x){return x.d&&x.d>=today}).sort(function(a,b){return a.d<b.d?-1:1});
     var past=mine.filter(function(x){return x.d&&x.d<today}).sort(function(a,b){return a.d>b.d?-1:1});
     var list=$("cpast").checked||((R.from||R.to)&&(R.from||"")<today)?up.concat(past):up; // a range reaching into the past shows past items too
     var rows=list.map(function(x){return '<li class="'+(x.d>=today?"f":"p")+'"><span class="d">'+esc(RR.fmtDate(x.d,!!x.m))+'</span><a href="../item/'+esc(x.l)+'/">'+esc(x.t)+'</a></li>'}).join("");
@@ -48,6 +48,7 @@
     $("cb").value=ps.includes(q.get("b"))?q.get("b"):"Sales";
     ["ca","cb","cpast"].forEach(function(i){$(i).addEventListener("change",draw)});
     RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:R,onChange:function(r){R=r;draw()}});
+    RRCountries.fill($("cc"));$("cc").addEventListener("change",function(e){RR.setCountry(e.target.value)});document.addEventListener("rr-prefs",function(){RRCountries.fill($("cc"))});
     document.addEventListener("rr-prefs",draw);draw();
   });
 })();

@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://iyogeshanand.github.io/retirement-radar/financial-services-accelerator/"><meta property="og:image" content="https://iyogeshanand.github.io/retirement-radar/og/financial-services-accelerator.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css?v=0b2b3946"><script src="../i18n.js?v=0b2b3946"></script><script src="../range.js?v=0b2b3946"></script><script src="../prefs.js?v=0b2b3946"></script>
+<link rel="stylesheet" href="../style.css?v=fcb8664b"><script src="../i18n.js?v=fcb8664b"></script><script src="../range.js?v=fcb8664b"></script><script src="../countries.js?v=fcb8664b"></script><script src="../prefs.js?v=fcb8664b"></script><script src="../globe.js?v=fcb8664b" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Dynamics 365 Financial Services accelerator deprecations and retirement dates","url":"https://iyogeshanand.github.io/retirement-radar/financial-services-accelerator/","description":"4 Dynamics 365 Financial Services accelerator deprecations, removals and retirements with dates, from Microsoft Learn. 0 still ahead. Updated daily.","dateModified":"2026-12-18","isPartOf":{"@type":"WebSite","name":"Retirement Radar","url":"https://iyogeshanand.github.io/retirement-radar/"},"mainEntity":{"@type":"ItemList","numberOfItems":4,"itemListElement":[]}}</script>
 </head><body>
 <header><div class="wrap">
@@ -17,7 +17,7 @@
   <h1 data-i18n="p_h1" data-i18n-v='{&quot;p&quot;:&quot;Dynamics 365 Financial Services accelerator&quot;}'>Dynamics 365 Financial Services accelerator deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='{&quot;p&quot;:&quot;Dynamics 365 Financial Services accelerator&quot;,&quot;u&quot;:0,&quot;x&quot;:0,&quot;learn&quot;:&quot;&lt;a href=\&quot;https://learn.microsoft.com/en-us/dynamics365/industry/financial-services/accelerator-deprecation\&quot;&gt;Microsoft Learn&lt;/a&gt;&quot;,&quot;d&quot;:&quot;2026-12-18&quot;}'>Every feature Microsoft has deprecated, removed or is retiring in Dynamics 365 Financial Services accelerator, with the date. 0 still ahead, 0 already in effect. Checked every day against <a href="https://learn.microsoft.com/en-us/dynamics365/industry/financial-services/accelerator-deprecation">Microsoft Learn</a>; last change 18 Dec 2026.</p>
   <div class="row pact noprint"><button class="btn" type="button" onclick="window.print()" data-i18n="print">Print / Save as PDF</button><a class="btn" href="items.csv" download data-i18n="csv">Download CSV</a><a class="btn" href="../calendar/" data-i18n="cal">Calendar</a></div>
-  <div class="row range noprint"><span class="lbl" data-i18n="lbl_dates">Dates</span><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
+  <div class="row range noprint"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>
   <a class="promo" href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec"><span class="dr" aria-hidden="true">Dr</span><span data-i18n="promo_h"><b>Work on Dynamics 365?</b> Dr. CRM is a free browser toolkit to find what uses a retiring feature: search inside flows, inspect forms, review web resources.</span><span class="go" data-i18n="promo_go">Get it free</span></a>
 </div></header>
 <main><div class="wrap">
@@ -52,16 +52,19 @@
   var $=function(i){return document.getElementById(i)},box=document.querySelector("main .wrap"),empty=null;
   function apply(r){
     var on=!!(r.from||r.to),shown=0;
-    box.querySelectorAll("article.it").forEach(function(a){var s=a.querySelector("[data-date]"),ok=RRRange.has(s&&s.getAttribute("data-date"),r);a.hidden=!ok;if(ok)shown++});
+    var cc=RR.country();
+    box.querySelectorAll("article.it").forEach(function(a){var s=a.querySelector("[data-date]"),c=a.getAttribute("data-c"),ok=RRRange.has(s&&s.getAttribute("data-date"),r)&&RRCountries.fits(c?c.split(","):[],cc);a.hidden=!ok;if(ok)shown++});
     box.querySelectorAll("h2.m").forEach(function(h){var n=0,e=h.nextElementSibling;while(e&&e.tagName==="ARTICLE"){if(!e.hidden)n++;e=e.nextElementSibling}h.hidden=!n;var c=h.querySelector(".n");if(c)c.textContent=n});
     if(!empty){empty=document.createElement("div");empty.className="empty";empty.setAttribute("data-i18n","dr_none");box.insertBefore(empty,box.firstChild)}
-    empty.textContent=RR.t("dr_none");empty.hidden=!on||shown>0;
+    empty.textContent=RR.t("dr_none");empty.hidden=(!on&&!cc)||shown>0;
     var u=new URLSearchParams(location.search);r.from?u.set("from",r.from):u.delete("from");r.to?u.set("to",r.to):u.delete("to");
     history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
   }
-  var r=RRRange.fromUrl();
-  RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
-  apply(r);
+  var r=RRRange.fromUrl(),R=RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
+  function names(){document.querySelectorAll(".tag.cc[data-cc]").forEach(function(t){t.textContent=t.getAttribute("data-cc").split(",").map(RR.countryName).join(", ")})}
+  RRCountries.fill($("cc"));$("cc").addEventListener("change",function(e){RR.setCountry(e.target.value)});
+  document.addEventListener("rr-prefs",function(){RRCountries.fill($("cc"));names();apply(R.get())});
+  names();apply(r);
 })();
 </script>
 </body></html>

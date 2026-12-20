@@ -2,12 +2,19 @@
 // and sitemap.xml. Run after update.js (it calls this) or on its own: node scripts/build-pages.js
 const fs = require("fs");
 const path = require("path");
+const C = require("../countries.js");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = process.env.SITE_URL || "https://iyogeshanand.github.io/retirement-radar/";
+// style.css imports icons.css: give that import the icons' own version so a new icon is never served from an old copy.
+{
+  const iv = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "icons.css"))).digest("hex").slice(0, 8);
+  const css = fs.readFileSync(path.join(ROOT, "style.css"), "utf8"), fixed = css.replace(/^@import url\(icons\.css(\?v=\w+)?\);/, `@import url(icons.css?v=${iv});`);
+  if (fixed !== css) fs.writeFileSync(path.join(ROOT, "style.css"), fixed);
+}
 // Changes whenever the shared files change, so browsers don't keep an old copy.
-const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
-const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js", "countries.js", "globe.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js|countries\.js|globe\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
@@ -53,8 +60,9 @@ function movedTag(x) {
 function card(x, today, pre = "../") {
   const cls = !x.d ? "" : x.d >= today ? "f" : "p";
   const when = x.d ? `<b data-i18n="${x.d >= today ? "w_coming" : "w_effect"}">${x.d >= today ? "Coming" : "In effect"}</b><span data-date="${x.d}"${x.m ? " data-m" : ""}>${esc(fmt(x))}</span>` : `<b data-i18n="no_date">No date</b><span data-i18n="given">given</span>`;
-  return `<article class="it ${cls}"><div class="when">${when}</div><div><h3>${x.l ? `<a href="${pre}item/${x.l}/">${esc(x.t)}</a>` : esc(x.t)}</h3><p>${esc(x.s)}</p>` +
-    `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span><span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
+  const cc = C.detect(x.t + " " + x.s);
+  return `<article class="it ${cls}"${cc.length ? ` data-c="${cc.join(",")}"` : ""}><div class="when">${when}</div><div><h3>${x.l ? `<a href="${pre}item/${x.l}/">${esc(x.t)}</a>` : esc(x.t)}</h3><p>${esc(x.s)}</p>` +
+    `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span>${cc.length ? `<span class="tag cc" data-ic="globe" data-cc="${cc.join(",")}">${cc.join(", ")}</span>` : ""}<span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
 }
 
 const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months", wk_new: "Newly announced", wk_moved: "Dates Microsoft moved", wk_now: "Took effect this week", wk_next30: "Retiring in the next 30 days" };
@@ -74,22 +82,25 @@ function productLinks(sources, items, prefix) {
 
 
 // Date range control for pages whose list is already in the HTML (product pages): hides cards outside the range.
-const RANGE_UI = `<div class="row range noprint"><span class="lbl" data-i18n="lbl_dates">Dates</span><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>`;
+const RANGE_UI = `<div class="row range noprint"><span class="lbl" data-i18n="lbl_regdates">Region &amp; dates</span><label class="dt" data-ic="globe"><span data-i18n="region">Region</span><select id="cc" aria-label="Region"></select></label><label class="dt"><span data-i18n="from">From</span><input type="date" id="dFrom"></label><label class="dt"><span data-i18n="to">To</span><input type="date" id="dTo"></label><button class="btn sm" type="button" id="dClear" data-ic="x" data-i18n="clear_dates" hidden>Clear dates</button><span class="dr-msg" id="dMsg" role="alert" hidden></span></div>`;
 const RANGE_JS = `<script>
 (function(){
   var $=function(i){return document.getElementById(i)},box=document.querySelector("main .wrap"),empty=null;
   function apply(r){
     var on=!!(r.from||r.to),shown=0;
-    box.querySelectorAll("article.it").forEach(function(a){var s=a.querySelector("[data-date]"),ok=RRRange.has(s&&s.getAttribute("data-date"),r);a.hidden=!ok;if(ok)shown++});
+    var cc=RR.country();
+    box.querySelectorAll("article.it").forEach(function(a){var s=a.querySelector("[data-date]"),c=a.getAttribute("data-c"),ok=RRRange.has(s&&s.getAttribute("data-date"),r)&&RRCountries.fits(c?c.split(","):[],cc);a.hidden=!ok;if(ok)shown++});
     box.querySelectorAll("h2.m").forEach(function(h){var n=0,e=h.nextElementSibling;while(e&&e.tagName==="ARTICLE"){if(!e.hidden)n++;e=e.nextElementSibling}h.hidden=!n;var c=h.querySelector(".n");if(c)c.textContent=n});
     if(!empty){empty=document.createElement("div");empty.className="empty";empty.setAttribute("data-i18n","dr_none");box.insertBefore(empty,box.firstChild)}
-    empty.textContent=RR.t("dr_none");empty.hidden=!on||shown>0;
+    empty.textContent=RR.t("dr_none");empty.hidden=(!on&&!cc)||shown>0;
     var u=new URLSearchParams(location.search);r.from?u.set("from",r.from):u.delete("from");r.to?u.set("to",r.to):u.delete("to");
     history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
   }
-  var r=RRRange.fromUrl();
-  RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
-  apply(r);
+  var r=RRRange.fromUrl(),R=RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
+  function names(){document.querySelectorAll(".tag.cc[data-cc]").forEach(function(t){t.textContent=t.getAttribute("data-cc").split(",").map(RR.countryName).join(", ")})}
+  RRCountries.fill($("cc"));$("cc").addEventListener("change",function(e){RR.setCountry(e.target.value)});
+  document.addEventListener("rr-prefs",function(){RRCountries.fill($("cc"));names();apply(R.get())});
+  names();apply(r);
 })();
 </script>`;
 function productPage(src, sources, items, data, today) {
@@ -117,7 +128,7 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${ogImage}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../range.js"></script><script src="../prefs.js"></script>
+<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../range.js"></script><script src="../countries.js"></script><script src="../prefs.js"></script><script src="../globe.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head><body>
 <header><div class="wrap">
@@ -182,7 +193,7 @@ function rssPage(list, sources, items, today, data) {
 <meta property="og:title" content="Retirement Radar RSS feed"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/fonts.css">
-<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../prefs.js"></script>
+<link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../countries.js"></script><script src="../prefs.js"></script><script src="../globe.js" defer></script>
 </head><body>
 <header><div class="wrap">
   <div class="brand"><a class="home-btn" href="../" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-theme-toggle type="button">Light</button><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>

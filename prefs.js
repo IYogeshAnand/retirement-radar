@@ -9,7 +9,7 @@
   var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
   var OPACITY = [100, 85, 70, 55];
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 2 };
+  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 2, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
   function load() {
@@ -31,9 +31,13 @@
     document.body.insertBefore(fx, document.body.firstChild);
     var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (still) return;
+    // A little glitter where the pointer is ("you are here"); nothing else follows the mouse.
+    var lastSpark = 0;
     document.addEventListener("pointermove", function (e) {
-      mx = e.clientX; my = e.clientY;
-      if (!raf) raf = requestAnimationFrame(function () { raf = 0; fx.style.setProperty("--mx", mx + "px"); fx.style.setProperty("--my", my + "px"); });
+      var now = Date.now(); if (now - lastSpark < 45 || e.pointerType === "touch") return; lastSpark = now;
+      var s = document.createElement("span"); s.className = "spark";
+      s.style.left = e.clientX + (Math.random() * 10 - 5) + "px"; s.style.top = e.clientY + (Math.random() * 10 - 5) + "px";
+      fx.appendChild(s); setTimeout(function () { s.remove(); }, 750);
     }, { passive: true });
     document.addEventListener("pointerdown", function (e) {
       var p = document.createElement("span"); p.className = "ping"; p.style.left = e.clientX + "px"; p.style.top = e.clientY + "px";
@@ -147,5 +151,9 @@
   apply();
   document.addEventListener("DOMContentLoaded", function () { bg(); apply(); });
   if (document.body) bg();
-  window.RR = { t: t, esc: esc, locale: locale, fmtDate: fmtDate, fmtTime: fmtTime, translate: translate, lang: function () { return P.lang; } };
+  window.RR = {
+    country: function () { return P.cc || ""; },
+    setCountry: function (cc) { P.cc = cc || ""; save(); apply(); },
+    countryName: function (cc) { try { return new Intl.DisplayNames([locale()], { type: "region" }).of(cc); } catch (e) { return cc; } },
+    t: t, esc: esc, locale: locale, fmtDate: fmtDate, fmtTime: fmtTime, translate: translate, lang: function () { return P.lang; } };
 })();
