@@ -9,7 +9,7 @@
   var SIZES = [["A--", 0.85], ["A-", 0.92], ["A", 1], ["A+", 1.12], ["A++", 1.25]];
   var OPACITY = [100, 85, 70, 55];
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, size: 2, op: 2, lang: "en", tint: 1, v: 2, cc: "" };
+  var DEF = { theme: "dark", accent: 4, size: 2, op: 2, lang: "en", tint: 1, v: 2, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
   function load() {

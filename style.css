@@ -1,5 +1,5 @@
 @import url(icons.css?v=b1271466);
-:root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card-solid:light-dark(#ffffff,#0b2f3d);--card:color-mix(in srgb,var(--card-solid) var(--op,100%),transparent);--line:light-dark(#b9dbe6,#1c4757);--hot:#ff2e7e;--on-hot:#fff;--soon:light-dark(color-mix(in srgb,var(--hot) 75%,#000),color-mix(in srgb,var(--hot) 70%,#fff));--done:light-dark(#2f6f86,#6fb3c9)}
+:root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--mut:light-dark(#3d5b67,#9fc0cc);--card-solid:light-dark(#ffffff,#0b2f3d);--card:color-mix(in srgb,var(--card-solid) var(--op,100%),transparent);--line:light-dark(#b9dbe6,#1c4757);--hot:#f59e0b;--on-hot:#06222e;--soon:light-dark(color-mix(in srgb,var(--hot) 75%,#000),color-mix(in srgb,var(--hot) 70%,#fff));--done:light-dark(#2f6f86,#6fb3c9)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
