@@ -62,7 +62,7 @@ function card(x, today, pre = "../") {
   const when = x.d ? `<b data-i18n="${x.d >= today ? "w_coming" : "w_effect"}">${x.d >= today ? "Coming" : "In effect"}</b><span data-date="${x.d}"${x.m ? " data-m" : ""}>${esc(fmt(x))}</span>` : `<b data-i18n="no_date">No date</b><span data-i18n="given">given</span>`;
   const cc = C.detect(x.t + " " + x.s);
   return `<article class="it ${cls}"${cc.length ? ` data-c="${cc.join(",")}"` : ""}><div class="when">${when}</div><div><h3>${x.l ? `<a href="${pre}item/${x.l}/">${esc(x.t)}</a>` : esc(x.t)}</h3><p>${esc(x.s)}</p>` +
-    `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span>${cc.length ? `<span class="tag cc" data-ic="globe" data-cc="${cc.join(",")}">${cc.join(", ")}</span>` : ""}<span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
+    `<div class="meta">${movedTag(x)}<span class="tag">${esc(x.p)}</span>${cc.length ? `<span class="tag cc" data-cc="${cc.join(",")}">${cc.join(", ")}</span>` : ""}<span><span data-i18n="k_${x.k}">${esc(x.k)}</span>${x.m ? ` · <span data-i18n="month_only">month only</span>` : ""}</span><a href="${esc(x.u)}" data-i18n="learn">Microsoft Learn</a></div></div></article>`;
 }
 
 const EN = { s_coming12: "Coming up in the next 12 months", s_last90: "Took effect in the last 90 days", s_ahead: "Still ahead", s_effect: "Already in effect", s_nodate: "No date given", r_added: "Newly added by Microsoft", r_soon: "Retiring in the next 6 months", wk_new: "Newly announced", wk_moved: "Dates Microsoft moved", wk_now: "Took effect this week", wk_next30: "Retiring in the next 30 days" };
@@ -98,7 +98,7 @@ const RANGE_JS = `<script>
     history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
   }
   var r=RRRange.fromUrl(),R=RRRange.init({from:$("dFrom"),to:$("dTo"),clear:$("dClear"),msg:$("dMsg"),value:r,onChange:apply});
-  function names(){document.querySelectorAll(".tag.cc[data-cc]").forEach(function(t){t.textContent=t.getAttribute("data-cc").split(",").map(RR.countryName).join(", ")})}
+  function names(){document.querySelectorAll(".tag.cc[data-cc]").forEach(function(t){t.innerHTML=RRCountries.tag(t.getAttribute("data-cc").split(","),"../")})}
   RRCountries.fill($("cc"));$("cc").addEventListener("change",function(e){RR.setCountry(e.target.value)});
   document.addEventListener("rr-prefs",function(){RRCountries.fill($("cc"));names();apply(R.get())});
   names();apply(r);

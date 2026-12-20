@@ -442,3 +442,12 @@ footer:focus{outline:none}
 @media (prefers-reduced-motion:no-preference){.tl-ring{animation:rr-tlping 1.6s ease-out infinite}}
 @keyframes rr-tlping{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
 .dcard .lbl.due{fill:var(--due)}
+
+/* Country flags (flag-icons, MIT): a gentle wave, like cloth in a light breeze */
+.flag{display:inline-block;width:20px;height:15px;border-radius:2px;vertical-align:-3px;box-shadow:0 0 0 1px rgba(0,0,0,.25);transform-origin:left center;transform-box:fill-box;object-fit:cover}
+.tag.cc{display:inline-flex;align-items:center;gap:6px}
+.tag.cc .sep{margin-left:-4px}
+@media (prefers-reduced-motion:no-preference){.flag{animation:rr-wave 2.6s ease-in-out infinite}}
+@keyframes rr-wave{0%,100%{transform:skewY(0) scaleX(1)}25%{transform:skewY(-4deg) scaleX(.95)}50%{transform:skewY(0) scaleX(1)}75%{transform:skewY(3deg) scaleX(.97)}}
+@media print{.flag{animation:none}}
+.dt.has-flag::before{display:none!important}

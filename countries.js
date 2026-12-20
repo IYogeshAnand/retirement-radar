@@ -26,7 +26,19 @@
       var n = counts && counts[c[0]]; return '<option value="' + c[0] + '"' + (c[0] === cur ? " selected" : "") + '>' + RR.esc(c[1]) + (n ? " (" + n + ")" : "") + '</option>';
     }).join("");
     sel.value = cur;
+    // The region box shows the chosen country's flag in place of the globe icon.
+    var box = sel.closest && sel.closest(".dt");
+    if (box) {
+      var old = box.querySelector(".flag"); if (old) old.remove();
+      var s = document.querySelector('script[src*="countries.js"]'), base = s ? s.getAttribute("src").replace(/countries\.js.*$/, "") : "";
+      box.classList.toggle("has-flag", !!cur);
+      if (cur) box.insertAdjacentHTML("afterbegin", flag(cur, base));
+    }
   }
-  var api = { detect: detect, fits: fits, fill: fill, at: AT, codes: Object.keys(AT).sort() };
+  // Flag image (flag-icons, MIT) for a country code; base = path to the site root ("" or "../").
+  function flag(cc, base) { return '<img class="flag" src="' + (base || "") + 'flags/' + cc.toLowerCase() + '.svg" alt="" width="20" height="15" loading="lazy">'; }
+  // A country tag: flag + localised name for each country.
+  function tag(codes, base) { return codes.map(function (c) { return flag(c, base) + '<span>' + root.RR.esc(root.RR.countryName(c)) + '</span>'; }).join('<span class="sep">,</span> '); }
+  var api = { detect: detect, fits: fits, fill: fill, flag: flag, tag: tag, at: AT, codes: Object.keys(AT).sort() };
   if (typeof module === "object" && module.exports) module.exports = api; else root.RRCountries = api;
 })(this);

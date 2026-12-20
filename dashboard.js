@@ -173,11 +173,14 @@
     var rows = Object.keys(by).map(function (c) { return [RR.countryName(c), by[c], c]; }).sort(function (a, b) { return b[1] - a[1] || a[0].localeCompare(b[0]); }).slice(0, 10);
     if (!rows.length) { box.appendChild(h("p", "cnt", T("db_noregion"))); return; }
     var c1 = document.documentElement.getAttribute("data-theme") === "light" ? "#257de0" : "#338ced";
-    var W = box.clientWidth || 600, rowH = 28, LBL = Math.min(150, W * 0.35), H = rows.length * rowH + 4, pw = W - LBL - 40, max = rows[0][1];
+    var W = box.clientWidth || 600, rowH = 28, LBL = Math.min(180, W * 0.42), H = rows.length * rowH + 4, pw = W - LBL - 40, max = rows[0][1];
     var svg = el("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "img", "aria-label": T("db_regions") });
+    var flags = [];
     rows.forEach(function (r, i) {
       var y = i * rowH + 4, w = r[1] / max * pw;
-      svg.appendChild(el("text", { x: LBL - 10, y: y + 14, "text-anchor": "end", class: "ax" }, r[0]));
+      var nm = el("text", { x: LBL - 10, y: y + 14, "text-anchor": "end", class: "ax" }, r[0]); svg.appendChild(nm);
+      var fl = el("image", { href: "../flags/" + r[2].toLowerCase() + ".svg", x: 0, y: y + 1, width: 22, height: 16.5, class: "flag", preserveAspectRatio: "xMidYMid slice" });
+      fl.style.animationDelay = (i * -0.35) + "s"; flags.push([fl, nm]); svg.appendChild(fl); // waving flag before the name
       var rect = el("rect", { x: LBL, y: y + 2, width: Math.max(1, w), height: 16, rx: 4, fill: c1, class: "bar" }); rect.style.transformOrigin = LBL + "px 0";
       svg.appendChild(rect); grow(rect, "w");
       svg.appendChild(el("text", { x: LBL + w + 6, y: y + 14, class: "lbl" }, num(r[1])));
@@ -185,6 +188,7 @@
       hover(hit, [[num(r[1])], [r[0], c1]]);
     });
     box.appendChild(svg);
+    flags.forEach(function (f) { var w = 0; try { w = f[1].getComputedTextLength(); } catch (e) {} f[0].setAttribute("x", LBL - 10 - w - 30); }); // place each flag just left of its name
     table(box, [T("region"), T("db_changes")], rows.map(function (r) { return [r[0], r[1]]; }));
   }
 
