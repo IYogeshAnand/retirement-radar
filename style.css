@@ -522,7 +522,11 @@ a.promo,a.promo span:not(.dr):not(.go){color:var(--bg)!important}
 .legal h2{border-top:1px solid var(--line);padding-top:26px;margin-top:34px}
 .legal h2:first-of-type{border-top:0;padding-top:0}
 body:has(.legal) .lede{max-width:none}
-/* Sources list: two columns when open, so it fills the width instead of one tall column */
-.srcgrid{columns:2;column-gap:40px}
-.srcgrid li{break-inside:avoid}
-@media (max-width:760px){.srcgrid{columns:1}}
+/* Sources list: full-width row, four columns when open, framed by a line above and below */
+.fsrc{grid-column:1/-1;margin-top:6px}
+.fsrc>summary{cursor:pointer;color:var(--mut);font-size:14px;list-style-position:inside}
+.fsrc>summary:hover{color:var(--hot)}
+.srcgrid{columns:4;column-gap:34px;margin:14px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.srcgrid li{break-inside:avoid;margin-bottom:9px}
+@media (max-width:900px){.srcgrid{columns:2}}
+@media (max-width:600px){.srcgrid{columns:1}}
