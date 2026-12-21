@@ -174,6 +174,7 @@ function legalPage(H) {
 <ol>
 <li>Inter and Space Grotesk fonts, <a href="../licenses/LICENSE-Inter.txt">SIL Open Font License 1.1</a> (<a href="../licenses/LICENSE-SpaceGrotesk.txt">Space Grotesk</a>).</li>
 <li>Lucide icons, <a href="../licenses/LICENSE-Lucide.txt">ISC License</a>.</li>
+<li>Footer icons: Microsoft Fluent Emoji, <a href="../licenses/LICENSE-fluentui-emoji.txt">MIT License</a>.</li>
 <li>Country flags from flag-icons, <a href="../licenses/LICENSE-flag-icons.txt">MIT License</a>.</li>
 <li>Globe images: NASA Blue Marble and Black Marble (public domain, courtesy NASA Earth Observatory), as packaged by three-globe (MIT).</li>
 <li>Globe outline from <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain) via world-atlas, <a href="../licenses/LICENSE-world-atlas.txt">ISC License</a>.</li>
@@ -238,7 +239,7 @@ function comparePage(H, sources) {
 function dashboardPage(H) {
   const body = `  <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="db_h1">Dashboard</h1>
-  <p class="lede"><span class="live-dot" aria-hidden="true"></span><span id="dbLive" data-i18n="loading">Loading…</span></p>
+  <p class="lede" id="dbLive" role="status" hidden></p>
   <div class="dbf noprint"><div class="row range">
     <label class="dt" data-ic="layout-dashboard"><span class="sr" data-i18n="db_product">Product</span><select id="dbProd" aria-label="Product"></select></label>
     <label class="dt" data-ic="calendar-clock"><span class="sr" data-i18n="db_quick">Quick range</span><select id="dbQuick" aria-label="Quick range"><option value="" data-i18n="db_custom">Custom dates</option><option value="n6" data-i18n="db_n6">Next 6 months</option><option value="n12" data-i18n="db_n12">Next 12 months</option><option value="l12" data-i18n="db_l12">Last 12 months</option><option value="all" data-i18n="db_all">All dates</option></select></label>

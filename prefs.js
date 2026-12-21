@@ -2,17 +2,19 @@
 // Saved in this browser only. Loaded in <head> (after i18n.js) so the page never flashes the wrong look.
 (function () {
   var KEY = "rr-prefs";
-  // A short, curated set that looks good tinted on dark and light. Amber is the site's colour.
+  // Four accents: [colour, text on it, name, colour in dark mode, text on that, button fill]. Red is kept for "critical" only.
   var ACCENTS = [
-    ["#f5a524", "#1a1405", "Amber"], ["#14b8a6", "#04201c", "Teal"], ["#38bdf8", "#04202e", "Sky"],
-    ["#8b5cf6", "#fff", "Violet"], ["#f43f5e", "#fff", "Rose"], ["#10b981", "#04201a", "Emerald"]
+    ["#f5a524", "#1a1405", "Yellow"], ["#14b8a6", "#04201c", "Teal"],
+    ["#1e40af", "#fff", "Dark Blue", "#60a5fa", "#06122b"],
+    ["#f5a524", "#fff", "Black & Yellow", 0, 0, "#111"]
   ];
+  var V5_ACCENT = [0, 1, 0, 0, 0, 0]; // Amber, Teal kept; Sky, Violet, Rose, Emerald -> Yellow
   var OLD_ACCENT = [4, 2, 1, 5, 0, 0, 3, 4]; // saved colours from the earlier list of 8 -> nearest in this list
   var SIZES = [85, 92, 100, 112, 125]; // older saved text sizes (A-- to A++) in %
   var OPACITY = [0, 15, 30, 45];        // older saved card transparency choices in %
   var Z = [85, 130], TR = [0, 60];       // slider ranges: text size %, card transparency %
   var LOCALES = { en: "en-GB", hi: "hi-IN", ro: "ro-RO", de: "de-DE", fr: "fr-FR", ru: "ru-RU" };
-  var DEF = { theme: "dark", accent: 0, zs: 100, tr: 60, lang: "en", tint: 1, v: 5, cc: "" };
+  var DEF = { theme: "light", accent: 0, zs: 100, tr: 60, lang: "en", tint: 1, v: 6, cc: "" };
   var I = window.RR_I18N || { en: {} };
 
   function clamp(v, r) { return Math.min(r[1], Math.max(r[0], Math.round(v / 5) * 5)); }
@@ -24,10 +26,11 @@
     if (p.zs === undefined && SIZES[p.size] !== undefined) p.zs = SIZES[p.size]; // buttons -> sliders
     if (p.tr === undefined && OPACITY[p.op] !== undefined) p.tr = OPACITY[p.op];
     delete p.size; delete p.op;
-    if (p.v !== 3 && p.v !== 4 && p.v !== 5 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
+    if (p.v !== 3 && p.v !== 4 && p.v !== 5 && p.v !== 6 && p.accent !== undefined) p.accent = OLD_ACCENT[p.accent] === undefined ? 0 : OLD_ACCENT[p.accent]; // from the earlier 8 colours
+    if (p.v !== 6 && p.accent !== undefined) p.accent = V5_ACCENT[p.accent] === undefined ? 0 : V5_ACCENT[p.accent]; // 6 colours -> 4
     if (!ACCENTS[p.accent]) delete p.accent;
-    if (p.v !== 5) p.tr = 60; // most see-through cards became the default: take it once
-    p.v = 5;
+    if (p.v !== 5 && p.v !== 6) p.tr = 60; // most see-through cards became the default: take it once
+    p.v = 6;
     p.zs = clamp(+p.zs || 100, Z); p.tr = clamp(p.tr === undefined ? 60 : +p.tr, TR);
     for (var k in DEF) if (p[k] === undefined) p[k] = DEF[k];
     if (!I[p.lang]) p.lang = "en";
@@ -97,7 +100,8 @@
 
   function vars() { var r = document.documentElement; r.style.setProperty("--z", P.zs / 100); r.style.setProperty("--op", (100 - P.tr) + "%"); }
   function apply() {
-    var r = document.documentElement, a = ACCENTS[P.accent] || ACCENTS[0];
+    var r = document.documentElement, A = ACCENTS[P.accent] || ACCENTS[0];
+    var a = P.theme === "dark" && A[3] ? [A[3], A[4]] : A; // lighter variant on dark pages, so it stays readable
     r.setAttribute("data-theme", P.theme);
     // "Match accent": the page background, cards and lines take the accent's colour.
     if (P.tint !== 0) r.setAttribute("data-tint", ""); else r.removeAttribute("data-tint");
@@ -105,12 +109,15 @@
     r.style.setProperty("--hot", a[0]);
     r.style.setProperty("--on-hot", a[1]);
     // Button colour behind accent-coloured text: darker for white text, lighter for dark text, so it stays readable.
-    r.style.setProperty("--hot-bg", a[1] === "#fff" ? "color-mix(in srgb," + a[0] + " 80%,#000)" : "color-mix(in srgb," + a[0] + " 88%,#fff)");
+    if (A[5]) r.setAttribute("data-accent", "by"); else r.removeAttribute("data-accent");
+    r.style.setProperty("--hot-bg", A[5] ? A[5] : a[1] === "#fff" ? "color-mix(in srgb," + a[0] + " 80%,#000)" : "color-mix(in srgb," + a[0] + " 88%,#fff)");
     vars();
     if (document.body) {
       translate();
       var ts = document.querySelectorAll("[data-theme-toggle]");
       for (var i = 0; i < ts.length; i++) ts[i].textContent = P.theme === "dark" ? t("light") : t("dark");
+      var sw = document.querySelectorAll("[data-theme-switch]");
+      for (var j = 0; j < sw.length; j++) { sw[j].setAttribute("aria-checked", P.theme === "dark"); sw[j].setAttribute("aria-label", t("dark")); sw[j].title = P.theme === "dark" ? t("light") : t("dark"); }
       if (panel) fill();
       document.dispatchEvent(new CustomEvent("rr-prefs"));
     }
@@ -146,7 +153,7 @@
       '<fieldset><legend>' + esc(t("theme")) + '</legend><div class="opts">' +
       ["dark", "light"].map(function (x) { return '<button type="button" class="opt" data-set="theme" data-val="' + x + '" aria-pressed="' + (P.theme === x) + '">' + esc(t(x)) + '</button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("accent")) + '</legend><div class="opts">' +
-      ACCENTS.map(function (a, i) { return '<button type="button" class="sw" data-set="accent" data-val="' + i + '" aria-pressed="' + (P.accent === i) + '" aria-label="' + a[2] + '" title="' + a[2] + '" style="background:' + a[0] + '"></button>'; }).join("") + '</div></fieldset>' +
+      ACCENTS.map(function (a, i) { return '<button type="button" class="sw" data-set="accent" data-val="' + i + '" aria-pressed="' + (P.accent === i) + '" aria-label="' + a[2] + '" title="' + a[2] + '" style="background:' + (a[5] || a[0]) + (a[5] ? ';border:3px solid ' + a[0] : '') + '"></button>'; }).join("") + '</div></fieldset>' +
       '<fieldset><legend>' + esc(t("tint")) + '</legend><div class="opts">' +
       [[1, "tint_on"], [0, "tint_off"]].map(function (o) { return '<button type="button" class="opt" data-set="tint" data-val="' + o[0] + '" aria-pressed="' + ((P.tint !== 0 ? 1 : 0) === o[0]) + '">' + esc(t(o[1])) + '</button>'; }).join("") + '</div></fieldset>' +
       slider("zs", "size", Z, P.zs, '<span class="a1">A</span>', '<span class="a2">A</span>', "sl_hint") +
@@ -167,10 +174,10 @@
   }
 
   document.addEventListener("click", function (e) {
-    var el = e.target.closest ? e.target.closest("[data-settings],[data-set],[data-theme-toggle]") : null;
+    var el = e.target.closest ? e.target.closest("[data-settings],[data-set],[data-theme-toggle],[data-theme-switch]") : null;
     if (!el) return;
     if (el.hasAttribute("data-settings")) return open();
-    if (el.hasAttribute("data-theme-toggle")) { P.theme = P.theme === "dark" ? "light" : "dark"; save(); return apply(); }
+    if (el.hasAttribute("data-theme-toggle") || el.hasAttribute("data-theme-switch")) { P.theme = P.theme === "dark" ? "light" : "dark"; save(); return apply(); }
     var k = el.getAttribute("data-set"), v = el.getAttribute("data-val");
     if (k === "close") return panel.close();
     if (k === "reset") P = JSON.parse(JSON.stringify(DEF));
@@ -191,6 +198,12 @@
       a.textContent = t("follow"); a.addEventListener("click", function (e) { e.preventDefault(); foot.scrollIntoView({ behavior: smooth }); foot.setAttribute("tabindex", "-1"); foot.focus({ preventScroll: true }); });
       // Order: Dashboard, This week, Share & subscribe / RSS, Follow & contact, theme, Settings.
       tools.insertBefore(a, tools.querySelector("[data-settings]") || null);
+      // Light / dark switch, just before Settings (also in Settings).
+      if (!tools.querySelector("[data-theme-switch]")) {
+        var s = document.createElement("button"); s.type = "button"; s.className = "tsw"; s.setAttribute("role", "switch"); s.setAttribute("data-theme-switch", "");
+        s.innerHTML = '<span class="tsw-i sun" aria-hidden="true"></span><span class="tsw-k" aria-hidden="true"></span><span class="tsw-i moon" aria-hidden="true"></span>';
+        tools.insertBefore(s, tools.querySelector("[data-settings]") || null);
+      }
       if (!tools.querySelector(".dash") && !/\/dashboard\/?$/.test(location.pathname)) {
         var home = document.querySelector(".home-btn"), d = document.createElement("a");
         d.className = "rss hb dash"; d.href = (home ? home.getAttribute("href") : "") + "dashboard/";
