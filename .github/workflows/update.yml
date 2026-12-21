@@ -2,7 +2,7 @@ name: Update data
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # every day, 07:47 India time
+    - cron: "17 20 * * *"  # every day, 01:47 India time (GitHub often starts it a few hours late, still done by morning)
   workflow_dispatch:        # "Run workflow" button for a manual run
 
 permissions:
