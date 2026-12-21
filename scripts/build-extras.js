@@ -63,12 +63,6 @@ ${H.footer(pre, H.status)}
 `;
 }
 
-function reportUrl(x) {
-  const title = "Wrong date: " + x.p + " - " + x.t;
-  const body = `Item: ${x.t}\nProduct: ${x.p}\nDate shown: ${x.d || "none"}\nMicrosoft Learn: ${x.u}\n\nCorrect date and where you saw it:\n`;
-  return REPO + "/issues/new?title=" + encodeURIComponent(title.slice(0, 200)) + "&body=" + encodeURIComponent(body);
-}
-
 // ---------- item page ----------
 function itemPage(H, x, src, related, today) {
   const url = H.SITE + "item/" + x.l + "/";
@@ -88,7 +82,6 @@ function itemPage(H, x, src, related, today) {
   <div class="row pact">
     <a class="btn pri" href="${H.esc(x.u)}" data-i18n="it_read">Read on Microsoft Learn</a>
     ${x.d ? `<a class="btn" href="event.ics" data-i18n="it_add">Add to calendar</a>` : ""}
-    <a class="btn" href="${H.esc(reportUrl(x))}" data-i18n="report">Report a wrong date</a>
   </div>
   <div class="row pact">
     <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}" target="_blank" rel="noopener" data-i18n="share_li">Share on LinkedIn</a>
@@ -160,7 +153,7 @@ function legalPage(H) {
 <h2>3. Trademarks</h2>
 <p>Microsoft, Dynamics 365, Power Platform, Power Apps, Power Automate, Power BI, Copilot, Dataverse and Business Central are trademarks of the Microsoft group of companies. They are used here only to name the products the information is about.</p>
 <h2>4. No warranty</h2>
-<p>The information is provided "as is", without warranty of any kind. Dates are read automatically and can be wrong, late or incomplete. This site is not legal, licensing or technical advice. To the extent the law allows, the author is not liable for any loss arising from use of the site. If you find a mistake, please <a href="${REPO}/issues/new">report it</a>.</p>
+<p>The information is provided "as is", without warranty of any kind. Dates are read automatically and can be wrong, late or incomplete. This site is not legal, licensing or technical advice. To the extent the law allows, the author is not liable for any loss arising from use of the site. If you find a mistake, please confirm it on <a href="https://learn.microsoft.com/">Microsoft Learn</a> and <a href="https://www.linkedin.com/in/yogesh-a-07039071/">let me know</a>.</p>
 <h2>5. Privacy</h2>
 <ol>
 <li>No accounts, no sign-up, no advertising and no tracking cookies.</li>
@@ -181,7 +174,7 @@ function legalPage(H) {
 <li>Region filter: the site reads country names and codes in Microsoft's text to tag country-specific items. This can miss or over-match; check the linked Microsoft page.</li>
 </ol>
 <h2>7. Contact</h2>
-<p>Questions, corrections or takedown requests: open an issue on <a href="${REPO}/issues/new">GitHub</a> or contact <a href="https://www.linkedin.com/in/yogesh-a-07039071/">Yogesh Anand on LinkedIn</a>.</p>
+<p>Questions, corrections or takedown requests: contact <a href="https://www.linkedin.com/in/yogesh-a-07039071/">Yogesh Anand on LinkedIn</a>.</p>
 <p class="cnt">Last updated 20 December 2026.</p>
 </div></main>`;
   return shell(H, { pre: "../", title: "Legal and privacy - Retirement Radar", desc: "Content licence (Microsoft Learn, CC BY 4.0), trademarks, no-warranty notice and privacy for Retirement Radar.", url: H.SITE + "legal/", body });

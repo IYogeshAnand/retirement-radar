@@ -19,7 +19,6 @@ const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihp
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).
 const LINKEDIN = "https://www.linkedin.com/in/yogesh-a-07039071/";
-const REPO_URL = "https://github.com/IYogeshAnand/retirement-radar";
 function footer(pre, status, extra = "") {
   return `<footer><div class="wrap">
   <div class="fgrid">
@@ -29,7 +28,7 @@ function footer(pre, status, extra = "") {
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
       <a href="${pre}this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="${pre}dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="${pre}compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-fe="rss" data-i18n="rss">RSS feed</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
-      <a href="${pre}embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="${REPO_URL}/issues/new" data-fe="bug" data-i18n="f_issue">Report a problem</a><a href="${DR}" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-fe="hello"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
+      <a href="${pre}embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="${DR}" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-fe="hello"><span data-i18n="f_by">Made by</span> Yogesh Anand</a></nav>
   </div>
   <div class="fbase">
     <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
