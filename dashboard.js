@@ -63,19 +63,28 @@
   }
   function ticks(max) { var step = Math.max(1, Math.ceil(max / 4)); var nice = [1, 2, 5, 10, 20, 25, 50, 100]; step = nice.find(function (n) { return n >= step; }) || step; var out = []; for (var v = 0; v <= max + step - 1 && out.length < 6; v += step) out.push(v); return out; }
 
-  // ---- tiles ----
-  function tiles(S) {
+  // ---- tiles: click one to show only those changes in every chart; click it again (or the first tile) to show all ----
+  var KT = new URLSearchParams(location.search).get("k") || "";
+  function tileTests() {
     var t30 = addDays(today, 30), t90 = addDays(today, 90), p90 = addDays(today, -90), p30 = addDays(today, -30);
-    var vals = [
-      ["db_t_scope", S.length],
-      ["db_t_30", S.filter(function (x) { return x.d && x.d >= today && x.d <= t30; }).length],
-      ["db_t_90", S.filter(function (x) { return x.d && x.d >= today && x.d <= t90; }).length],
-      ["db_t_done90", S.filter(function (x) { return x.d && x.d < today && x.d >= p90; }).length],
-      ["db_t_moved", S.filter(function (x) { return (x.h || []).some(function (m) { return m.on >= p30; }); }).length],
-      ["db_t_ai", S.filter(function (x) { return /copilot|\bAI\b|AI Builder|generative|\bagents?\b/i.test(x.t + " " + x.s); }).length]
-    ];
+    return {
+      "30": function (x) { return x.d && x.d >= today && x.d <= t30; },
+      "90": function (x) { return x.d && x.d >= today && x.d <= t90; },
+      "done90": function (x) { return x.d && x.d < today && x.d >= p90; },
+      "moved": function (x) { return (x.h || []).some(function (m) { return m.on >= p30; }); },
+      "ai": function (x) { return /copilot|\bAI\b|AI Builder|generative|\bagents?\b/i.test(x.t + " " + x.s); }
+    };
+  }
+  function tiles(S) {
+    var F = tileTests();
+    var vals = [["", "db_t_scope", S.length]].concat([["30", "db_t_30"], ["90", "db_t_90"], ["done90", "db_t_done90"], ["moved", "db_t_moved"], ["ai", "db_t_ai"]].map(function (v) { return [v[0], v[1], S.filter(F[v[0]]).length]; }));
     var box = $("dbTiles"); box.replaceChildren();
-    vals.forEach(function (v) { var d = h("div"); d.appendChild(h("b", null, num(v[1]))); d.appendChild(h("span", null, T(v[0]))); box.appendChild(d); });
+    vals.forEach(function (v) {
+      var b = h("button", "kt"); b.type = "button"; b.setAttribute("aria-pressed", KT === v[0]);
+      b.appendChild(h("b", null, num(v[2]))); b.appendChild(h("span", null, T(v[1])));
+      b.onclick = function () { KT = KT === v[0] ? "" : v[0]; render(); };
+      box.appendChild(b);
+    });
   }
 
   // ---- columns: changes per month ----
@@ -216,10 +225,13 @@
   function render() {
     if (!DATA) return;
     var S = scope();
-    tiles(S); months(S); products(S); kinds(S); regions(S); next(S);
+    if (KT && !tileTests()[KT]) KT = "";
+    tiles(S);
+    if (KT) S = S.filter(tileTests()[KT]);
+    months(S); products(S); kinds(S); regions(S); next(S);
     if (!R.from && !R.to) $("dbQuick").value = "all"; else if ($("dbQuick").value === "all") $("dbQuick").value = "";
     $("dbCsvLbl").textContent = T("csv_n", { n: num(S.length) }); $("dbCsv").disabled = !S.length; $("dbCsv").onclick = function () { csv(S); };
-    var u = new URLSearchParams(); if (PROD) u.set("p", PROD); if (R.from) u.set("from", R.from); if (R.to) u.set("to", R.to); if (RR.country()) u.set("cc", RR.country());
+    var u = new URLSearchParams(); if (PROD) u.set("p", PROD); if (R.from) u.set("from", R.from); if (R.to) u.set("to", R.to); if (RR.country()) u.set("cc", RR.country()); if (KT) u.set("k", KT);
     history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u : ""));
   }
 

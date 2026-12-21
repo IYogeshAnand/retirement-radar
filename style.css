@@ -502,3 +502,23 @@ footer:focus{outline:none}
 @media print{.gall,.gt-c{display:none!important}.gb[hidden]{display:block!important}}
 .fgrid nav a:hover{color:var(--soon)}
 a.promo,a.promo span:not(.dr):not(.go){color:var(--bg)!important}
+/* Selected tile (home and dashboard): a light that runs round the border, and a soft glow */
+@property --rr-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes rr-orbit{to{--rr-a:360deg}}
+@keyframes rr-glow{0%,100%{box-shadow:0 0 0 1px color-mix(in srgb,var(--hot) 40%,transparent),0 6px 22px color-mix(in srgb,var(--hot) 18%,transparent)}50%{box-shadow:0 0 0 1px color-mix(in srgb,var(--hot) 60%,transparent),0 8px 30px color-mix(in srgb,var(--hot) 34%,transparent)}}
+.k .kt{position:relative}
+.k .kt[aria-pressed=true]{border-color:transparent;animation:rr-glow 2.6s ease-in-out infinite}
+.k .kt[aria-pressed=true]::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:2px;pointer-events:none;
+  background:conic-gradient(from var(--rr-a),var(--hot),color-mix(in srgb,var(--hot) 15%,transparent) 25%,color-mix(in srgb,var(--hot) 15%,transparent) 50%,var(--hot) 75%,color-mix(in srgb,var(--hot) 15%,transparent) 90%,var(--hot));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  animation:rr-orbit 3.2s linear infinite}
+.k .kt[aria-pressed=true] b{color:var(--soon)}
+.k .kt:active{transform:translateY(0) scale(.98)}
+@media (prefers-reduced-motion:reduce){.k .kt[aria-pressed=true],.k .kt[aria-pressed=true]::after{animation:none}}
+@media print{.k .kt[aria-pressed=true]::after{display:none}}
+/* Legal page: full-width lines, clear sections */
+.legal p,.legal li{max-width:none;line-height:1.7;color:color-mix(in srgb,var(--ink) 82%,var(--mut))}
+.legal li{margin:0 0 8px}
+.legal h2{border-top:1px solid var(--line);padding-top:26px;margin-top:34px}
+.legal h2:first-of-type{border-top:0;padding-top:0}
+body:has(.legal) .lede{max-width:none}
