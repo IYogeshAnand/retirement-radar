@@ -651,3 +651,12 @@ window.RR_I18N = {
   "fr": {"grp_up_y": "{y} · à venir", "grp_past_y": "{y} · en vigueur", "collapse_all": "Tout replier", "expand_all": "Tout déplier", "n_items": "{n}"},
   "ru": {"grp_up_y": "{y} · впереди", "grp_past_y": "{y} · уже действуют", "collapse_all": "Свернуть все", "expand_all": "Развернуть все", "n_items": "{n}"}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+
+(function (I) { var X = {
+  "en": {"pages_read_n": "Reads {p} Microsoft Learn pages · {n} changes — show the list"},
+  "hi": {"pages_read_n": "{p} Microsoft Learn पेज पढ़े · {n} बदलाव — सूची देखें"},
+  "ro": {"pages_read_n": "Citește {p} pagini Microsoft Learn · {n} modificări — vezi lista"},
+  "de": {"pages_read_n": "Liest {p} Microsoft-Learn-Seiten · {n} Änderungen — Liste anzeigen"},
+  "fr": {"pages_read_n": "Lit {p} pages Microsoft Learn · {n} changements — voir la liste"},
+  "ru": {"pages_read_n": "Читает {p} страниц Microsoft Learn · {n} изменений — показать список"}
+}; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);

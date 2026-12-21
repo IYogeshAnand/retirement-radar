@@ -522,3 +522,7 @@ a.promo,a.promo span:not(.dr):not(.go){color:var(--bg)!important}
 .legal h2{border-top:1px solid var(--line);padding-top:26px;margin-top:34px}
 .legal h2:first-of-type{border-top:0;padding-top:0}
 body:has(.legal) .lede{max-width:none}
+/* Sources list: two columns when open, so it fills the width instead of one tall column */
+.srcgrid{columns:2;column-gap:40px}
+.srcgrid li{break-inside:avoid}
+@media (max-width:760px){.srcgrid{columns:1}}
