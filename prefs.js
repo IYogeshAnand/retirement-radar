@@ -198,11 +198,12 @@
       a.textContent = t("follow"); a.addEventListener("click", function (e) { e.preventDefault(); foot.scrollIntoView({ behavior: smooth }); foot.setAttribute("tabindex", "-1"); foot.focus({ preventScroll: true }); });
       // Order: Dashboard, This week, Share & subscribe / RSS, Follow & contact, theme, Settings.
       tools.insertBefore(a, tools.querySelector("[data-settings]") || null);
-      // Light / dark switch, just before Settings (also in Settings).
-      if (!tools.querySelector("[data-theme-switch]")) {
-        var s = document.createElement("button"); s.type = "button"; s.className = "tsw"; s.setAttribute("role", "switch"); s.setAttribute("data-theme-switch", "");
+      // Light / dark switch, in the brand (left) where the Tools button used to sit.
+      var brandEl = document.querySelector(".brand");
+      if (brandEl && !document.querySelector("[data-theme-switch]")) {
+        var s = document.createElement("button"); s.type = "button"; s.className = "tsw tsw-left"; s.setAttribute("role", "switch"); s.setAttribute("data-theme-switch", "");
         s.innerHTML = '<span class="tsw-i sun" aria-hidden="true"></span><span class="tsw-k" aria-hidden="true"></span><span class="tsw-i moon" aria-hidden="true"></span>';
-        tools.insertBefore(s, tools.querySelector("[data-settings]") || null);
+        brandEl.insertBefore(s, brandEl.querySelector(".tools") || null);
       }
       if (!tools.querySelector(".dash") && !/\/dashboard\/?$/.test(location.pathname)) {
         var home = document.querySelector(".home-btn"), d = document.createElement("a");
@@ -231,7 +232,10 @@
         return '<a class="tmi' + (x.all ? " tmi-all" : "") + '" href="' + x.href + '">' + inner + "</a>";
       }).join("");
       wrap.appendChild(tbtn); wrap.appendChild(menu);
-      brand.insertBefore(wrap, brand.querySelector(".tools") || null);
+      wrap.classList.add("right");
+      var toolsEl = brand.querySelector(".tools");
+      if (toolsEl) toolsEl.insertBefore(wrap, toolsEl.querySelector("[data-settings]") || null);
+      else brand.appendChild(wrap);
       var closeT = function () { menu.hidden = true; tbtn.setAttribute("aria-expanded", "false"); };
       tbtn.addEventListener("click", function (e) { e.stopPropagation(); var openIt = menu.hidden; menu.hidden = !openIt; tbtn.setAttribute("aria-expanded", String(openIt)); });
       document.addEventListener("click", function (e) { if (!wrap.contains(e.target)) closeT(); });
@@ -250,7 +254,11 @@
       if (hw) [].push.apply(els, hw.children);
       var main = document.querySelector("main");
       if (main) [].push.apply(els, [].slice.call(main.children, 0, 5));
-      els.forEach(function (e, i) { e.style.animationDelay = Math.min(i * 65, 650) + "ms"; e.classList.add("rr-r"); });
+      els.forEach(function (e, i) {
+        e.style.animationDelay = Math.min(i * 65, 650) + "ms";
+        e.classList.add("rr-r");
+        e.addEventListener("animationend", function () { e.classList.remove("rr-r"); e.style.animationDelay = ""; }, { once: true });
+      });
       if (els.length) document.documentElement.classList.add("rr-anim");
     } catch (e) {}
   }

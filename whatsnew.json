@@ -33,12 +33,14 @@
     "167f8c5",
     "8647a75",
     "03bf566",
-    "182560b"
+    "182560b",
+    "29f25e7"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Add 11 in-browser dev tools, /tools/ landing page, compact grouped Tools menu, and reveal-on-load animation",
         "Home button: icon-only (house emoji), label kept for screen readers",
         "Home button: colourful house emoji icon with hover animation",
         "Add Query Converter (FetchXML <-> Web API) and Error Decoder tools",

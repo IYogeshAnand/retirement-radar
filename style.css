@@ -759,3 +759,10 @@ a.tcards .tc:hover,.tcards a.tc:hover{border-color:var(--hot)}
 .tmi-all{border-top:1px solid var(--line);border-radius:0 0 13px 13px}
 
 @media(max-width:640px){.wa-grid,.jwt-cols{grid-template-columns:1fr}}
+
+/* Tools menu moved into the right cluster; dark-mode switch moved to the left */
+.tmenu-wrap.right{margin-left:0}
+.tmenu-wrap.right .tmenu{left:auto;right:0}
+.tmenu{z-index:120}
+.tsw.tsw-left{margin-left:16px}
+@media (max-width:640px){.tsw.tsw-left{margin-left:8px}}
