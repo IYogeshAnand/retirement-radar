@@ -1,0 +1,61 @@
+{
+  "_commits": [
+    "321d900",
+    "6fadd2d",
+    "7be4cd8",
+    "fd4eff2",
+    "4f60194",
+    "0a93afb",
+    "fc8bb35",
+    "c41f3b0",
+    "aeb3ef0",
+    "588cae6",
+    "211ef41",
+    "cfbd24b",
+    "9dd7656",
+    "2af48f3",
+    "4493e32",
+    "997ef01",
+    "ffb66a0",
+    "ffe5c02",
+    "dd94f6b",
+    "b483c4d",
+    "a25aba0",
+    "f3739b1",
+    "917e87f",
+    "369fa4e",
+    "738bc44",
+    "f631f8e",
+    "be595c8",
+    "2347599"
+  ],
+  "entries": [
+    {
+      "date": "2026-12-23",
+      "lines": [
+        "Shorter, clearer page headings",
+        "Sources list now spans the full width in four columns",
+        "Removed the personal name from the footer and legal page"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "lines": [
+        "Light and dark themes with a one-tap switch, plus four accent colours",
+        "Changes grouped by year, with collapsible sections",
+        "Dashboard tiles are clickable and filter every chart",
+        "Colourful icons across the footer"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "lines": [
+        "Launched at retirementradar.dev",
+        "\"Due in the next 15 days\" alerts on the timeline and dashboard",
+        "Live dashboard with charts and filters",
+        "Realistic HD globe background, country flags and a region filter",
+        "Compact filters, self-hosted fonts, and a legal & privacy page"
+      ]
+    }
+  ]
+}

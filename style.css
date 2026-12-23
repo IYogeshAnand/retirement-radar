@@ -530,3 +530,26 @@ body:has(.legal) .lede{max-width:none}
 .srcgrid li{break-inside:avoid;margin-bottom:9px}
 @media (max-width:900px){.srcgrid{columns:2}}
 @media (max-width:600px){.srcgrid{columns:1}}
+/* "What's new" footer icon (Fluent sparkles emoji) */
+.fgrid nav a[data-fe="new"]::before{background-image:url(emoji/new.svg)}
+/* "What's new" hero pill with Diwali-style sparkle */
+.wn-pill{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--hot) 10%,transparent);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;overflow:visible}
+.wn-pill:hover{border-color:var(--hot)}
+.wn-pill:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wn-pill .wn-date{color:var(--mut)}
+.wn-pill .wn-ar{color:var(--hot)}
+.wn-pill .wn-dot{width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 8px var(--hot)}
+.wn-pill[data-seen="1"] .wn-dot{display:none}
+.wn-pill .spk{position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--hot);pointer-events:none;box-shadow:0 0 6px currentColor;animation:wn-spark 1.6s ease-out infinite}
+@keyframes wn-spark{0%{transform:translate(0,0) scale(.2);opacity:0}12%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wn-pill .spk{display:none}}
+/* "What's new" panel */
+.wn-panel{max-width:560px;max-height:82vh;overflow:auto}
+.wn-panel .wn-h{font:700 24px "Space Grotesk",sans-serif;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.wn-panel .wn-dot2{width:12px;height:12px;border-radius:50%;background:var(--hot);box-shadow:0 0 12px var(--hot)}
+.wn-panel .wn-intro{color:var(--mut);margin:0 0 16px;font-size:14px}
+.wn-panel .wn-day{padding:14px 0;border-top:1px solid var(--line)}
+.wn-panel .wn-d{font:600 13px Inter,sans-serif;color:var(--hot);margin-bottom:8px;text-transform:uppercase;letter-spacing:.04em}
+.wn-panel ul{margin:0;padding-left:20px}
+.wn-panel li{margin:0 0 7px;font-size:15px;line-height:1.45}
+@media print{.wn-pill{display:none!important}}

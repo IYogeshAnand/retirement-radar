@@ -99,6 +99,7 @@ async function main() {
   const out = { updated: changed ? today : old.updated || today, checked: today, checkedAt, sources: status, items: unique };
   fs.writeFileSync(DATA, JSON.stringify(out, null, 0) + "\n");
 
+  try { require("./whatsnew"); } catch (e) { /* changelog is best-effort */ }
   buildPages();
 
   const bad = status.filter(s => !s.ok).length;

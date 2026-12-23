@@ -15,12 +15,13 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Retirement Radar","url":"https://retirementradar.dev/","description":"Dynamics 365 and Power Platform deprecations and retirement dates from Microsoft Learn, updated daily."}</script>
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="feed.xml">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=8b6f8c62"><script src="i18n.js?v=8b6f8c62"></script><script src="range.js?v=8b6f8c62"></script><script src="countries.js?v=8b6f8c62"></script><script src="prefs.js?v=8b6f8c62"></script><script src="globe.js?v=8b6f8c62" defer></script></head><body>
+<link rel="stylesheet" href="style.css?v=dbf83c0a"><script src="i18n.js?v=dbf83c0a"></script><script src="range.js?v=dbf83c0a"></script><script src="countries.js?v=dbf83c0a"></script><script src="prefs.js?v=dbf83c0a"></script><script src="globe.js?v=dbf83c0a" defer></script></head><body>
 
 <header><div class="wrap">
   <div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar<span class="tools"><a class="rss hb dash" href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a class="rss hb" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><details class="menu"><summary class="theme-btn" data-ic="share-2" data-i18n="menu_share">Share &amp; subscribe</summary><div class="menu-list"><a class="m-only" href="this-week/" data-ic="calendar-clock" data-i18n="wk_btn">This week</a><a href="dashboard/" data-ic="chart-column" data-i18n="db_h1">Dashboard</a><a href="compare/" data-ic="columns-2" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-ic="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button type="button" id="csvBtn" data-ic="download" data-i18n="csv">Download CSV</button><a href="embed/" data-ic="code" data-i18n="embed">Embed</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fiyogeshanand.github.io%2Fretirement-radar%2F" target="_blank" rel="noopener" data-ic="external-link" data-i18n="share_li">Share on LinkedIn</a><button type="button" id="copyLink" data-ic="copy" data-i18n="copy_link">Copy link</button></div></details><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <h1 id="headline" aria-live="polite">What Microsoft is retiring in Dynamics 365 and Power Platform</h1>
   <p class="lede" data-i18n="lede">Every deprecation Microsoft lists on Learn, for every Dynamics 365 app and Power Platform, on one timeline. Pick the products you work with. Checked every day.</p>
+  <button id="wnPill" class="wn-pill" type="button" hidden><span class="wn-dot" aria-hidden="true"></span><span class="wn-date"></span><span class="wn-sep" aria-hidden="true"> · </span><span data-i18n="f_whatsnew">What’s new</span> <span class="wn-ar" aria-hidden="true">→</span></button>
 </div></header>
 
 <div class="ctl"><div class="wrap">
@@ -108,7 +109,7 @@
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       <p class="fupd" id="upd">Loading data…</p><p class="fupd" id="updAt" data-ic="history" hidden></p></div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-fe="rss" data-i18n="rss">RSS feed</a></nav>
+      <a href="this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="rss/" data-fe="rss" data-i18n="rss">RSS feed</a><a href="#whats-new" data-fe="new" class="wn-link" data-i18n="f_whatsnew">What’s new</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author" data-fe="hello" data-i18n="f_contact">Contact</a></nav>
     <details class="fsrc"><summary id="srcsSum" data-i18n="pages_read">Pages we read</summary><ul id="srcs" class="srcgrid"></ul></details>
@@ -400,5 +401,72 @@ fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(data=>{
 <script>
 document.getElementById("copyLink").addEventListener("click",function(){var b=this;navigator.clipboard.writeText(location.href).then(function(){b.textContent=RR.t("r_copied")})});
 document.addEventListener("click",function(e){document.querySelectorAll("details.menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false})});
+</script>
+<dialog id="wnPanel" class="setp wn-panel">
+  <h2 class="wn-h"><span class="wn-dot2" aria-hidden="true"></span><span data-i18n="wn_title">What’s new</span></h2>
+  <p class="wn-intro" data-i18n="wn_intro">Updates to Retirement Radar. The deprecation data itself refreshes every day automatically.</p>
+  <div id="wnBody"></div>
+  <div class="act" style="display:flex;justify-content:flex-end;margin-top:18px"><button class="btn pri" type="button" id="wnClose" data-i18n="wn_close">Got it</button></div>
+</dialog>
+<script>
+(function () {
+  var SEEN = "rr-wn-seen";
+  var pill = document.getElementById("wnPill"), panel = document.getElementById("wnPanel"),
+      body = document.getElementById("wnBody"), closeBtn = document.getElementById("wnClose");
+  if (!pill || !panel) return;
+  var T = (window.RR && RR.t) ? RR.t.bind(RR) : function (k) { return k; };
+  function fmt(iso) {
+    var p = iso.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
+    var loc = (window.RR && RR.locale) ? RR.locale() : undefined;
+    try { return new Intl.DateTimeFormat(loc, { day: "numeric", month: "short", year: "numeric" }).format(d); }
+    catch (e) { return iso; }
+  }
+  function spark() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var cols = ["var(--hot)", "#ffffff", "#ffd36b", "#ff8ac3", "#8be9ff"];
+    for (var i = 0; i < 10; i++) {
+      var s = document.createElement("span"); s.className = "spk";
+      var a = (Math.PI * 2 * i) / 10 + Math.random(), r = 16 + Math.random() * 18;
+      s.style.setProperty("--dx", (Math.cos(a) * r).toFixed(1) + "px");
+      s.style.setProperty("--dy", (Math.sin(a) * r).toFixed(1) + "px");
+      s.style.background = cols[i % cols.length];
+      s.style.animationDelay = (Math.random() * 1.6).toFixed(2) + "s";
+      pill.appendChild(s);
+    }
+  }
+  function open() {
+    try { panel.showModal(); } catch (e) { panel.setAttribute("open", ""); }
+    localStorage.setItem(SEEN, pill.getAttribute("data-latest") || "");
+    pill.setAttribute("data-seen", "1");
+  }
+  function close() { try { panel.close(); } catch (e) { panel.removeAttribute("open"); } }
+  pill.addEventListener("click", open);
+  closeBtn.addEventListener("click", close);
+  panel.addEventListener("click", function (e) { if (e.target === panel) close(); });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".wn-link");
+    if (a) { e.preventDefault(); open(); }
+  });
+
+  fetch("whatsnew.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (wn) {
+    var entries = (wn && wn.entries) || [];
+    if (!entries.length) return;
+    var latest = entries[0].date;
+    pill.setAttribute("data-latest", latest);
+    pill.querySelector(".wn-date").textContent = T("wn_updated").replace("{d}", fmt(latest));
+    var seen = "";
+    try { seen = localStorage.getItem(SEEN) || ""; } catch (e) {}
+    pill.setAttribute("data-seen", seen === latest ? "1" : "0");
+    pill.hidden = false;
+    spark();
+    body.innerHTML = entries.map(function (e) {
+      return '<div class="wn-day"><div class="wn-d">' + fmt(e.date) + '</div><ul>' +
+        e.lines.map(function (l) {
+          return "<li>" + String(l).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }) + "</li>";
+        }).join("") + "</ul></div>";
+    }).join("");
+    if (location.hash === "#whats-new") open();
+  }).catch(function () {});
+})();
 </script>
 </body></html>

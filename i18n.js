@@ -674,3 +674,12 @@ window.RR_I18N = {
   "fr": {"f_contact": "Contact"},
   "ru": {"f_contact": "Контакты"}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+
+(function (I) { var X = {
+  "en": {"f_whatsnew": "What\u2019s new", "wn_title": "What\u2019s new", "wn_close": "Got it", "wn_updated": "Updated {d}", "wn_intro": "Updates to Retirement Radar. The deprecation data itself refreshes every day automatically."},
+  "hi": {"f_whatsnew": "\u0928\u092f\u093e \u0915\u094d\u092f\u093e \u0939\u0948", "wn_title": "\u0928\u092f\u093e \u0915\u094d\u092f\u093e \u0939\u0948", "wn_close": "\u0920\u0940\u0915 \u0939\u0948", "wn_updated": "\u0905\u092a\u0921\u0947\u091f {d}", "wn_intro": "Retirement Radar \u092e\u0947\u0902 \u092c\u0926\u0932\u093e\u0935\u0964 \u0921\u0947\u091f\u093e \u0939\u0930 \u0926\u093f\u0928 \u0905\u092a\u0928\u0947 \u0906\u092a \u0905\u092a\u0921\u0947\u091f \u0939\u094b\u0924\u093e \u0939\u0948\u0964"},
+  "ro": {"f_whatsnew": "Nout\u0103\u021bi", "wn_title": "Nout\u0103\u021bi", "wn_close": "Am \u00een\u021beles", "wn_updated": "Actualizat {d}", "wn_intro": "Modific\u0103ri la Retirement Radar. Datele se actualizeaz\u0103 automat \u00een fiecare zi."},
+  "de": {"f_whatsnew": "Neuigkeiten", "wn_title": "Neuigkeiten", "wn_close": "Verstanden", "wn_updated": "Aktualisiert {d}", "wn_intro": "\u00c4nderungen an Retirement Radar. Die Daten werden t\u00e4glich automatisch aktualisiert."},
+  "fr": {"f_whatsnew": "Nouveaut\u00e9s", "wn_title": "Nouveaut\u00e9s", "wn_close": "Compris", "wn_updated": "Mis \u00e0 jour {d}", "wn_intro": "Mises \u00e0 jour de Retirement Radar. Les donn\u00e9es se rafra\u00eechissent automatiquement chaque jour."},
+  "ru": {"f_whatsnew": "\u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e", "wn_title": "\u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e", "wn_close": "\u041f\u043e\u043d\u044f\u0442\u043d\u043e", "wn_updated": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043e {d}", "wn_intro": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f Retirement Radar. \u0414\u0430\u043d\u043d\u044b\u0435 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u043a\u0430\u0436\u0434\u044b\u0439 \u0434\u0435\u043d\u044c."}
+}; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
