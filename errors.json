@@ -1,0 +1,75 @@
+{
+  "note": "Common Dynamics 365 / Dataverse errors. Always open the plugin trace log or download the error log for the full message, and note the correlation / activity ID.",
+  "errors": [
+    {
+      "code": "0x80040217",
+      "aka": "ObjectDoesNotExist",
+      "meaning": "The record you asked for doesn't exist (or you can't see it).",
+      "causes": ["The record was deleted or merged.", "The GUID / id is wrong.", "The calling user has no read access to that record."],
+      "fix": "Verify the record id, confirm the record still exists, and check the user's security role has read access to that table and record."
+    },
+    {
+      "code": "0x80040220",
+      "aka": "PrincipalPrivilegeDenied (SecLib::AccessCheckEx)",
+      "meaning": "The user doesn't have the privilege needed for this operation.",
+      "causes": ["The security role is missing a Create / Read / Write / Delete / Append privilege.", "The privilege depth is too low (User instead of Business Unit / Organization).", "Field-level security is hiding a column."],
+      "fix": "Grant the missing privilege at the right depth on the user's security role. The message usually names the privilege and the record — match that to a role."
+    },
+    {
+      "code": "0x80040203",
+      "aka": "InvalidArgument",
+      "meaning": "A value passed to the platform was invalid.",
+      "causes": ["A wrong attribute logical name or type.", "A null where a value is required.", "A malformed OptionSet / lookup value."],
+      "fix": "Check the logical names and types of the attributes you set. For a Web API call, confirm the JSON matches the column definitions."
+    },
+    {
+      "code": "0x80040237",
+      "aka": "Duplicate record",
+      "meaning": "A duplicate detection rule blocked the create or update.",
+      "causes": ["An active duplicate detection rule matched an existing record."],
+      "fix": "Resolve or merge the duplicate, adjust the rule, or suppress duplicate detection for the request (SuppressDuplicateDetection = true) where appropriate."
+    },
+    {
+      "code": "0x80048060",
+      "aka": "Cannot delete (referenced record)",
+      "meaning": "The record can't be deleted because other records still reference it.",
+      "causes": ["A referential (Restrict) relationship has dependent records.", "Related activities, notes or child rows exist."],
+      "fix": "Delete or reassign the dependent records first, or change the relationship behaviour if deletion should cascade."
+    },
+    {
+      "code": "0x80040216",
+      "aka": "Unexpected / generic server error",
+      "meaning": "A general server-side error — the real cause is in the detail.",
+      "causes": ["A plugin or workflow threw an error.", "A SQL timeout or platform issue.", "A downstream integration failed."],
+      "fix": "Open the plugin trace log or download the log file for the inner exception and correlation id, which points to the real cause."
+    },
+    {
+      "code": "InvalidPluginExecutionException",
+      "aka": "Custom plugin / business logic error",
+      "meaning": "A plugin or custom code deliberately stopped the operation with a message.",
+      "causes": ["Validation in a registered plugin or a Power Automate flow step.", "A custom business rule in code."],
+      "fix": "The message text comes from the plugin — find the registered step on that table/message and review its logic. Enable the plugin trace log for the stack trace."
+    },
+    {
+      "code": "401",
+      "aka": "Unauthorized (Web API)",
+      "meaning": "Authentication failed for a Web API / OData call.",
+      "causes": ["Missing or expired access token.", "Wrong resource / scope.", "ADAL token against an environment that now needs MSAL."],
+      "fix": "Acquire a fresh token for the correct environment URL and scope (https://<org>.crm.dynamics.com/.default) using MSAL."
+    },
+    {
+      "code": "403",
+      "aka": "Forbidden (Web API)",
+      "meaning": "Authenticated, but not allowed to do this.",
+      "causes": ["The user/app lacks the privilege.", "The application user isn't set up with a role.", "An IP firewall or service protection limit."],
+      "fix": "Give the (application) user a security role with the needed privileges; check environment IP firewall settings."
+    },
+    {
+      "code": "429",
+      "aka": "Too Many Requests (service protection limits)",
+      "meaning": "You hit Dataverse service protection / throttling limits.",
+      "causes": ["Too many requests per connection in a short window.", "Long-running requests exceeding the time limit."],
+      "fix": "Honour the Retry-After header, back off and retry, batch requests, and reduce parallel connections."
+    }
+  ]
+}

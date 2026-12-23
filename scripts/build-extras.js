@@ -316,6 +316,45 @@ function scannerPage(H) {
   return shell(H, { pre, title: "Solution Scanner - find retiring APIs in a Dynamics 365 solution", desc: "Free in-browser scanner: drop a Dynamics 365 solution .zip and find web resources, workflows and customizations that use a retiring API. Nothing is uploaded.", url: H.SITE + "scanner/", body });
 }
 
+function convertPage(H) {
+  const pre = "../";
+  const body = `  <h1>Query Converter</h1>
+  <p class="lede">Convert between FetchXML and the Dataverse Web API (OData), right in your browser.</p>
+</div></header>
+<main class="wrap cv-wrap">
+  <p class="scan-crumb"><a href="${pre}">← Back to the timeline</a> · Tools / Query Converter</p>
+  <div class="cv-dir" role="radiogroup" aria-label="Conversion direction">
+    <label><input type="radio" name="cvdir" value="f2o" checked> FetchXML → Web API</label>
+    <label><input type="radio" name="cvdir" value="o2f"> Web API → FetchXML</label>
+  </div>
+  <div class="cv-panes">
+    <div class="cv-pane"><div class="cv-lbl"><span id="cvInLbl">FetchXML</span><button class="cv-mini" id="cvEx" type="button">Example</button></div>
+      <textarea id="cvIn" spellcheck="false" aria-label="Input" placeholder="Paste FetchXML here…"></textarea></div>
+    <div class="cv-pane"><div class="cv-lbl"><span id="cvOutLbl">Web API (OData)</span><button class="cv-mini" id="cvCopy" type="button">Copy</button></div>
+      <textarea id="cvOut" spellcheck="false" readonly aria-label="Result" placeholder="Result appears here…"></textarea></div>
+  </div>
+  <p id="cvErr" class="cv-err" role="alert"></p>
+  <p class="scan-tip">Best-effort conversion for common queries. <b>Entity-set (plural) names</b>, link-entities and complex filters may need a small manual tweak — always test the result against your environment.</p>
+</main>
+<script src="${pre}converter.js"></script>`;
+  return shell(H, { pre, title: "FetchXML to Web API (OData) converter for Dynamics 365", desc: "Free in-browser converter between FetchXML and the Dataverse Web API (OData) for Dynamics 365 and Power Platform. Nothing is uploaded.", url: H.SITE + "convert/", body });
+}
+
+function errorsPage(H) {
+  const pre = "../";
+  const body = `  <h1>Error Decoder</h1>
+  <p class="lede">Paste a Dynamics 365 / Dataverse error code or message and get the plain-English meaning and how to fix it.</p>
+</div></header>
+<main class="wrap dec-wrap">
+  <p class="scan-crumb"><a href="${pre}">← Back to the timeline</a> · Tools / Error Decoder</p>
+  <input id="decIn" class="dec-in" type="search" autocomplete="off" placeholder="Paste an error code or message — e.g. 0x80040220 or &quot;privilege denied&quot;…" aria-label="Error code or message">
+  <div id="decOut" class="dec-out"></div>
+  <p class="scan-tip">A growing list of the most common errors. For anything else, open the <b>plug-in trace log</b> or use <b>Download Log File</b> on the error dialog, and note the correlation / activity id.</p>
+</main>
+<script src="${pre}decoder.js"></script>`;
+  return shell(H, { pre, title: "Dynamics 365 error code decoder (Dataverse)", desc: "Free Dynamics 365 / Dataverse error decoder: paste an error code or message to get the meaning, common causes and the fix.", url: H.SITE + "errors/", body });
+}
+
 function buildExtras({ data, sources, items, today, helpers }) {
   const H = { ...helpers, status: helpers.statusLine(data, items, sources) };
   const urls = [];
@@ -359,7 +398,9 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
   write("scanner/index.html", scannerPage(H));
-  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated });
+  write("convert/index.html", convertPage(H));
+  write("errors/index.html", errorsPage(H));
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated }, { loc: H.SITE + "convert/", lastmod: data.updated }, { loc: H.SITE + "errors/", lastmod: data.updated });
   return { urls, items: n };
 }
 

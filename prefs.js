@@ -217,8 +217,8 @@
       var base = (function () { var h = document.querySelector(".home-btn"); return h ? h.getAttribute("href") : ""; })();
       var TOOLS = [
         { href: base + "scanner/", icon: "scan", name: "Solution Scanner", desc: "Scan a solution .zip for retiring APIs" },
-        { soon: 1, icon: "convert", name: "Query Converter", desc: "FetchXML \u21C4 OData \u21C4 Web API" },
-        { soon: 1, icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
+        { href: base + "convert/", icon: "convert", name: "Query Converter", desc: "FetchXML \u21C4 OData \u21C4 Web API" },
+        { href: base + "errors/", icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
         { soon: 1, icon: "release", name: "Release Radar", desc: "What Microsoft is adding next" }
       ];
       var wrap = document.createElement("div"); wrap.className = "tmenu-wrap";

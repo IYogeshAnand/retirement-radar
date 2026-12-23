@@ -29,12 +29,14 @@
     "be595c8",
     "2347599",
     "50b2523",
-    "10a9fad"
+    "10a9fad",
+    "167f8c5"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Add Tools menu, home tools cards, and the Solution Scanner: drop a solution .zip to find retiring APIs, scanned entirely in the browser",
         "Drop internal note from the Site updates panel",
         "Smaller hero heading",
         "Shorten page title (60 chars) and meta description (149 chars) so they fit Bing/Google length limits",
