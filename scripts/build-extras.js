@@ -168,6 +168,7 @@ function legalPage(H) {
 <li>Inter and Space Grotesk fonts, <a href="../licenses/LICENSE-Inter.txt">SIL Open Font License 1.1</a> (<a href="../licenses/LICENSE-SpaceGrotesk.txt">Space Grotesk</a>).</li>
 <li>Lucide icons, <a href="../licenses/LICENSE-Lucide.txt">ISC License</a>.</li>
 <li>Footer icons: Microsoft Fluent Emoji, <a href="../licenses/LICENSE-fluentui-emoji.txt">MIT License</a>.</li>
+<li>Solution Scanner reads .zip files with <a href="https://stuk.github.io/jszip/">JSZip</a>, <a href="../licenses/LICENSE-JSZip.txt">MIT License</a>.</li>
 <li>Country flags from flag-icons, <a href="../licenses/LICENSE-flag-icons.txt">MIT License</a>.</li>
 <li>Globe images: NASA Blue Marble and Black Marble (public domain, courtesy NASA Earth Observatory), as packaged by three-globe (MIT).</li>
 <li>Globe outline from <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain) via world-atlas, <a href="../licenses/LICENSE-world-atlas.txt">ISC License</a>.</li>
@@ -292,6 +293,29 @@ function embedPage(H, sources) {
   return shell(H, { pre: "../", title: "Free widget: upcoming Dynamics 365 and Power Platform retirements", desc: "Embed a free, self-updating list of upcoming Dynamics 365 and Power Platform retirements on your blog, intranet or SharePoint page.", url: H.SITE + "embed/", body });
 }
 
+function scannerPage(H) {
+  const pre = "../";
+  const body = `  <h1>Solution Scanner</h1>
+  <p class="lede">Drop a Dynamics 365 solution export and find everything that uses a feature Microsoft is retiring — before it breaks.</p>
+</div></header>
+<main class="wrap scan-wrap">
+  <p class="scan-crumb"><a href="${pre}">← Back to the timeline</a> · Tools / Solution Scanner</p>
+  <div id="scanDrop" class="scan-drop" tabindex="0" role="button" aria-label="Choose a solution .zip file">
+    <input id="scanInput" type="file" accept=".zip,application/zip" hidden>
+    <svg class="scan-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+    <div class="scan-t">Drop your solution .zip here</div>
+    <div class="scan-s">or <span class="scan-link">choose a file</span></div>
+  </div>
+  <p class="scan-note"><b>Private:</b> your solution is scanned entirely in your browser and is never uploaded or stored. Checks run against Microsoft Learn deprecation data — always confirm on <a href="https://learn.microsoft.com/">Microsoft Learn</a> before acting.</p>
+  <div class="scan-bar"><span id="scanStatus" class="scan-status"></span><button id="scanDl" class="btn" type="button" hidden>&#8595; Download report (CSV)</button></div>
+  <div id="scanOut"></div>
+  <p class="scan-tip">Export the <b>unmanaged</b> solution as a .zip from make.powerapps.com (Solutions → … → Export). The scan reads text files inside it (web resources, workflows, customizations); plugin assemblies (.dll) aren't inspected.</p>
+</main>
+<script src="${pre}lib/jszip.min.js"></script>
+<script src="${pre}scanner.js"></script>`;
+  return shell(H, { pre, title: "Solution Scanner - find retiring APIs in a Dynamics 365 solution", desc: "Free in-browser scanner: drop a Dynamics 365 solution .zip and find web resources, workflows and customizations that use a retiring API. Nothing is uploaded.", url: H.SITE + "scanner/", body });
+}
+
 function buildExtras({ data, sources, items, today, helpers }) {
   const H = { ...helpers, status: helpers.statusLine(data, items, sources) };
   const urls = [];
@@ -334,7 +358,8 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("dashboard/index.html", dashboardPage(H));
   write("calendar/index.html", calendarPage(H, sources, items));
   write("embed/index.html", embedPage(H, sources));
-  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated });
+  write("scanner/index.html", scannerPage(H));
+  urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated });
   return { urls, items: n };
 }
 

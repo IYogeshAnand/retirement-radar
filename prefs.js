@@ -211,6 +211,31 @@
         tools.insertBefore(d, tools.firstChild);
       }
     }
+    // Tools menu, left of the brand (links to the tool pages).
+    var brand = document.querySelector(".brand");
+    if (brand && !brand.querySelector(".tmenu-wrap")) {
+      var base = (function () { var h = document.querySelector(".home-btn"); return h ? h.getAttribute("href") : ""; })();
+      var TOOLS = [
+        { href: base + "scanner/", icon: "scan", name: "Solution Scanner", desc: "Scan a solution .zip for retiring APIs" },
+        { soon: 1, icon: "convert", name: "Query Converter", desc: "FetchXML \u21C4 OData \u21C4 Web API" },
+        { soon: 1, icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
+        { soon: 1, icon: "release", name: "Release Radar", desc: "What Microsoft is adding next" }
+      ];
+      var wrap = document.createElement("div"); wrap.className = "tmenu-wrap";
+      var tbtn = document.createElement("button"); tbtn.type = "button"; tbtn.className = "tmenu-btn"; tbtn.setAttribute("aria-expanded", "false");
+      tbtn.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3z"/><path d="M14.7 6.3 18 3l3 3-3.3 3.3"/></svg><span>' + t("tools") + '</span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+      var menu = document.createElement("div"); menu.className = "tmenu"; menu.hidden = true;
+      menu.innerHTML = TOOLS.map(function (x) {
+        var inner = '<img src="' + base + "emoji/" + x.icon + '.svg" alt="" width="22" height="22"><span class="tmi-t"><span class="tmi-n">' + x.name + (x.soon ? ' <span class="tmi-soon">' + t("soon") + "</span>" : "") + '</span><span class="tmi-d">' + x.desc + "</span></span>";
+        return x.soon ? '<span class="tmi disabled">' + inner + "</span>" : '<a class="tmi" href="' + x.href + '">' + inner + "</a>";
+      }).join("");
+      wrap.appendChild(tbtn); wrap.appendChild(menu);
+      brand.insertBefore(wrap, brand.querySelector(".tools") || null);
+      var closeT = function () { menu.hidden = true; tbtn.setAttribute("aria-expanded", "false"); };
+      tbtn.addEventListener("click", function (e) { e.stopPropagation(); var openIt = menu.hidden; menu.hidden = !openIt; tbtn.setAttribute("aria-expanded", String(openIt)); });
+      document.addEventListener("click", function (e) { if (!wrap.contains(e.target)) closeT(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeT(); });
+    }
     var up = document.createElement("button"); up.type = "button"; up.className = "to-top"; up.setAttribute("data-ic", "arrow-up"); up.setAttribute("data-i18n", "to_top"); up.textContent = t("to_top"); up.hidden = true;
     up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: smooth }); var h = document.querySelector("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } });
     document.body.appendChild(up);

@@ -13,8 +13,8 @@ const SITE = process.env.SITE_URL || "https://retirementradar.dev/";
   if (fixed !== css) fs.writeFileSync(path.join(ROOT, "style.css"), fixed);
 }
 // Changes whenever the shared files change, so browsers don't keep an old copy.
-const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js", "countries.js", "globe.js", "dashboard.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
-const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js|countries\.js|globe\.js|dashboard\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
+const V = require("crypto").createHash("md5").update(["i18n.js", "prefs.js", "style.css", "icons.css", "range.js", "countries.js", "globe.js", "dashboard.js", "scanner.js"].map(f => fs.readFileSync(path.join(ROOT, f), "utf8")).join("")).digest("hex").slice(0, 8);
+const bust = html => html.replace(/(i18n\.js|prefs\.js|style\.css|range\.js|countries\.js|globe\.js|dashboard\.js|scanner\.js)(\?v=\w+)?"/g, `$1?v=${V}"`);
 const DR = "https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec";
 
 // The same footer on every page. status: the "Checked ..." line (home fills it in from data.json).

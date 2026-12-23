@@ -692,3 +692,12 @@ window.RR_I18N = {
   "fr": {"f_whatsnew": "Mises \u00e0 jour du site", "wn_title": "Mises \u00e0 jour du site"},
   "ru": {"f_whatsnew": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0430\u0439\u0442\u0430", "wn_title": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0430\u0439\u0442\u0430"}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+
+(function (I) { var X = {
+  "en": {"tools": "Tools", "soon": "Soon"},
+  "hi": {"tools": "\u091F\u0942\u0932\u094D\u0938", "soon": "\u091C\u0932\u094D\u0926"},
+  "ro": {"tools": "Instrumente", "soon": "\u00CEn cur\u00E2nd"},
+  "de": {"tools": "Tools", "soon": "Bald"},
+  "fr": {"tools": "Outils", "soon": "Bient\u00F4t"},
+  "ru": {"tools": "\u0418\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u044B", "soon": "\u0421\u043A\u043E\u0440\u043E"}
+}; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);

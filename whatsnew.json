@@ -27,12 +27,17 @@
     "738bc44",
     "f631f8e",
     "be595c8",
-    "2347599"
+    "2347599",
+    "50b2523",
+    "10a9fad"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Drop internal note from the Site updates panel",
+        "Smaller hero heading",
+        "Shorten page title (60 chars) and meta description (149 chars) so they fit Bing/Google length limits",
         "Shorter, clearer page headings",
         "Sources list now spans the full width in four columns"
       ]
