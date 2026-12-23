@@ -645,3 +645,6 @@ a.tcards .tc:hover,.tcards a.tc:hover{border-color:var(--hot)}
 .dec-fix{font-size:14.5px;line-height:1.55;margin:0}
 /* Black & Yellow accent: selected converter toggle = black with yellow border */
 [data-accent="by"] .cv-dir label:has(input:checked){background:#111;border:2px solid var(--hot);color:#fff}
+/* Home button: colourful emoji icon, animating on hover like the footer icons */
+.home-btn::before{background:url(emoji/home.svg) center/contain no-repeat!important;-webkit-mask:none!important;mask:none!important;width:1.2em;height:1.2em}
+@media (prefers-reduced-motion:no-preference){.home-btn:hover::before,.home-btn:focus-visible::before{animation:rr-fe-bounce .9s ease-in-out infinite}}

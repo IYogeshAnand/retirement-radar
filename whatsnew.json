@@ -30,12 +30,15 @@
     "2347599",
     "50b2523",
     "10a9fad",
-    "167f8c5"
+    "167f8c5",
+    "8647a75"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Add Query Converter (FetchXML <-> Web API) and Error Decoder tools",
+        "Both live in the Tools menu and home cards",
         "Add Tools menu, home tools cards, and the Solution Scanner: drop a solution .zip to find retiring APIs, scanned entirely in the browser",
         "Drop internal note from the Site updates panel",
         "Smaller hero heading",
