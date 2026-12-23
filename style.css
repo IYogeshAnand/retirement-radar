@@ -531,7 +531,6 @@ body:has(.legal) .lede{max-width:none}
 @media (max-width:900px){.srcgrid{columns:2}}
 @media (max-width:600px){.srcgrid{columns:1}}
 /* "What's new" footer icon (Fluent sparkles emoji) */
-.fgrid nav a[data-fe="new"]::before{background-image:url(emoji/new.svg)}
 /* "What's new" hero pill with Diwali-style sparkle */
 .wn-pill{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--hot) 10%,transparent);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;overflow:visible}
 .wn-pill:hover{border-color:var(--hot)}

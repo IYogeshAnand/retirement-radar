@@ -26,7 +26,7 @@ function footer(pre, status, extra = "") {
       <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
       ${status}${extra}</div>
     <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
-      <a href="${pre}this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="${pre}dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="${pre}compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-fe="rss" data-i18n="rss">RSS feed</a><a href="${pre}#whats-new" data-fe="new" data-i18n="f_whatsnew">What’s new</a></nav>
+      <a href="${pre}this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="${pre}dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="${pre}compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="${pre}calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="${pre}rss/" data-fe="rss" data-i18n="rss">RSS feed</a></nav>
     <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
       <a href="${pre}embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="${pre}all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="${DR}" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="${pre}legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="${LINKEDIN}" rel="author" data-fe="hello" data-i18n="f_contact">Contact</a></nav>
   </div>

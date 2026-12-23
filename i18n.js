@@ -683,3 +683,12 @@ window.RR_I18N = {
   "fr": {"f_whatsnew": "Nouveaut\u00e9s", "wn_title": "Nouveaut\u00e9s", "wn_close": "Compris", "wn_updated": "Mis \u00e0 jour {d}", "wn_intro": "Mises \u00e0 jour de Retirement Radar. Les donn\u00e9es se rafra\u00eechissent automatiquement chaque jour."},
   "ru": {"f_whatsnew": "\u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e", "wn_title": "\u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e", "wn_close": "\u041f\u043e\u043d\u044f\u0442\u043d\u043e", "wn_updated": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043e {d}", "wn_intro": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f Retirement Radar. \u0414\u0430\u043d\u043d\u044b\u0435 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u043a\u0430\u0436\u0434\u044b\u0439 \u0434\u0435\u043d\u044c."}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+
+(function (I) { var X = {
+  "en": {"f_whatsnew": "Site updates", "wn_title": "Site updates"},
+  "hi": {"f_whatsnew": "\u0938\u093e\u0907\u091f \u0905\u092a\u0921\u0947\u091f", "wn_title": "\u0938\u093e\u0907\u091f \u0905\u092a\u0921\u0947\u091f"},
+  "ro": {"f_whatsnew": "Actualiz\u0103ri site", "wn_title": "Actualiz\u0103ri site"},
+  "de": {"f_whatsnew": "Site-Updates", "wn_title": "Site-Updates"},
+  "fr": {"f_whatsnew": "Mises \u00e0 jour du site", "wn_title": "Mises \u00e0 jour du site"},
+  "ru": {"f_whatsnew": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0430\u0439\u0442\u0430", "wn_title": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0430\u0439\u0442\u0430"}
+}; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
