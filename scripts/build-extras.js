@@ -142,13 +142,13 @@ function legalPage(H) {
 </div></header>
 <main><div class="wrap legal" lang="en">
 <h2>1. About this site</h2>
-<p>Retirement Radar is a free, independent project by Yogesh Anand. It lists deprecations and retirements that Microsoft publishes for Dynamics 365 and Power Platform, so people can plan ahead. It is not affiliated with, sponsored by or endorsed by Microsoft.</p>
+<p>Retirement Radar is a free, independent project. It lists deprecations and retirements that Microsoft publishes for Dynamics 365 and Power Platform, so people can plan ahead. It is not affiliated with, sponsored by or endorsed by Microsoft.</p>
 <h2>2. Where the content comes from</h2>
 <ol>
 <li>Item titles and summaries are taken from Microsoft Learn documentation pages listed under "Pages we read" on the home page. That documentation is © Microsoft Corporation and is published by Microsoft under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licence.</li>
 <li>Changes we make: we split the pages into separate items, shorten summaries, merge sub-sections into the item they belong to, and work out a single date per item. Every item links to the exact Microsoft Learn section it came from.</li>
 <li>No endorsement by Microsoft is implied. Microsoft Learn remains the authoritative source; always check it before making decisions.</li>
-<li>The site's own code, design and the date calculations are by Yogesh Anand. The source code is public on <a href="${REPO}">GitHub</a> under the <a href="${REPO}/blob/main/LICENSE">MIT licence</a>; that licence does not cover Microsoft's text.</li>
+<li>The site's own code, design and the date calculations are original. The source code is public on <a href="${REPO}">GitHub</a> under the <a href="${REPO}/blob/main/LICENSE">MIT licence</a>; that licence does not cover Microsoft's text.</li>
 </ol>
 <h2>3. Trademarks</h2>
 <p>Microsoft, Dynamics 365, Power Platform, Power Apps, Power Automate, Power BI, Copilot, Dataverse and Business Central are trademarks of the Microsoft group of companies. They are used here only to name the products the information is about.</p>
@@ -174,7 +174,7 @@ function legalPage(H) {
 <li>Region filter: the site reads country names and codes in Microsoft's text to tag country-specific items. This can miss or over-match; check the linked Microsoft page.</li>
 </ol>
 <h2>7. Contact</h2>
-<p>Questions, corrections or takedown requests: contact <a href="https://www.linkedin.com/in/yogesh-a-07039071/">Yogesh Anand on LinkedIn</a>.</p>
+<p>Questions, corrections or takedown requests: get in touch <a href="https://www.linkedin.com/in/yogesh-a-07039071/">on LinkedIn</a>.</p>
 <p class="cnt">Last updated 20 December 2026.</p>
 </div></main>`;
   return shell(H, { pre: "../", title: "Legal and privacy - Retirement Radar", desc: "Content licence (Microsoft Learn, CC BY 4.0), trademarks, no-warranty notice and privacy for Retirement Radar.", url: H.SITE + "legal/", body });

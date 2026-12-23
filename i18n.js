@@ -660,3 +660,17 @@ window.RR_I18N = {
   "fr": {"pages_read_n": "Lit {p} pages Microsoft Learn · {n} changements — voir la liste"},
   "ru": {"pages_read_n": "Читает {p} страниц Microsoft Learn · {n} изменений — показать список"}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+
+(function (I) { var X = {
+  "en": {"f_contact": "Contact",
+    "hl_up": "{n} retiring in {x}", "hl_up1": "1 retiring in {x}",
+    "hl_past": "{n} already retired in {x}", "hl_past1": "1 already retired in {x}",
+    "hl_new": "{n} newly announced in {x}", "hl_new1": "1 newly announced in {x}",
+    "hl_all": "All {n} changes in {x}", "hl_all1": "All changes in {x}: 1",
+    "hl_now": "{n} recent & upcoming in {x}", "hl_now1": "1 recent & upcoming in {x}"},
+  "hi": {"f_contact": "संपर्क"},
+  "ro": {"f_contact": "Contact"},
+  "de": {"f_contact": "Kontakt"},
+  "fr": {"f_contact": "Contact"},
+  "ru": {"f_contact": "Контакты"}
+}; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
