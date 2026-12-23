@@ -132,7 +132,7 @@ function productPage(src, sources, items, data, today) {
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><a class="home-btn" href="../" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="../" data-ic="house"><span class="sr" data-i18n="home">Home</span></a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="all_products">All products</a> / ${esc(src.family)}</p>
   <h1 data-i18n="p_h1" data-i18n-v='${esc(JSON.stringify({ p: src.full }))}'>${esc(src.full)} deprecations</h1>
   <p class="lede" data-i18n="p_lede_h" data-i18n-v='${esc(JSON.stringify({ p: esc(src.full), u: up.length, x: past.length, learn: `<a href="${esc(src.url)}">Microsoft Learn</a>`, d: data.updated }))}'>Every feature Microsoft has deprecated, removed or is retiring in ${esc(src.full)}, with the date. ${up.length} still ahead, ${past.length} already in effect. Checked every day against <a href="${esc(src.url)}">Microsoft Learn</a>; last change ${esc(DAY.format(new Date(data.updated + "T00:00:00Z")))}.</p>
@@ -196,7 +196,7 @@ function rssPage(list, sources, items, today, data) {
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../countries.js"></script><script src="../prefs.js"></script><script src="../globe.js" defer></script>
 </head><body>
 <header><div class="wrap">
-  <div class="brand"><a class="home-btn" href="../" data-ic="house" data-i18n="home">Home</a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <div class="brand"><a class="home-btn" href="../" data-ic="house"><span class="sr" data-i18n="home">Home</span></a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
   <p class="crumb"><a href="../" data-i18n="back">Back to the timeline</a></p>
   <h1 data-i18n="r_h1">Get retirements in your feed</h1>
   <p class="lede" data-i18n="r_lede">One free feed with every deprecation Microsoft newly adds for Dynamics 365 and Power Platform, plus everything retiring in the next 6 months. Updated every day, so you hear about changes without checking the site.</p>

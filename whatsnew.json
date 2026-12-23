@@ -31,12 +31,14 @@
     "50b2523",
     "10a9fad",
     "167f8c5",
-    "8647a75"
+    "8647a75",
+    "03bf566"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Home button: colourful house emoji icon with hover animation",
         "Add Query Converter (FetchXML <-> Web API) and Error Decoder tools",
         "Both live in the Tools menu and home cards",
         "Add Tools menu, home tools cards, and the Solution Scanner: drop a solution .zip to find retiring APIs, scanned entirely in the browser",
