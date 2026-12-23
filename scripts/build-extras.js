@@ -400,8 +400,228 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("scanner/index.html", scannerPage(H));
   write("convert/index.html", convertPage(H));
   write("errors/index.html", errorsPage(H));
+  write("tools/index.html", toolsPage(H));
+  write("json/index.html", fmtPage(H, { kind: "json", slug: "json", name: "JSON Formatter", ph: "JSON", h1: "JSON Formatter & Validator", lede: "Format, minify and validate JSON, right in your browser.", title: "JSON formatter, validator and minifier (local)", desc: "Free in-browser JSON formatter, validator and minifier. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded." }));
+  write("xml/index.html", fmtPage(H, { kind: "xml", slug: "xml", name: "XML Formatter", ph: "XML", h1: "XML Formatter & Validator", lede: "Format, minify and validate XML \u2014 handy for customizations, ribbon and FetchXML.", title: "XML formatter, validator and minifier (local)", desc: "Free in-browser XML formatter, validator and minifier for Dynamics 365 customizations. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded. For FetchXML, try the dedicated FetchXML Formatter." }));
+  write("javascript/index.html", fmtPage(H, { kind: "js", slug: "javascript", name: "JavaScript Beautifier", ph: "JavaScript", h1: "JavaScript Beautifier", lede: "Tidy up minified or messy JavaScript web-resource code, right in your browser.", title: "JavaScript beautifier for Dynamics 365 web resources", desc: "Free in-browser JavaScript beautifier for Dynamics 365 web resources. Nothing is uploaded.", tip: "Powered by js-beautify, running entirely in your browser. Nothing is uploaded." }));
+  write("fetchxml/index.html", fetchlintPage(H));
+  write("webapi/index.html", webapiPage(H));
+  write("jwt/index.html", jwtPage(H));
+  write("base64/index.html", encdecPage(H));
+  write("guid/index.html", guidPage(H));
+  write("tracelog/index.html", tracelogPage(H));
+  write("throttling/index.html", throttlePage(H));
+  write("jscheck/index.html", pastejsPage(H));
+  const toolSlugs = ["tools", "json", "xml", "javascript", "fetchxml", "webapi", "jwt", "base64", "guid", "tracelog", "throttling", "jscheck"];
   urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated }, { loc: H.SITE + "convert/", lastmod: data.updated }, { loc: H.SITE + "errors/", lastmod: data.updated });
+  toolSlugs.forEach(function (s) { urls.push({ loc: H.SITE + s + "/", lastmod: data.updated }); });
   return { urls, items: n };
+}
+
+// ---------- developer tools ----------
+function crumb(pre, name) {
+  return `<p class="scan-crumb"><a href="${pre}">\u2190 Back to the timeline</a> \u00b7 <a href="${pre}tools/">Tools</a> / ${name}</p>`;
+}
+function toolHead(h1, lede) {
+  return `  <h1>${h1}</h1>\n  <p class="lede">${lede}</p>\n</div></header>`;
+}
+
+function fmtPage(H, o) {
+  const pre = "../";
+  const min = o.kind === "js" ? "" : `<button class="cv-mini" id="fmtMin" type="button">Minify</button>`;
+  const beautify = o.kind === "js" ? `<script src="${pre}beautify.js"></script>` : "";
+  const body = `${toolHead(o.h1, o.lede)}
+<main class="wrap tool-wrap" data-fmt="${o.kind}">
+  ${crumb(pre, o.name)}
+  <div class="fmt-bar"><button class="btn" id="fmtFormat" type="button">Format</button>${min}<button class="cv-mini" id="fmtEx" type="button">Example</button><span class="fmt-sp"></span><button class="cv-mini" id="fmtCopy" type="button">Copy</button></div>
+  <div class="cv-panes">
+    <div class="cv-pane"><textarea id="fmtIn" spellcheck="false" aria-label="Input" placeholder="Paste ${o.ph} here\u2026"></textarea></div>
+    <div class="cv-pane"><textarea id="fmtOut" spellcheck="false" readonly aria-label="Result" placeholder="Result appears here\u2026"></textarea></div>
+  </div>
+  <p id="fmtErr" class="cv-err" role="alert"></p>
+  <p class="scan-tip">${o.tip}</p>
+</main>
+${beautify}<script src="${pre}formatters.js"></script>`;
+  return shell(H, { pre, title: o.title, desc: o.desc, url: H.SITE + o.slug + "/", body });
+}
+
+function fetchlintPage(H) {
+  const pre = "../";
+  const body = `${toolHead("FetchXML Formatter & Linter", "Pretty-print FetchXML and flag common mistakes, right in your browser.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "FetchXML Formatter")}
+  <div class="fmt-bar"><button class="btn" id="fxRun" type="button">Format & check</button><button class="cv-mini" id="fxEx" type="button">Example</button><span class="fmt-sp"></span><button class="cv-mini" id="fxCopy" type="button">Copy</button></div>
+  <div class="cv-panes">
+    <div class="cv-pane"><textarea id="fxIn" spellcheck="false" aria-label="FetchXML input" placeholder="Paste FetchXML here\u2026"></textarea></div>
+    <div class="cv-pane"><textarea id="fxOut" spellcheck="false" readonly aria-label="Formatted FetchXML" placeholder="Formatted FetchXML appears here\u2026"></textarea></div>
+  </div>
+  <p id="fxErr" class="cv-err" role="alert"></p>
+  <ul id="fxReport" class="lint-list"></ul>
+  <p class="scan-tip">Checks are advisory and run entirely in your browser \u2014 nothing is uploaded. Always test the query against your own environment.</p>
+</main>
+<script src="${pre}fetchlint.js"></script>`;
+  return shell(H, { pre, title: "FetchXML formatter and linter for Dynamics 365", desc: "Free in-browser FetchXML beautifier and linter: format FetchXML and catch common Dataverse query mistakes. Nothing is uploaded.", url: H.SITE + "fetchxml/", body });
+}
+
+function webapiPage(H) {
+  const pre = "../";
+  const f = (id, label, ph) => `<label class="wa-f"><span>${label}</span><input id="${id}" type="text" spellcheck="false" placeholder="${ph}"></label>`;
+  const outBlock = (id, label) => `<div class="wa-out"><div class="wa-ol"><span>${label}</span><button class="cv-mini" data-wacopy="${id}" type="button">Copy</button></div><pre id="${id}" class="wa-pre"></pre></div>`;
+  const body = `${toolHead("Web API Request Builder", "Build a Dataverse Web API (OData) request and copy ready-made snippets. Nothing is sent \u2014 it builds the request, you run it in your own signed-in session.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "Web API Request Builder")}
+  <div class="wa-grid">
+    ${f("waOrg", "Org URL", "https://org.crm.dynamics.com")}
+    <label class="wa-f wa-ver"><span>API version</span><input id="waVer" type="text" value="v9.2"></label>
+    ${f("waSet", "Entity set (plural)", "accounts")}
+    ${f("waTop", "$top", "50")}
+    ${f("waSelect", "$select", "name,telephone1")}
+    ${f("waOrderby", "$orderby", "name asc")}
+    ${f("waFilter", "$filter", "statecode eq 0")}
+    ${f("waExpand", "$expand", "primarycontactid($select=fullname)")}
+  </div>
+  <div class="fmt-bar"><button class="cv-mini" id="waEx" type="button">Example</button></div>
+  ${outBlock("waUrl", "Request URL")}
+  ${outBlock("waHeaders", "Headers")}
+  ${outBlock("waJs", "JavaScript (fetch)")}
+  ${outBlock("waCs", "C# (HttpClient)")}
+  <p class="scan-tip">A public website can't call your Dataverse directly (it needs sign-in and blocks cross-origin calls), so this builds the request for you to run in your authenticated browser tab, Postman, or code. Entity-set names are plural \u2014 check yours.</p>
+</main>
+<script src="${pre}webapi.js"></script>`;
+  return shell(H, { pre, title: "Dataverse Web API (OData) request builder for Dynamics 365", desc: "Free in-browser builder for Dataverse Web API (OData) requests: set $select, $filter, $expand and more, then copy the URL and fetch/C# snippets.", url: H.SITE + "webapi/", body });
+}
+
+function jwtPage(H) {
+  const pre = "../";
+  const body = `${toolHead("JWT Decoder", "Decode a JSON Web Token (bearer token) locally. Nothing leaves your browser; the signature is not verified.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "JWT Decoder")}
+  <textarea id="jwtIn" class="tool-ta" spellcheck="false" aria-label="JWT" placeholder="Paste a JWT (bearer token) here\u2026"></textarea>
+  <div id="jwtOut" class="jwt-out"></div>
+  <p id="jwtErr" class="cv-err" role="alert"></p>
+  <p class="scan-tip">Decoding happens entirely in your browser \u2014 the token is never sent anywhere. This tool does not verify the signature; never paste a production token you don't control.</p>
+</main>
+<script src="${pre}jwt.js"></script>`;
+  return shell(H, { pre, title: "JWT decoder for Dynamics 365 and Azure (local, no upload)", desc: "Free in-browser JWT (bearer token) decoder: read the header, payload and claims of a Dataverse or Azure AD token. Nothing is uploaded.", url: H.SITE + "jwt/", body });
+}
+
+function encdecPage(H) {
+  const pre = "../";
+  const r = (v, label, checked) => `<label><input type="radio" name="edmode" value="${v}"${checked ? " checked" : ""}> ${label}</label>`;
+  const body = `${toolHead("Base64 & URL Encoder / Decoder", "Encode or decode Base64 and URL text, right in your browser.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "Base64 / URL")}
+  <div class="cv-dir" role="radiogroup" aria-label="Mode">${r("b64e", "Base64 encode", 1)}${r("b64d", "Base64 decode")}${r("urle", "URL encode")}${r("urld", "URL decode")}</div>
+  <div class="cv-panes">
+    <div class="cv-pane"><textarea id="edIn" spellcheck="false" aria-label="Input" placeholder="Type or paste text\u2026"></textarea></div>
+    <div class="cv-pane"><div class="cv-lbl"><span>Result</span><button class="cv-mini" id="edCopy" type="button">Copy</button></div><textarea id="edOut" spellcheck="false" readonly aria-label="Result" placeholder="Result appears here\u2026"></textarea></div>
+  </div>
+  <p id="edErr" class="cv-err" role="alert"></p>
+  <p class="scan-tip">Runs entirely in your browser (UTF-8 safe). Nothing is uploaded.</p>
+</main>
+<script src="${pre}encdec.js"></script>`;
+  return shell(H, { pre, title: "Base64 and URL encoder / decoder (local)", desc: "Free in-browser Base64 and URL encoder and decoder, UTF-8 safe. Nothing is uploaded.", url: H.SITE + "base64/", body });
+}
+
+function guidPage(H) {
+  const pre = "../";
+  const b = (m, label) => `<button class="cv-mini" data-gu="${m}" type="button">${label}</button>`;
+  const body = `${toolHead("GUID Toolbox", "Validate, reformat, clean and generate GUIDs \u2014 handy for Dataverse record and solution IDs.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "GUID Toolbox")}
+  <div class="fmt-bar">${b("valid", "Validate")}${b("lower", "Lowercase")}${b("upper", "Uppercase")}${b("braces", "{Braces}")}${b("nodash", "No dashes")}${b("gen", "Generate 5")}<span class="fmt-sp"></span><button class="cv-mini" id="guCopy" type="button">Copy</button></div>
+  <div class="cv-panes">
+    <div class="cv-pane"><textarea id="guIn" spellcheck="false" aria-label="Input GUIDs" placeholder="Paste GUIDs (any format), one or many\u2026"></textarea></div>
+    <div class="cv-pane"><textarea id="guOut" spellcheck="false" readonly aria-label="Result" placeholder="Result appears here\u2026"></textarea></div>
+  </div>
+  <p id="guStatus" class="gu-status" role="status"></p>
+  <p class="scan-tip">Generated GUIDs are random (v4) and created in your browser \u2014 good for test data. Nothing is uploaded.</p>
+</main>
+<script src="${pre}guid.js"></script>`;
+  return shell(H, { pre, title: "GUID validator, formatter and generator for Dynamics 365", desc: "Free in-browser GUID toolbox: validate, reformat (braces, casing, no dashes), bulk-clean and generate GUIDs for Dataverse. Nothing is uploaded.", url: H.SITE + "guid/", body });
+}
+
+function tracelogPage(H) {
+  const pre = "../";
+  const body = `${toolHead("Plugin Trace Log Formatter", "Paste a Dynamics 365 plugin trace log and get a readable, filterable view with the exception highlighted.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "Plugin Trace Log")}
+  <textarea id="tlIn" class="tool-ta" spellcheck="false" aria-label="Trace log" placeholder="Paste a plugin trace log here\u2026"></textarea>
+  <div class="fmt-bar"><button class="btn" id="tlRun" type="button">Format</button><button class="cv-mini" id="tlEx" type="button">Example</button><label class="tl-opt"><input type="checkbox" id="tlHideStack"> Hide stack frames</label><input id="tlFilter" class="tl-filter" type="text" placeholder="Filter lines\u2026" aria-label="Filter lines"></div>
+  <div id="tlSummary" class="tl-summary"></div>
+  <div id="tlOut" class="tl-out"></div>
+  <p class="scan-tip">Runs entirely in your browser \u2014 nothing is uploaded. Detected error codes link to the Error Decoder.</p>
+</main>
+<script src="${pre}tracelog.js"></script>`;
+  return shell(H, { pre, title: "Dynamics 365 plugin trace log formatter and viewer", desc: "Free in-browser plugin trace log formatter for Dynamics 365: highlight the exception, hide stack frames and filter lines. Nothing is uploaded.", url: H.SITE + "tracelog/", body });
+}
+
+function throttlePage(H) {
+  const pre = "../";
+  const f = (id, label, ph) => `<label class="th-f"><span>${label}</span><input id="${id}" type="number" min="0" placeholder="${ph}"></label>`;
+  const body = `${toolHead("Service Protection Limit Estimator", "Estimate whether your request volume will hit Dataverse service protection (throttling) limits.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "Throttling Estimator")}
+  <div class="th-grid">${f("thReq", "Requests in 5 minutes", "6000")}${f("thMs", "Avg execution per request (ms)", "150")}${f("thConc", "Concurrent requests", "20")}<button class="cv-mini" id="thEx" type="button">Example</button></div>
+  <div id="thOut" class="th-out"></div>
+  <ul id="thTips" class="th-tips"></ul>
+  <p class="scan-tip">Limits are per user, per Dataverse web server, over a 5-minute sliding window: 6,000 requests, 20 minutes combined execution time, and 52 concurrent requests. Plug-ins and custom workflow activities don't count. Microsoft can change these; always handle 429 responses.</p>
+</main>
+<script src="${pre}throttle.js"></script>`;
+  return shell(H, { pre, title: "Dataverse service protection (throttling) limit estimator", desc: "Free estimator for Dataverse service protection API limits: check requests, execution time and concurrency against the 5-minute limits for Dynamics 365.", url: H.SITE + "throttling/", body });
+}
+
+function pastejsPage(H) {
+  const pre = "../";
+  const body = `${toolHead("JavaScript Deprecation Checker", "Paste a web resource or JavaScript snippet and find retiring Dynamics 365 client APIs.")}
+<main class="wrap tool-wrap">
+  ${crumb(pre, "JS Deprecation Checker")}
+  <textarea id="pjIn" class="tool-ta" spellcheck="false" aria-label="JavaScript" placeholder="Paste JavaScript / web resource code here\u2026"></textarea>
+  <div class="fmt-bar"><button class="cv-mini" id="pjEx" type="button">Example</button></div>
+  <div id="pjOut" class="pj-out"></div>
+  <p class="scan-tip">Uses the same rules as the Solution Scanner, on a single snippet. Runs entirely in your browser \u2014 nothing is uploaded.</p>
+</main>
+<script src="${pre}pastejs.js"></script>`;
+  return shell(H, { pre, title: "Dynamics 365 JavaScript deprecation checker (paste code)", desc: "Free in-browser checker: paste a Dynamics 365 web resource or JavaScript and find deprecated client APIs like Xrm.Page, ADAL and old OData. Nothing is uploaded.", url: H.SITE + "jscheck/", body });
+}
+
+function TOOL_GROUPS() {
+  return [
+    { k: "g_scan", id: "scan", title: "Scan & check", items: [
+      { href: "scanner/", icon: "scan", name: "Solution Scanner", desc: "Drop a solution .zip, find retiring APIs" },
+      { href: "jscheck/", icon: "scan", name: "JS Deprecation Checker", desc: "Paste JS, find retiring client APIs" },
+      { href: "errors/", icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
+      { href: "throttling/", icon: "release", name: "Throttling Estimator", desc: "Check service protection limits" } ] },
+    { k: "g_convert", id: "convert", title: "Convert & build", items: [
+      { href: "convert/", icon: "convert", name: "Query Converter", desc: "FetchXML \u21c4 Web API (OData)" },
+      { href: "webapi/", icon: "convert", name: "Web API Request Builder", desc: "Build a Web API URL + snippets" } ] },
+    { k: "g_format", id: "format", title: "Format & validate", items: [
+      { href: "json/", icon: "convert", name: "JSON Formatter", desc: "Format, minify, validate JSON" },
+      { href: "xml/", icon: "convert", name: "XML Formatter", desc: "Format and validate XML" },
+      { href: "javascript/", icon: "convert", name: "JavaScript Beautifier", desc: "Tidy up web resource code" },
+      { href: "fetchxml/", icon: "convert", name: "FetchXML Formatter", desc: "Beautify + lint FetchXML" } ] },
+    { k: "g_decode", id: "decode", title: "Decode & inspect", items: [
+      { href: "jwt/", icon: "error", name: "JWT Decoder", desc: "Read a bearer token locally" },
+      { href: "base64/", icon: "convert", name: "Base64 / URL", desc: "Encode and decode text" },
+      { href: "tracelog/", icon: "error", name: "Plugin Trace Log", desc: "Make a trace log readable" },
+      { href: "guid/", icon: "convert", name: "GUID Toolbox", desc: "Validate, format, generate GUIDs" } ] }
+  ];
+}
+
+function toolsPage(H) {
+  const pre = "../";
+  const groups = TOOL_GROUPS().map(function (g) {
+    const cards = g.items.map(function (x) {
+      return `<a class="tcard" href="${pre}${x.href}"><img src="${pre}emoji/${x.icon}.svg" alt="" width="30" height="30"><span class="tcard-t">${x.name}</span><span class="tcard-d">${x.desc}</span></a>`;
+    }).join("");
+    return `<section class="tgroup" id="${g.id}"><h2 data-i18n="${g.k}">${g.title}</h2><div class="tcard-grid">${cards}</div></section>`;
+  }).join("");
+  const body = `${toolHead("Tools for Dynamics 365 & Power Platform developers", "Free tools that run entirely in your browser \u2014 nothing is uploaded. No sign-in, no ads.")}
+<main class="wrap tool-wrap tools-landing">
+  <p class="scan-crumb"><a href="${pre}">\u2190 Back to the timeline</a> \u00b7 Tools</p>
+  ${groups}
+</main>`;
+  return shell(H, { pre, title: "Free Dynamics 365 & Power Platform developer tools", desc: "A free toolbox for Dynamics 365 and Power Platform developers: solution scanner, FetchXML/Web API converter, error decoder, JWT decoder, formatters and more. All in-browser.", url: H.SITE + "tools/", body });
 }
 
 module.exports = { buildExtras };

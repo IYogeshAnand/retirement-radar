@@ -701,3 +701,15 @@ window.RR_I18N = {
   "fr": {"tools": "Outils", "soon": "Bient\u00F4t"},
   "ru": {"tools": "\u0418\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u044B", "soon": "\u0421\u043A\u043E\u0440\u043E"}
 }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+(function (I) { var X = { "en": {
+  "copy": "Copy", "fmt_invalid": "Couldn't parse \u2014",
+  "jwt_bad": "That doesn't look like a JWT.", "jwt_expired": "Expired", "jwt_valid_until": "Valid until", "jwt_notyet": "Not valid before", "jwt_key": "Key claims", "jwt_header": "Header", "jwt_payload": "Payload",
+  "ed_bad": "Couldn't decode \u2014",
+  "gu_gen_n": "Generated {n} GUIDs", "gu_valid": "valid", "gu_found": "found", "gu_gen": "Generate",
+  "tl_none": "No exception detected \u2014 showing the log as-is.", "tl_nomatch": "No lines match.",
+  "th_over": "Over limit", "th_near": "Getting close", "th_ok": "Within limit", "th_requests": "Requests (per 5 min)", "th_exec": "Execution time (per 5 min)", "th_conc": "Concurrent requests",
+  "th_tip_req": "You're over 6,000 requests in 5 minutes \u2014 batch operations ($batch) or spread the load across time.", "th_tip_exec": "Combined execution time exceeds 20 minutes \u2014 simplify queries, select fewer columns, or reduce volume.", "th_tip_conc": "More than 52 concurrent requests \u2014 lower your parallelism (e.g. a smaller thread/degree-of-parallelism).", "th_tip_retry": "Always honour the Retry-After header on a 429 and retry with back-off.",
+  "pj_clean": "No retiring APIs found in this code.", "pj_found": "{n} potential issue(s) found.", "pj_details": "Details",
+  "tools_all": "All tools", "tools_sub": "Free, in-browser tools for Dynamics 365 and Power Platform developers. Nothing is uploaded.",
+  "g_format": "Format & validate", "g_convert": "Convert & build", "g_decode": "Decode & inspect", "g_scan": "Scan & check"
+} }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);

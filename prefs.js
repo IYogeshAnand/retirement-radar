@@ -216,18 +216,19 @@
     if (brand && !brand.querySelector(".tmenu-wrap")) {
       var base = (function () { var h = document.querySelector(".home-btn"); return h ? h.getAttribute("href") : ""; })();
       var TOOLS = [
-        { href: base + "scanner/", icon: "scan", name: "Solution Scanner", desc: "Scan a solution .zip for retiring APIs" },
-        { href: base + "convert/", icon: "convert", name: "Query Converter", desc: "FetchXML \u21C4 OData \u21C4 Web API" },
-        { href: base + "errors/", icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
-        { soon: 1, icon: "release", name: "Release Radar", desc: "What Microsoft is adding next" }
+        { href: base + "tools/#scan", icon: "scan", name: t("g_scan"), desc: "Scanner, JS check, errors, throttling" },
+        { href: base + "tools/#convert", icon: "convert", name: t("g_convert"), desc: "FetchXML \u21C4 Web API, request builder" },
+        { href: base + "tools/#format", icon: "convert", name: t("g_format"), desc: "JSON, XML, JavaScript, FetchXML" },
+        { href: base + "tools/#decode", icon: "error", name: t("g_decode"), desc: "JWT, Base64, trace log, GUID" },
+        { href: base + "tools/", icon: "release", name: t("tools_all"), desc: "Browse every tool on one page", all: 1 }
       ];
       var wrap = document.createElement("div"); wrap.className = "tmenu-wrap";
       var tbtn = document.createElement("button"); tbtn.type = "button"; tbtn.className = "tmenu-btn"; tbtn.setAttribute("aria-expanded", "false");
       tbtn.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3z"/><path d="M14.7 6.3 18 3l3 3-3.3 3.3"/></svg><span>' + t("tools") + '</span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
       var menu = document.createElement("div"); menu.className = "tmenu"; menu.hidden = true;
       menu.innerHTML = TOOLS.map(function (x) {
-        var inner = '<img src="' + base + "emoji/" + x.icon + '.svg" alt="" width="22" height="22"><span class="tmi-t"><span class="tmi-n">' + x.name + (x.soon ? ' <span class="tmi-soon">' + t("soon") + "</span>" : "") + '</span><span class="tmi-d">' + x.desc + "</span></span>";
-        return x.soon ? '<span class="tmi disabled">' + inner + "</span>" : '<a class="tmi" href="' + x.href + '">' + inner + "</a>";
+        var inner = '<img src="' + base + "emoji/" + x.icon + '.svg" alt="" width="22" height="22"><span class="tmi-t"><span class="tmi-n">' + x.name + '</span><span class="tmi-d">' + x.desc + "</span></span>";
+        return '<a class="tmi' + (x.all ? " tmi-all" : "") + '" href="' + x.href + '">' + inner + "</a>";
       }).join("");
       wrap.appendChild(tbtn); wrap.appendChild(menu);
       brand.insertBefore(wrap, brand.querySelector(".tools") || null);
@@ -241,7 +242,19 @@
     document.body.appendChild(up);
     var on = function () { up.hidden = window.scrollY < 600; }; window.addEventListener("scroll", on, { passive: true }); on();
   }
-  document.addEventListener("DOMContentLoaded", function () { bg(); nav(); apply(); });
+  function reveal() {
+    try {
+      if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var els = [];
+      var hw = document.querySelector("header .wrap");
+      if (hw) [].push.apply(els, hw.children);
+      var main = document.querySelector("main");
+      if (main) [].push.apply(els, [].slice.call(main.children, 0, 5));
+      els.forEach(function (e, i) { e.style.animationDelay = Math.min(i * 65, 650) + "ms"; e.classList.add("rr-r"); });
+      if (els.length) document.documentElement.classList.add("rr-anim");
+    } catch (e) {}
+  }
+  document.addEventListener("DOMContentLoaded", function () { bg(); nav(); apply(); reveal(); });
   if (document.body) bg();
   window.RR = {
     country: function () { return P.cc || ""; },

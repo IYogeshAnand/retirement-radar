@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XML formatter, validator and minifier (local) | Retirement Radar</title>
+<meta name="description" content="Free in-browser XML formatter, validator and minifier for Dynamics 365 customizations. Nothing is uploaded.">
+<link rel="canonical" href="https://retirementradar.dev/xml/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
+<meta property="og:title" content="XML formatter, validator and minifier (local)"><meta property="og:description" content="Free in-browser XML formatter, validator and minifier for Dynamics 365 customizations. Nothing is uploaded.">
+<meta property="og:url" content="https://retirementradar.dev/xml/"><meta property="og:image" content="https://retirementradar.dev/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../style.css?v=4cb8b587"><script src="../i18n.js?v=4cb8b587"></script><script src="../range.js?v=4cb8b587"></script><script src="../countries.js?v=4cb8b587"></script><script src="../prefs.js?v=4cb8b587"></script><script src="../globe.js?v=4cb8b587" defer></script>
+
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><a class="home-btn" href="../" data-ic="house"><span class="sr" data-i18n="home">Home</span></a><span class="dot" aria-hidden="true"></span><a href="../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <h1>XML Formatter & Validator</h1>
+  <p class="lede">Format, minify and validate XML — handy for customizations, ribbon and FetchXML.</p>
+</div></header>
+<main class="wrap tool-wrap" data-fmt="xml">
+  <p class="scan-crumb"><a href="../">← Back to the timeline</a> · <a href="../tools/">Tools</a> / XML Formatter</p>
+  <div class="fmt-bar"><button class="btn" id="fmtFormat" type="button">Format</button><button class="cv-mini" id="fmtMin" type="button">Minify</button><button class="cv-mini" id="fmtEx" type="button">Example</button><span class="fmt-sp"></span><button class="cv-mini" id="fmtCopy" type="button">Copy</button></div>
+  <div class="cv-panes">
+    <div class="cv-pane"><textarea id="fmtIn" spellcheck="false" aria-label="Input" placeholder="Paste XML here…"></textarea></div>
+    <div class="cv-pane"><textarea id="fmtOut" spellcheck="false" readonly aria-label="Result" placeholder="Result appears here…"></textarea></div>
+  </div>
+  <p id="fmtErr" class="cv-err" role="alert"></p>
+  <p class="scan-tip">Runs entirely in your browser — nothing is uploaded. For FetchXML, try the dedicated FetchXML Formatter.</p>
+</main>
+<script src="../formatters.js?v=4cb8b587"></script>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
+      <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
+      <p class="fupd" data-i18n="upd" data-i18n-v='{&quot;a&quot;:&quot;23 Dec 2026&quot;,&quot;b&quot;:&quot;18 Dec 2026&quot;,&quot;n&quot;:456,&quot;s&quot;:20}'>Checked 23 Dec 2026. Last change found 18 Dec 2026. 456 items from 20 Microsoft Learn pages.</p><p class="fupd" data-ic="history" data-i18n="upd_time" data-i18n-v='{&quot;t&quot;:&quot;2026-12-23T00:34Z&quot;}'>Data last read from Microsoft Learn: 2026-12-23 00:34 UTC (your local time)</p></div>
+    <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
+      <a href="../this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="../dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="../compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="../calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="../rss/" data-fe="rss" data-i18n="rss">RSS feed</a></nav>
+    <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
+      <a href="../embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="../all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="../legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author" data-fe="hello" data-i18n="f_contact">Contact</a></nav>
+  </div>
+  <div class="fbase">
+    <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
+    <p>© 2026 Retirement Radar. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
+    <p class="disc"><span aria-hidden="true">* </span><span data-i18n="f_disc">Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn.</span> <a href="../legal/" data-i18n="f_legal">Legal and privacy</a></p>
+  </div>
+</div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
+</body></html>

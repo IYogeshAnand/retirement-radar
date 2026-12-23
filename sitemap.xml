@@ -487,4 +487,16 @@
   <url><loc>https://retirementradar.dev/scanner/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://retirementradar.dev/convert/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://retirementradar.dev/errors/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/tools/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/json/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/xml/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/javascript/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/fetchxml/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/webapi/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/jwt/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/base64/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/guid/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/tracelog/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/throttling/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/jscheck/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
 </urlset>

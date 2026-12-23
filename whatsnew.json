@@ -32,12 +32,14 @@
     "10a9fad",
     "167f8c5",
     "8647a75",
-    "03bf566"
+    "03bf566",
+    "182560b"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Home button: icon-only (house emoji), label kept for screen readers",
         "Home button: colourful house emoji icon with hover animation",
         "Add Query Converter (FetchXML <-> Web API) and Error Decoder tools",
         "Both live in the Tools menu and home cards",
