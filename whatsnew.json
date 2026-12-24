@@ -34,12 +34,15 @@
     "8647a75",
     "03bf566",
     "182560b",
-    "29f25e7"
+    "29f25e7",
+    "87e7881"
   ],
   "entries": [
     {
       "date": "2026-12-23",
       "lines": [
+        "Move dark-mode toggle to the left (brand) and the Tools menu to the right cluster",
+        "Fix reveal-animation stacking so the Tools dropdown opens cleanly over content",
         "Add 11 in-browser dev tools, /tools/ landing page, compact grouped Tools menu, and reveal-on-load animation",
         "Home button: icon-only (house emoji), label kept for screen readers",
         "Home button: colourful house emoji icon with hover animation",
