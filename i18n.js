@@ -713,3 +713,10 @@ window.RR_I18N = {
   "tools_all": "All tools", "tools_sub": "Free, in-browser tools for Dynamics 365 and Power Platform developers. Nothing is uploaded.",
   "g_format": "Format & validate", "g_convert": "Convert & build", "g_decode": "Decode & inspect", "g_scan": "Scan & check"
 } }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);
+(function (I) { var X = { "en": {
+  "aff_empty": "Tick the apps you use above to see what affects you.",
+  "aff_loading": "Loading\u2026", "aff_err": "Couldn't load the data \u2014 please refresh.",
+  "aff_sum": "{up} coming up \u00b7 {past} already in effect for your apps.",
+  "aff_upcoming": "Coming up for you", "aff_noup": "Nothing upcoming for your apps right now \u2014 good news.",
+  "aff_ineffect": "Already in effect \u2014 make sure you've handled these ({n})"
+} }; for (var l in X) if (I[l]) for (var k in X[l]) I[l][k] = X[l][k]; })(window.RR_I18N);

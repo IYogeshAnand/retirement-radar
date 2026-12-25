@@ -217,7 +217,7 @@
     if (brand && !brand.querySelector(".tmenu-wrap")) {
       var base = (function () { var h = document.querySelector(".home-btn"); return h ? h.getAttribute("href") : ""; })();
       var TOOLS = [
-        { href: base + "tools/#scan", icon: "scan", name: t("g_scan"), desc: "Scanner, JS check, errors, throttling" },
+        { href: base + "tools/#scan", icon: "scan", name: t("g_scan"), desc: "Am I affected?, scanner, errors, throttling" },
         { href: base + "tools/#convert", icon: "convert", name: t("g_convert"), desc: "FetchXML \u21C4 Web API, request builder" },
         { href: base + "tools/#format", icon: "convert", name: t("g_format"), desc: "JSON, XML, JavaScript, FetchXML" },
         { href: base + "tools/#decode", icon: "error", name: t("g_decode"), desc: "JWT, Base64, trace log, GUID" },

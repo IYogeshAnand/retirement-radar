@@ -771,3 +771,32 @@ a.tcards .tc:hover,.tcards a.tc:hover{border-color:var(--hot)}
 @media (max-width:640px){
   .tmenu-wrap.right .tmenu,.tmenu{position:fixed;left:10px;right:10px;width:auto;max-width:none;max-height:72vh;overflow:auto}
 }
+
+/* Am I affected? */
+.aff-bar{display:flex;gap:8px;margin:4px 0 14px}
+.aff-groups{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:8px}
+.aff-g{border:1px solid var(--line);border-radius:14px;padding:12px 14px 14px;background:var(--card);min-width:0}
+.aff-g legend{font:700 14px Inter,sans-serif;padding:0 6px}
+.aff-chks{display:flex;flex-direction:column;gap:7px;margin-top:4px}
+.aff-chk{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.35;cursor:pointer}
+.aff-chk input{margin-top:2px;flex:none}
+.aff-result{margin-top:18px}
+.aff-empty,.aff-none{color:var(--mut);font-size:14.5px;padding:8px 0}
+.aff-sum{font:700 16px Inter,sans-serif;margin-bottom:14px}
+.aff-h{font:700 17px "Space Grotesk",Inter,sans-serif;margin:18px 0 10px}
+.aff-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.aff-card{display:flex;flex-direction:column;gap:5px;padding:13px 15px 15px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.aff-card:hover{border-color:var(--soon);transform:translateY(-2px)}
+.aff-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.aff-badge{font:700 11px Inter,sans-serif;padding:3px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.aff-k-red{color:var(--due)}
+.aff-k-amber{color:var(--soon)}
+.aff-k-neutral{color:var(--done)}
+.aff-date{font-size:12.5px;color:var(--mut);white-space:nowrap}
+.aff-t{font:700 15px Inter,sans-serif;line-height:1.3}
+.aff-p{font-size:12.5px;color:var(--soon);font-weight:600}
+.aff-s{margin:4px 0 0;font-size:13px;color:var(--mut);line-height:1.45}
+.aff-det{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+.aff-det summary{font:700 15px Inter,sans-serif;cursor:pointer;padding:4px 0}
+.aff-det[open] summary{margin-bottom:12px}
+@media(max-width:640px){.aff-groups{grid-template-columns:1fr}}

@@ -35,9 +35,16 @@
     "03bf566",
     "182560b",
     "29f25e7",
-    "87e7881"
+    "87e7881",
+    "8302d84"
   ],
   "entries": [
+    {
+      "date": "2026-12-25",
+      "lines": [
+        "Fix Tools dropdown clipping on mobile: pin it inside the viewport below the button"
+      ]
+    },
     {
       "date": "2026-12-23",
       "lines": [

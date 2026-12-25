@@ -401,6 +401,7 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("convert/index.html", convertPage(H));
   write("errors/index.html", errorsPage(H));
   write("tools/index.html", toolsPage(H));
+  write("affected/index.html", affectedPage(H));
   write("json/index.html", fmtPage(H, { kind: "json", slug: "json", name: "JSON Formatter", ph: "JSON", h1: "JSON Formatter & Validator", lede: "Format, minify and validate JSON, right in your browser.", title: "JSON formatter, validator and minifier (local)", desc: "Free in-browser JSON formatter, validator and minifier. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded." }));
   write("xml/index.html", fmtPage(H, { kind: "xml", slug: "xml", name: "XML Formatter", ph: "XML", h1: "XML Formatter & Validator", lede: "Format, minify and validate XML \u2014 handy for customizations, ribbon and FetchXML.", title: "XML formatter, validator and minifier (local)", desc: "Free in-browser XML formatter, validator and minifier for Dynamics 365 customizations. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded. For FetchXML, try the dedicated FetchXML Formatter." }));
   write("javascript/index.html", fmtPage(H, { kind: "js", slug: "javascript", name: "JavaScript Beautifier", ph: "JavaScript", h1: "JavaScript Beautifier", lede: "Tidy up minified or messy JavaScript web-resource code, right in your browser.", title: "JavaScript beautifier for Dynamics 365 web resources", desc: "Free in-browser JavaScript beautifier for Dynamics 365 web resources. Nothing is uploaded.", tip: "Powered by js-beautify, running entirely in your browser. Nothing is uploaded." }));
@@ -412,7 +413,7 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("tracelog/index.html", tracelogPage(H));
   write("throttling/index.html", throttlePage(H));
   write("jscheck/index.html", pastejsPage(H));
-  const toolSlugs = ["tools", "json", "xml", "javascript", "fetchxml", "webapi", "jwt", "base64", "guid", "tracelog", "throttling", "jscheck"];
+  const toolSlugs = ["tools", "affected", "json", "xml", "javascript", "fetchxml", "webapi", "jwt", "base64", "guid", "tracelog", "throttling", "jscheck"];
   urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated }, { loc: H.SITE + "convert/", lastmod: data.updated }, { loc: H.SITE + "errors/", lastmod: data.updated });
   toolSlugs.forEach(function (s) { urls.push({ loc: H.SITE + s + "/", lastmod: data.updated }); });
   return { urls, items: n };
@@ -585,9 +586,36 @@ function pastejsPage(H) {
   return shell(H, { pre, title: "Dynamics 365 JavaScript deprecation checker (paste code)", desc: "Free in-browser checker: paste a Dynamics 365 web resource or JavaScript and find deprecated client APIs like Xrm.Page, ADAL and old OData. Nothing is uploaded.", url: H.SITE + "jscheck/", body });
 }
 
+function affectedPage(H) {
+  const pre = "../";
+  const GROUPS = [
+    { title: "Customer Engagement (CRM)", items: ["Sales", "Customer Service", "Field Service", "Project Operations", "Customer Insights - Data", "Customer Insights - Journeys", "Contact Center", "Universal Resource Scheduling", "Human Resources", "Financial Services accelerator", "Healthcare accelerator"] },
+    { title: "Finance & Operations", items: ["Finance", "Finance & Operations platform", "Supply Chain Management", "Commerce"] },
+    { title: "Business Central", items: ["Business Central - Platform", "Business Central - Base App"] },
+    { title: "Power Platform", items: ["Power Platform", "Power Pages", "Canvas apps"] }
+  ];
+  const groups = GROUPS.map(function (g) {
+    const chk = g.items.map(function (p) {
+      return '<label class="aff-chk"><input type="checkbox" data-product="' + p.replace(/"/g, "&quot;") + '"><span>' + p + "</span></label>";
+    }).join("");
+    return '<fieldset class="aff-g"><legend>' + g.title + "</legend><div class=\"aff-chks\">" + chk + "</div></fieldset>";
+  }).join("");
+  const body = `${toolHead("Am I affected?", "Pick the Dynamics 365 and Power Platform apps you use, and see exactly what Microsoft is retiring for you \u2014 what's coming up, and what's already in effect.")}
+<main class="wrap tool-wrap aff-wrap">
+  ${crumb(pre, "Am I affected?")}
+  <div class="aff-bar"><button class="cv-mini" data-aff-all type="button">Select all</button><button class="cv-mini" data-aff-none type="button">Clear</button></div>
+  <div class="aff-groups">${groups}</div>
+  <div id="affResult" class="aff-result"></div>
+  <p class="scan-tip">Runs entirely in your browser from the same deprecation data this site tracks \u2014 nothing is uploaded. Matched by product; always confirm the details on Microsoft Learn.</p>
+</main>
+<script src="${pre}affected.js"></script>`;
+  return shell(H, { pre, title: "Am I affected? Dynamics 365 & Power Platform retirements for your apps", desc: "Pick your Dynamics 365 and Power Platform apps and get a personalized list of what Microsoft is retiring \u2014 upcoming and already in effect, with dates and official links.", url: H.SITE + "affected/", body });
+}
+
 function TOOL_GROUPS() {
   return [
     { k: "g_scan", id: "scan", title: "Scan & check", items: [
+      { href: "affected/", icon: "release", name: "Am I affected?", desc: "Pick your apps, see what's retiring for you" },
       { href: "scanner/", icon: "scan", name: "Solution Scanner", desc: "Drop a solution .zip, find retiring APIs" },
       { href: "jscheck/", icon: "scan", name: "JS Deprecation Checker", desc: "Paste JS, find retiring client APIs" },
       { href: "errors/", icon: "error", name: "Error Decoder", desc: "Paste a D365 error, get the fix" },
