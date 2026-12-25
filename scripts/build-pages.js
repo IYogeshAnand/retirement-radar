@@ -126,7 +126,7 @@ function productPage(src, sources, items, data, today) {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${ogImage}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#06222e">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../range.js"></script><script src="../countries.js"></script><script src="../prefs.js"></script><script src="../globe.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
@@ -191,7 +191,7 @@ function rssPage(list, sources, items, today, data) {
 <link rel="canonical" href="${SITE}rss/">
 <link rel="alternate" type="application/rss+xml" title="Retirement Radar" href="${feed}">
 <meta property="og:title" content="Retirement Radar RSS feed"><meta property="og:image" content="${SITE}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#06222e">
 <link rel="stylesheet" href="../fonts/fonts.css">
 <link rel="stylesheet" href="../style.css"><script src="../i18n.js"></script><script src="../countries.js"></script><script src="../prefs.js"></script><script src="../globe.js" defer></script>
 </head><body>

@@ -268,6 +268,7 @@
       if (els.length) document.documentElement.classList.add("rr-anim");
     } catch (e) {}
   }
+  if ("serviceWorker" in navigator) { try { navigator.serviceWorker.register("/sw.js").catch(function () {}); } catch (e) {} }
   document.addEventListener("DOMContentLoaded", function () { bg(); nav(); apply(); reveal(); });
   if (document.body) bg();
   window.RR = {

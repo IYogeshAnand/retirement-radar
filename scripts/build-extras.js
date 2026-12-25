@@ -49,7 +49,7 @@ function shell(H, { pre, title, desc, url, ld, body }) {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
 <meta property="og:title" content="${H.esc(title)}"><meta property="og:description" content="${H.esc(desc)}">
 <meta property="og:url" content="${url}"><meta property="og:image" content="${H.SITE}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png">
+<link rel="icon" href="${pre}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${pre}apple-touch-icon.png"><link rel="manifest" href="${pre}manifest.webmanifest"><meta name="theme-color" content="#06222e">
 <link rel="stylesheet" href="${pre}fonts/fonts.css">
 <link rel="stylesheet" href="${pre}style.css"><script src="${pre}i18n.js"></script><script src="${pre}range.js"></script><script src="${pre}countries.js"></script><script src="${pre}prefs.js"></script><script src="${pre}globe.js" defer></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>` : ""}
