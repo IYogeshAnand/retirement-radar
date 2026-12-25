@@ -237,7 +237,12 @@
       if (toolsEl) toolsEl.insertBefore(wrap, toolsEl.querySelector("[data-settings]") || null);
       else brand.appendChild(wrap);
       var closeT = function () { menu.hidden = true; tbtn.setAttribute("aria-expanded", "false"); };
-      tbtn.addEventListener("click", function (e) { e.stopPropagation(); var openIt = menu.hidden; menu.hidden = !openIt; tbtn.setAttribute("aria-expanded", String(openIt)); });
+      tbtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var openIt = menu.hidden; menu.hidden = !openIt; tbtn.setAttribute("aria-expanded", String(openIt));
+        if (openIt && window.innerWidth <= 640) menu.style.top = (tbtn.getBoundingClientRect().bottom + 6) + "px";
+        else menu.style.top = "";
+      });
       document.addEventListener("click", function (e) { if (!wrap.contains(e.target)) closeT(); });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeT(); });
     }

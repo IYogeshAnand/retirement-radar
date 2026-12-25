@@ -766,3 +766,8 @@ a.tcards .tc:hover,.tcards a.tc:hover{border-color:var(--hot)}
 .tmenu{z-index:120}
 .tsw.tsw-left{margin-left:16px}
 @media (max-width:640px){.tsw.tsw-left{margin-left:8px}}
+
+/* Mobile: pin the Tools dropdown inside the viewport so labels never clip */
+@media (max-width:640px){
+  .tmenu-wrap.right .tmenu,.tmenu{position:fixed;left:10px;right:10px;width:auto;max-width:none;max-height:72vh;overflow:auto}
+}
