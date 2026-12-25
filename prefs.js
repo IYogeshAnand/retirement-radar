@@ -221,6 +221,7 @@
         { href: base + "tools/#convert", icon: "convert", name: t("g_convert"), desc: "FetchXML \u21C4 Web API, request builder" },
         { href: base + "tools/#format", icon: "convert", name: t("g_format"), desc: "JSON, XML, JavaScript, FetchXML" },
         { href: base + "tools/#decode", icon: "error", name: t("g_decode"), desc: "JWT, Base64, trace log, GUID" },
+        { href: base + "migrate/", icon: "convert", name: "Migration guides", desc: "Step-by-step: move off deprecated features" },
         { href: base + "tools/", icon: "release", name: t("tools_all"), desc: "Browse every tool on one page", all: 1 }
       ];
       var wrap = document.createElement("div"); wrap.className = "tmenu-wrap";

@@ -800,3 +800,33 @@ a.tcards .tc:hover,.tcards a.tc:hover{border-color:var(--hot)}
 .aff-det summary{font:700 15px Inter,sans-serif;cursor:pointer;padding:4px 0}
 .aff-det[open] summary{margin-bottom:12px}
 @media(max-width:640px){.aff-groups{grid-template-columns:1fr}}
+
+/* Migration guides */
+.mig-wrap{max-width:900px}
+.mig-meta{display:flex;gap:10px;align-items:center;margin:2px 0 18px}
+.mig-area{font:600 13px Inter,sans-serif;color:var(--mut)}
+.mig-sec{margin:22px 0}
+.mig-sec h2{font:700 18px "Space Grotesk",Inter,sans-serif;margin:0 0 9px}
+.mig-sec h3{font:600 13px Inter,sans-serif;color:var(--mut);margin:0 0 6px}
+.mig-sec p{line-height:1.6;margin:0}
+.mig-code{margin:10px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:12.5px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:var(--ink)}
+.mig-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mig-before{border-left:3px solid var(--due)}
+.mig-after{border-left:3px solid light-dark(#15663a,#4ade80)}
+.mig-steps,.mig-list,.mig-links{margin:0;padding-left:22px;line-height:1.6}
+.mig-steps li,.mig-list li,.mig-links li{margin:7px 0}
+.mig-links a{color:var(--soon);font-weight:600}
+.mig-cta{margin:20px 0 0;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.mig-cta a{color:var(--soon);font-weight:700}
+.mig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:4px}
+.mig-card{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.mig-card:hover{border-color:var(--soon);transform:translateY(-2px)}
+.mig-ct{font:700 15px Inter,sans-serif}
+.mig-cs{margin:0;font-size:13px;color:var(--mut);line-height:1.5}
+@media(max-width:640px){.mig-cols{grid-template-columns:1fr}}
+
+/* Tools landing: migration guides banner */
+.tools-banner{display:flex;align-items:center;gap:12px;margin:6px 0 20px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.tools-banner:hover{border-color:var(--soon);transform:translateY(-1px)}
+.tools-banner span{font-size:14.5px;line-height:1.4}
+.tools-banner .tb-arrow{margin-left:auto;color:var(--soon);font-weight:700;font-size:18px}

@@ -36,12 +36,15 @@
     "182560b",
     "29f25e7",
     "87e7881",
-    "8302d84"
+    "8302d84",
+    "2df1b80"
   ],
   "entries": [
     {
       "date": "2026-12-25",
       "lines": [
+        "Add 'Am I affected?' tool: pick your D365/Power Platform apps, get a personalized list of upcoming and in-effect retirements",
+        "Shareable via URL",
         "Fix Tools dropdown clipping on mobile: pin it inside the viewport below the button"
       ]
     },

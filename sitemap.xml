@@ -500,4 +500,17 @@
   <url><loc>https://retirementradar.dev/tracelog/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://retirementradar.dev/throttling/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://retirementradar.dev/jscheck/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/xrm-page-to-form-context/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/odata-v2-to-web-api/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/soap-2011-endpoint-to-web-api/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/adal-to-msal/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/tls-10-11-to-tls-12/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/legacy-grid-to-power-apps-grid/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/jquery-211-removed/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/dynamics-365-for-outlook-to-app-for-outlook/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/legacy-advanced-find-to-modern/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/legacy-web-client-to-unified-interface/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/web-api-v8-to-v9/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://retirementradar.dev/migrate/dataverse-for-teams-environments/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq></url>
 </urlset>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move off the Dynamics CRM 2011 SOAP endpoint — Dynamics 365 / Power Platform | Retirement Radar</title>
+<meta name="description" content="The 2011 SOAP endpoint (Organization.svc) is deprecated in favour of the Web API. No removal date is announced yet, but new work should use the Web API or the current SDK.">
+<link rel="canonical" href="https://retirementradar.dev/migrate/soap-2011-endpoint-to-web-api/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Retirement Radar">
+<meta property="og:title" content="Move off the Dynamics CRM 2011 SOAP endpoint — Dynamics 365 / Power Platform"><meta property="og:description" content="The 2011 SOAP endpoint (Organization.svc) is deprecated in favour of the Web API. No removal date is announced yet, but new work should use the Web API or the current SDK.">
+<meta property="og:url" content="https://retirementradar.dev/migrate/soap-2011-endpoint-to-web-api/"><meta property="og:image" content="https://retirementradar.dev/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../../style.css?v=befa709a"><script src="../../i18n.js?v=befa709a"></script><script src="../../range.js?v=befa709a"></script><script src="../../countries.js?v=befa709a"></script><script src="../../prefs.js?v=befa709a"></script><script src="../../globe.js?v=befa709a" defer></script>
+
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><a class="home-btn" href="../../" data-ic="house"><span class="sr" data-i18n="home">Home</span></a><span class="dot" aria-hidden="true"></span><a href="../../" style="text-decoration:none">Retirement Radar</a><span class="tools"><a class="rss" href="../../rss/" data-ic="rss" data-i18n="rss">RSS feed</a><button class="theme-btn" data-settings type="button" data-ic="settings" data-i18n="settings">Settings</button></span></div>
+  <h1>Move off the Dynamics CRM 2011 SOAP endpoint</h1>
+  <p class="lede">The 2011 SOAP endpoint (Organization.svc) is deprecated in favour of the Web API. No removal date is announced yet, but new work should use the Web API or the current SDK.</p>
+</div></header>
+<main class="wrap tool-wrap mig-wrap">
+  <p class="scan-crumb"><a href="../../">← Back to the timeline</a> · <a href="../../migrate/">Migration guides</a> / SOAP 2011 → Web API</p>
+  <div class="mig-meta"><span class="aff-badge aff-k-amber">Deprecation</span><span class="mig-area">Server / integration</span></div>
+
+  <section class="mig-sec"><h2>What's changing</h2><p>The CRM 2011 endpoint (/XRMServices/2011/Organization.svc), also called the SOAP endpoint, was deprecated with the 8.1.0 release. Microsoft hasn't announced a removal date, but recommends the Web API for anything new.</p></section>
+  <section class="mig-sec"><h2>What to move to</h2><p>For client-side and cross-platform code, call the Web API. For server-side .NET, keep using the current SDK (ServiceClient), which Microsoft maintains.</p></section>
+  <section class="mig-sec"><h2>Step by step</h2><ol class="mig-steps"><li>Inventory code that targets /XRMServices/2011/Organization.svc directly.</li><li>For web resources, form scripts and non-.NET callers, move to the Web API (/api/data/v9.x).</li><li>For plug-ins and custom workflow activities, keep linking to the supported SDK assemblies — those are not the 2011 endpoint and remain supported.</li><li>For external .NET apps, use Microsoft.PowerPlatform.Dataverse.Client (ServiceClient) rather than hand-rolled 2011 SOAP calls.</li><li>Test IOrganizationService-style operations against their Web API equivalents.</li></ol></section>
+  
+  <section class="mig-sec"><h2>Gotchas</h2><ul class="mig-list"><li>Plug-in and workflow assemblies that use the SDK IOrganizationService are fine — the deprecation is about directly targeting the 2011 web-service endpoint.</li><li>Use the Power Apps Checker rule avoid-2011-api to spot the 2011 object model.</li><li>No removal date is published, but don't start new work on this endpoint.</li></ul></section>
+  <p class="mig-cta"><a href="../../convert/">Convert FetchXML to Web API with the Query Converter →</a></p>
+  <section class="mig-sec"><h2>Official references</h2><ul class="mig-links"><li><a href="https://learn.microsoft.com/previous-versions/dynamicscrm-2016/developers-guide/dn281891(v=crm.8)" target="_blank" rel="noopener">CRM 2011 endpoint deprecation (Microsoft Learn) ↗</a></li><li><a href="https://learn.microsoft.com/power-apps/developer/data-platform/webapi/overview" target="_blank" rel="noopener">Use the Dataverse Web API (Microsoft Learn) ↗</a></li></ul></section>
+  <p class="scan-tip">This guide summarises Microsoft's deprecation guidance in plain steps. Always confirm the details against the official docs for your version.</p>
+</main>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand"><div class="brand"><span class="dot" aria-hidden="true"></span>Retirement Radar</div>
+      <p data-i18n="f_tag">Microsoft Dynamics 365 and Power Platform retirement dates, on one timeline. Checked every day.</p>
+      <p class="fupd" data-i18n="upd" data-i18n-v='{&quot;a&quot;:&quot;25 Dec 2026&quot;,&quot;b&quot;:&quot;18 Dec 2026&quot;,&quot;n&quot;:456,&quot;s&quot;:20}'>Checked 25 Dec 2026. Last change found 18 Dec 2026. 456 items from 20 Microsoft Learn pages.</p><p class="fupd" data-ic="history" data-i18n="upd_time" data-i18n-v='{&quot;t&quot;:&quot;2026-12-25T00:22Z&quot;}'>Data last read from Microsoft Learn: 2026-12-25 00:22 UTC (your local time)</p></div>
+    <nav aria-label="Follow updates"><h3 data-i18n="f_follow">Follow updates</h3>
+      <a href="../../this-week/" data-fe="week" data-i18n="wk_h1">What changed this week</a><a href="../../dashboard/" data-fe="dashboard" data-i18n="db_h1">Dashboard</a><a href="../../compare/" data-fe="compare" data-i18n="cmp_h1">Compare products</a><a href="../../calendar/" data-fe="calendar" data-i18n="cal">Calendar</a><a href="../../rss/" data-fe="rss" data-i18n="rss">RSS feed</a></nav>
+    <nav aria-label="Project"><h3 data-i18n="f_project">Project</h3>
+      <a href="../../embed/" data-fe="embed" data-i18n="embed">Embed</a><a href="../../all.csv" download data-fe="csv" data-i18n="csv">Download CSV</a><a href="https://chromewebstore.google.com/detail/dr-crm/pcennkpbmdejodinaihpcekkjbkegjec" data-fe="drcrm" data-i18n="f_dr">Dr. CRM for Dynamics 365</a><a href="../../legal/" data-fe="legal" data-i18n="f_legal">Legal and privacy</a><a href="https://www.linkedin.com/in/yogesh-a-07039071/" rel="author" data-fe="hello" data-i18n="f_contact">Contact</a></nav>
+  </div>
+  <div class="fbase">
+    <p data-i18n="f_cc_h">Item titles and summaries come from Microsoft Learn documentation, © Microsoft, used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence; we shorten, merge and date them, and link every item to its source page.</p>
+    <p>© 2026 Retirement Radar. <span data-i18n="f_tm">Independent project, not affiliated with or endorsed by Microsoft. Microsoft, Dynamics 365 and Power Platform are trademarks of the Microsoft group of companies.</span></p>
+    <p class="disc"><span aria-hidden="true">* </span><span data-i18n="f_disc">Information only, no warranty. We are not responsible for any loss or decision based on this site; always confirm on Microsoft Learn.</span> <a href="../../legal/" data-i18n="f_legal">Legal and privacy</a></p>
+  </div>
+</div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=RR.t("r_copied")})})</script>
+</body></html>

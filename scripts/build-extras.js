@@ -402,6 +402,8 @@ function buildExtras({ data, sources, items, today, helpers }) {
   write("errors/index.html", errorsPage(H));
   write("tools/index.html", toolsPage(H));
   write("affected/index.html", affectedPage(H));
+  write("migrate/index.html", migrateIndexPage(H));
+  MIGRATIONS.forEach(function (e) { write("migrate/" + e.slug + "/index.html", migratePage(e, H)); });
   write("json/index.html", fmtPage(H, { kind: "json", slug: "json", name: "JSON Formatter", ph: "JSON", h1: "JSON Formatter & Validator", lede: "Format, minify and validate JSON, right in your browser.", title: "JSON formatter, validator and minifier (local)", desc: "Free in-browser JSON formatter, validator and minifier. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded." }));
   write("xml/index.html", fmtPage(H, { kind: "xml", slug: "xml", name: "XML Formatter", ph: "XML", h1: "XML Formatter & Validator", lede: "Format, minify and validate XML \u2014 handy for customizations, ribbon and FetchXML.", title: "XML formatter, validator and minifier (local)", desc: "Free in-browser XML formatter, validator and minifier for Dynamics 365 customizations. Nothing is uploaded.", tip: "Runs entirely in your browser \u2014 nothing is uploaded. For FetchXML, try the dedicated FetchXML Formatter." }));
   write("javascript/index.html", fmtPage(H, { kind: "js", slug: "javascript", name: "JavaScript Beautifier", ph: "JavaScript", h1: "JavaScript Beautifier", lede: "Tidy up minified or messy JavaScript web-resource code, right in your browser.", title: "JavaScript beautifier for Dynamics 365 web resources", desc: "Free in-browser JavaScript beautifier for Dynamics 365 web resources. Nothing is uploaded.", tip: "Powered by js-beautify, running entirely in your browser. Nothing is uploaded." }));
@@ -416,6 +418,8 @@ function buildExtras({ data, sources, items, today, helpers }) {
   const toolSlugs = ["tools", "affected", "json", "xml", "javascript", "fetchxml", "webapi", "jwt", "base64", "guid", "tracelog", "throttling", "jscheck"];
   urls.push({ loc: H.SITE + "this-week/", lastmod: data.updated }, { loc: H.SITE + "legal/", lastmod: "2026-12-20" }, { loc: H.SITE + "compare/", lastmod: data.updated }, { loc: H.SITE + "dashboard/", lastmod: data.updated }, { loc: H.SITE + "calendar/", lastmod: data.updated }, { loc: H.SITE + "embed/", lastmod: data.updated }, { loc: H.SITE + "scanner/", lastmod: data.updated }, { loc: H.SITE + "convert/", lastmod: data.updated }, { loc: H.SITE + "errors/", lastmod: data.updated });
   toolSlugs.forEach(function (s) { urls.push({ loc: H.SITE + s + "/", lastmod: data.updated }); });
+  urls.push({ loc: H.SITE + "migrate/", lastmod: data.updated });
+  MIGRATIONS.forEach(function (e) { urls.push({ loc: H.SITE + "migrate/" + e.slug + "/", lastmod: data.updated }); });
   return { urls, items: n };
 }
 
@@ -647,9 +651,56 @@ function toolsPage(H) {
   const body = `${toolHead("Tools for Dynamics 365 & Power Platform developers", "Free tools that run entirely in your browser \u2014 nothing is uploaded. No sign-in, no ads.")}
 <main class="wrap tool-wrap tools-landing">
   <p class="scan-crumb"><a href="${pre}">\u2190 Back to the timeline</a> \u00b7 Tools</p>
+  <a class="tools-banner" href="${pre}migrate/"><img src="${pre}emoji/convert.svg" alt="" width="26" height="26"><span><strong>Migration guides</strong> \u2014 step-by-step help to move off deprecated features</span><span class="tb-arrow">\u2192</span></a>
   ${groups}
 </main>`;
   return shell(H, { pre, title: "Free Dynamics 365 & Power Platform developer tools", desc: "A free toolbox for Dynamics 365 and Power Platform developers: solution scanner, FetchXML/Web API converter, error decoder, JWT decoder, formatters and more. All in-browser.", url: H.SITE + "tools/", body });
+}
+
+const MIGRATIONS = require("./migrations-data");
+
+function migrateKindCls(k) { return /Retirement|Removal/i.test(k) ? "aff-k-red" : /Deprecation/i.test(k) ? "aff-k-amber" : "aff-k-neutral"; }
+function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+
+function migratePage(e, H) {
+  const pre = "../../";
+  const steps = e.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+  const gotchas = e.gotchas.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+  const links = e.links.map(function (l) { return '<li><a href="' + l.u + '" target="_blank" rel="noopener">' + esc(l.t) + " \u2197</a></li>"; }).join("");
+  const body = `${toolHead(esc(e.title), esc(e.summary))}
+<main class="wrap tool-wrap mig-wrap">
+  <p class="scan-crumb"><a href="${pre}">\u2190 Back to the timeline</a> \u00b7 <a href="${pre}migrate/">Migration guides</a> / ${esc(e.short)}</p>
+  <div class="mig-meta"><span class="aff-badge ${migrateKindCls(e.kind)}">${esc(e.kind)}</span><span class="mig-area">${esc(e.area)}</span></div>
+
+  <section class="mig-sec"><h2>What's changing</h2><p>${esc(e.status)}</p></section>
+  <section class="mig-sec"><h2>What to move to</h2><p>${esc(e.moveTo)}</p>${e.moveToCode ? '<pre class="mig-code">' + esc(e.moveToCode) + "</pre>" : ""}</section>
+  <section class="mig-sec"><h2>Step by step</h2><ol class="mig-steps">${steps}</ol></section>
+  ${e.before ? `<section class="mig-sec"><h2>Before &amp; after</h2>
+    <div class="mig-cols">
+      <div><h3>Before \u2014 deprecated</h3><pre class="mig-code mig-before">${esc(e.before)}</pre></div>
+      <div><h3>After \u2014 recommended</h3><pre class="mig-code mig-after">${esc(e.after)}</pre></div>
+    </div>
+  </section>` : ""}
+  <section class="mig-sec"><h2>Gotchas</h2><ul class="mig-list">${gotchas}</ul></section>
+  ${e.checkTool ? '<p class="mig-cta"><a href="' + pre + e.checkTool.href + '">' + esc(e.checkTool.t) + " \u2192</a></p>" : ""}
+  <section class="mig-sec"><h2>Official references</h2><ul class="mig-links">${links}</ul></section>
+  <p class="scan-tip">This guide summarises Microsoft's deprecation guidance in plain steps. Always confirm the details against the official docs for your version.</p>
+</main>`;
+  return shell(H, { pre, title: esc(e.title) + " \u2014 Dynamics 365 / Power Platform", desc: esc(e.summary), url: H.SITE + "migrate/" + e.slug + "/", body });
+}
+
+function migrateIndexPage(H) {
+  const pre = "../";
+  const cards = MIGRATIONS.map(function (e) {
+    return '<a class="mig-card" href="' + pre + "migrate/" + e.slug + '/"><div class="aff-top"><span class="aff-badge ' + migrateKindCls(e.kind) + '">' + esc(e.kind) + '</span><span class="mig-area">' + esc(e.area) + '</span></div><div class="mig-ct">' + esc(e.short) + '</div><p class="mig-cs">' + esc(e.summary) + "</p></a>";
+  }).join("");
+  const body = `${toolHead("Migration guides", "Plain, step-by-step guides for moving off retiring Dynamics 365 and Power Platform features \u2014 what to change, with before/after code.")}
+<main class="wrap tool-wrap mig-landing">
+  <p class="scan-crumb"><a href="${pre}">\u2190 Back to the timeline</a> \u00b7 <a href="${pre}tools/">Tools</a> / Migration guides</p>
+  <div class="mig-grid">${cards}</div>
+  <p class="scan-tip">More guides are being added. Suggestions welcome.</p>
+</main>`;
+  return shell(H, { pre, title: "Dynamics 365 & Power Platform migration guides", desc: "Step-by-step guides for migrating off deprecated Dynamics 365 and Power Platform features, with before/after code and official links.", url: H.SITE + "migrate/", body });
 }
 
 module.exports = { buildExtras };
