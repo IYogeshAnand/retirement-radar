@@ -38,12 +38,14 @@
     "87e7881",
     "8302d84",
     "2df1b80",
-    "ef11545"
+    "ef11545",
+    "bbde404"
   ],
   "entries": [
     {
       "date": "2026-12-25",
       "lines": [
+        "Add PWA support: web manifest, icons, and a network-first service worker so the site is installable as an app",
         "Add Migration guides: 12 step-by-step playbooks for moving off deprecated D365/Power Platform features, a /migrate/ landing, menu entry and tools-landing banner",
         "Add 'Am I affected?' tool: pick your D365/Power Platform apps, get a personalized list of upcoming and in-effect retirements",
         "Shareable via URL",
