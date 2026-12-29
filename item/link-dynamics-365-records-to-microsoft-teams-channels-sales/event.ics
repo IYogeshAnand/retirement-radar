@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:sales:link-dynamics-365-records-to-microsoft-teams-channels@retirement
  -radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Sales: Link Dynamics 365 records to Microsoft Teams channels

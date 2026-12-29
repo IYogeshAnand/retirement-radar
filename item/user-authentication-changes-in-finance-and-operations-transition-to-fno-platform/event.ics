@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:user-authentication-changes-in-finance-and-operations-tra
  nsition-to-object-id-and-tenant-id@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:Finance & Operations platform: User Authentication Changes in Fina

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:omnichannel-for-customer-service-agent-facing-app-is-
  deprecated-and-removed-as-of-june-2024@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20240601
 DTEND;VALUE=DATE:20240602
 SUMMARY:Customer Service: Omnichannel for Customer Service agent-facing ap

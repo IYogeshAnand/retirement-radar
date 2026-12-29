@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:fno-platform:microsoft-will-no-longer-ship-or-support-the-visual-studi
  o-extensions-for-finance-and-operations-apps-power-platform-tools-and-vis
  ual-studio-versions-prior-to-2022@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:Finance & Operations platform: Microsoft will no longer ship or su

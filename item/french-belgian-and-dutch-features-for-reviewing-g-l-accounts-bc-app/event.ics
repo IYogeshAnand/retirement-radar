@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:bc-app:french-belgian-and-dutch-features-for-reviewing-gl-accounts@ret
  irement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230402
 SUMMARY:Business Central - Base App: French\, Belgian\, and Dutch features

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:stock-transfer-orders-that-have-tax-on-the-transfer-price@reti
  rement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:Finance: Stock transfer orders that have tax on the transfer price

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:activity-editor-was-removed-in-model-driven-apps@retire
  ment-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20240201
 DTEND;VALUE=DATE:20240202
 SUMMARY:Power Platform: Activity Editor was removed in model-driven apps

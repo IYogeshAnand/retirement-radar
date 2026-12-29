@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-integrations-with-microsoft-o
  utlook-teams-viva-connections-and-planner---september-1-2025@retirement-r
  adar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20251030
 DTEND;VALUE=DATE:20251031
 SUMMARY:Field Service: Dynamics 365 Field Service integrations with Micros

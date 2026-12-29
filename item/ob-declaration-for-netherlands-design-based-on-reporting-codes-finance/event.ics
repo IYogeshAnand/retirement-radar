@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:finance:ob-declaration-for-netherlands-design-based-on-reporting-codes
  -electronic-ob-declaration-menu-item-and-page-dutch-report-layout-taxrepo
  rt_nl-ssrs-format@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20221201
 DTEND;VALUE=DATE:20221202
 SUMMARY:Finance: OB declaration for Netherlands (design based on reporting

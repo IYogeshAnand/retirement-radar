@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Retirement Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Service: Microsoft Teams meeting integration is depr
+ ecated
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:customer-service:microsoft-teams-meeting-integration-is-deprecated@ret
+ irement-radar
+DTSTAMP:20261229T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Customer Service: Microsoft Teams meeting integration is deprecate
+ d
+DESCRIPTION:Removal. Microsoft Teams meeting integration in Dynamics 365 C
+ ustomer Service is deprecated. Support ends on January 8\, 2027\, after w
+ hich the feature will be removed.\nhttps://learn.microsoft.com/en-us/dyna
+ mics365/customer-service/deprecations-customer-service#microsoft-teams-me
+ eting-integration-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#microsoft-teams-meeting-integration-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

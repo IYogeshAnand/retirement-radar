@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:ai-builder-image-classification-model-by-lobe-is-deprec
  ated@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20230101
 DTEND;VALUE=DATE:20230102
 SUMMARY:Power Platform: AI Builder image classification model by Lobe is d

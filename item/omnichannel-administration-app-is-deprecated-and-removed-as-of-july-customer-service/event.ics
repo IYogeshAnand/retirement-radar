@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:omnichannel-administration-app-is-deprecated-and-remo
  ved-as-of-july-2023@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20230701
 DTEND;VALUE=DATE:20230702
 SUMMARY:Customer Service: Omnichannel Administration app is deprecated and

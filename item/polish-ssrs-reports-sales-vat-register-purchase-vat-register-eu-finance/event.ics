@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:polish-ssrs-reports-sales-vat-register-purchase-vat-register-e
  u-summary-vat-register--feature-reference-pl-00014@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20210427
 DTEND;VALUE=DATE:20210428
 SUMMARY:Finance: Polish SSRS reports: Sales VAT register\, Purchase VAT re

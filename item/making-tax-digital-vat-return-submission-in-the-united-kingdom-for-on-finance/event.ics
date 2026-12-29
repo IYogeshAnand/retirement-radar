@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:making-tax-digital--vat-return-submission-in-the-united-kingdo
  m-for-on-premises-deployments@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
 SUMMARY:Finance: Making Tax Digital – VAT return submission in the Unite

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-copilot-chat-in-model-driven-apps@retire
  ment-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Power Platform: Deprecation of Copilot chat in model-driven apps
@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-bring-your-own-key-byok-dataverse-servic
  e@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
 SUMMARY:Power Platform: Deprecation of bring-your-own-key (BYOK) Dataverse
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-editable-grid-and-power-apps-read-only-g
  rid-controls@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260301
 DTEND;VALUE=DATE:20260302
 SUMMARY:Power Platform: Deprecation of Editable Grid and Power Apps Read-O
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-test-engine@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Power Platform: Deprecation of Test Engine
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-the-classic-look-for-model-driven-apps@r
  etirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Power Platform: Deprecation of the classic look for model-driven a
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:removal-of-before-and-after-field-change-values-in-audi
  t-events-sent-to-microsoft-purview@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Power Platform: Removal of before-and-after field change values in
@@ -116,7 +116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-power-automate-export-from-microsoft-vis
  io@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:Power Platform: Deprecation of Power Automate export from Microsof
@@ -134,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-the-power-automate-mobile-app@retirement
  -radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Power Platform: Deprecation of the Power Automate mobile app
@@ -150,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-help-chatbot-in-power-automate-maker-por
  tal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:Power Platform: Deprecation of help chatbot in Power Automate make
@@ -168,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:retirement-of-copilot-in-the-designer-for-cloud-flows-a
  nd-agent-flows@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Retirement of Copilot in the designer for cloud fl
@@ -187,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:retirement-of-describe-it-to-design-it-in-power-automat
  e@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Retirement of Describe it to design it in Power Au
@@ -204,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-ai-generated-descriptions-for-model-driv
  en-apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of AI-generated descriptions for model
@@ -221,7 +221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-ai-generated-descriptions-for-canvas-app
  s@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of AI-generated descriptions for canva
@@ -237,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-copresence-in-power-apps-plans@retiremen
  t-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of copresence in Power Apps plans
@@ -252,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-record-level-copresence-in-model-driven-
  apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of record-level copresence in model-dr
@@ -267,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-data-export-preview@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Power Platform: Deprecation of data export (preview)
@@ -284,7 +284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-formula-generation-and-power-apps-ideas-
  in-canvas-apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Power Platform: Deprecation of formula generation and Power Apps I
@@ -302,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-proactive-control-rename-in-canvas-apps@
  retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Power Platform: Deprecation of proactive control rename in canvas 
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-cross-environment-comment-import-and-exp
  ort@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Power Platform: Deprecation of cross-environment comment import an
@@ -335,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-unmanaged-developer-environments-and-the
  -power-apps-developer-plan@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Power Platform: Deprecation of unmanaged developer environments an
@@ -355,7 +355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-microsoft-dataverse-for-teams-environmen
  ts@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271031
 SUMMARY:Power Platform: Deprecation of Microsoft Dataverse for Teams envir

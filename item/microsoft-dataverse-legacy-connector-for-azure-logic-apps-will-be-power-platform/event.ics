@@ -11,7 +11,7 @@ BEGIN:VEVENT
 UID:power-platform:microsoft-dataverse-legacy-connector-for-azure-logic-ap
  ps-will-be-deprecated-and-replaced-with-another-connector@retirement-rada
  r
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20230801
 DTEND;VALUE=DATE:20230802
 SUMMARY:Power Platform: Microsoft Dataverse (legacy) connector for Azure L

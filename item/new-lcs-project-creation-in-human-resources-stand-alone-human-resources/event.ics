@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:human-resources:new-lcs-project-creation-in-human-resources-stand-alon
  e@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20220701
 DTEND;VALUE=DATE:20220702
 SUMMARY:Human Resources: New LCS project creation in Human resources (stan

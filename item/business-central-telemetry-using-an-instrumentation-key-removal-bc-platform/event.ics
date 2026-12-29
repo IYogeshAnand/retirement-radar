@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:bc-platform:business-central-telemetry-using-an-instrumentation-key-re
  moval@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20250331
 DTEND;VALUE=DATE:20250401
 SUMMARY:Business Central - Platform: Business Central telemetry: using an 

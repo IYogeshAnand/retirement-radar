@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:company-news-timeline-solution-is-deprecated@retirement
  -radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20200910
 DTEND;VALUE=DATE:20200911
 SUMMARY:Power Platform: Company News Timeline solution is deprecated

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-copilot-chat-in-model-driven-apps@retire
  ment-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Power Platform: Deprecation of Copilot chat in model-driven apps
@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sales:add-chat-message-to-dynamics-365-record-in-microsoft-teams@retir
  ement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Sales: Add chat message to Dynamics 365 record in Microsoft Teams
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
  ent-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland
@@ -60,7 +60,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:sales-tax-report-for-norway-design-based-on-reporting-codes@re
  tirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Finance: Sales tax report for Norway (design based on reporting co
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-bring-your-own-key-byok-dataverse-servic
  e@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
 SUMMARY:Power Platform: Deprecation of bring-your-own-key (BYOK) Dataverse
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:customer-support-swarming-is-deprecated@retirement-ra
  dar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:Customer Service: Customer support swarming is deprecated
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fno-platform:new-lifecycle-services-project-creation-frozen-for-new-cu
  stomers@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:Finance & Operations platform: New Lifecycle Services project crea
@@ -134,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-editable-grid-and-power-apps-read-only-g
  rid-controls@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260301
 DTEND;VALUE=DATE:20260302
 SUMMARY:Power Platform: Deprecation of Editable Grid and Power Apps Read-O
@@ -154,7 +154,7 @@ BEGIN:VEVENT
 UID:finance:sales-tax-report-for-belgium-purchase-sales-tax-transactions-s
  ales-tax-transactions-re-sales-additional-sales-tax-report-boxes-design-b
  ased-on-reporting-codes-and-belgium-report-layout@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:Finance: Sales tax report for Belgium\, Purchase sales tax transac
@@ -175,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:diagnostics-in-unified-routing-is-deprecated@retireme
  nt-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
 SUMMARY:Customer Service: Diagnostics in unified routing is deprecated
@@ -191,7 +191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-test-engine@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Power Platform: Deprecation of Test Engine
@@ -207,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-the-classic-look-for-model-driven-apps@r
  etirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Power Platform: Deprecation of the classic look for model-driven a
@@ -225,7 +225,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:dynamics-365-unified-service-desk-to-be-deprecated-in
  -april-2026@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Customer Service: Dynamics 365 Unified Service Desk to be deprecat
@@ -244,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:excel-reports-on-the-business-manager-and-accountant-role-cente
  rs@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: Excel reports on the Business Manager
@@ -264,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:api-v10-for-business-central-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: API (v1.0) for Business Central (remo
@@ -281,7 +281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:legacy-power-bi-apps-on-marketplace-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: Legacy Power BI apps on Marketplace (
@@ -301,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:intelligent-cloud-insights-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: Intelligent Cloud Insights (removal)
@@ -318,7 +318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:legacy-reports-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: Legacy reports (Removal)
@@ -334,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:subcontracting-worksheet-moved-to-the-subcontracting-app@retire
  ment-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Business Central - Base App: Subcontracting Worksheet moved to the
@@ -354,7 +354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:removal-of-before-and-after-field-change-values-in-audi
  t-events-sent-to-microsoft-purview@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Power Platform: Removal of before-and-after field change values in
@@ -373,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:canvas-apps:enhanced-deep-link-creation-requirement@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Canvas apps: Enhanced deep link creation requirement
@@ -391,7 +391,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sales:link-dynamics-365-records-to-microsoft-teams-channels@retirement
  -radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Sales: Link Dynamics 365 records to Microsoft Teams channels
@@ -407,7 +407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:data-prep-report@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
 SUMMARY:Customer Insights - Data: Data prep report
@@ -421,7 +421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-pages:list-odata-feed@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Power Pages: List OData feed
@@ -436,7 +436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-pages:portal-content-editor@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Power Pages: Portal content editor
@@ -452,7 +452,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-pages:table-permission-changes-for-forms-and-lists-on-new-websit
  es@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Power Pages: Table permission changes for forms and lists on new w
@@ -469,7 +469,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sales:chat-based-ai-setup-assistant-for-sales-close-agent@retirement-r
  adar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Sales: Chat-based AI setup assistant for Sales Close Agent
@@ -485,7 +485,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:environment-status-summary@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Customer Insights - Data: Environment status summary
@@ -498,7 +498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sales:sales-hub-dialer@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Sales: Sales Hub Dialer
@@ -515,7 +515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-power-automate-export-from-microsoft-vis
  io@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:Power Platform: Deprecation of Power Automate export from Microsof
@@ -533,7 +533,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:apple-messages-for-business-channel-is-deprecated@ret
  irement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:Customer Service: Apple Messages for Business channel is deprecate
@@ -550,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sales:sharepoint-mcp-tools@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Sales: SharePoint MCP tools
@@ -568,7 +568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-the-power-automate-mobile-app@retirement
  -radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Power Platform: Deprecation of the Power Automate mobile app
@@ -584,7 +584,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fno-platform:follow-up-questions-in-the-copilot-sidecar-preview@retire
  ment-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Finance & Operations platform: Follow-up questions in the Copilot 
@@ -602,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-help-chatbot-in-power-automate-maker-por
  tal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:Power Platform: Deprecation of help chatbot in Power Automate make
@@ -620,7 +620,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-pages:wildcard-value--in-web-api-field-configuration@retirement-
  radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Power Pages: Wildcard value (*) in Web API field configuration
@@ -636,7 +636,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:apple-messages-for-business-is-deprecated@retirement-ra
  dar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Contact Center: Apple Messages for Business is deprecated
@@ -651,7 +651,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:finance-reports-api-beta-warning@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Business Central - Base App: Finance reports API (beta) (warning)
@@ -669,7 +669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-platform:support-for-powershell-50-removed@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Business Central - Platform: Support for PowerShell 5.0 (removed)
@@ -687,7 +687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc-platform:expose-a-microsoft-page-as-a-soap-endpoint-removal@retirem
  ent-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Business Central - Platform: Expose a Microsoft page as a SOAP end
@@ -706,7 +706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-platform:permissions@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Business Central - Platform: Use only data-defined permission sets
@@ -722,7 +722,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:legacy-third-party-export-connectors@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Customer Insights - Data: Legacy third-party export connectors
@@ -738,7 +738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sales:sales-close-agent@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Sales: Sales Close Agent
@@ -753,7 +753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:forecasting-in-customer-service-to-be-deprecated@reti
  rement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Customer Service: Forecasting in Customer Service to be deprecated
@@ -770,7 +770,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:forecasting-in-contact-center-to-be-deprecated@retireme
  nt-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Contact Center: Forecasting in Contact Center to be deprecated
@@ -787,7 +787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-pages:ai-form-fill-assistance-on-forms@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Power Pages: AI form fill assistance on forms
@@ -803,7 +803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:invoice-list-2016-hungary@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: Invoice list 2016 (Hungary)
@@ -817,7 +817,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:sie-export-format-se-er-format-sie-export-model-for-sweden@ret
  irement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: SIE export format (SE) ER format\, SIE export model for S
@@ -835,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:italian-fiscal-journal-in-ssrs-format@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: Italian Fiscal journal in SSRS format
@@ -849,7 +849,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:eu-sales-list-for-germany-in-txt-format@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: EU Sales list for Germany in TXT format
@@ -863,7 +863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:dialog-with-data@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Customer Insights - Data: Dialog with data
@@ -879,7 +879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:create-segments-with-copilot@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Customer Insights - Data: Create segments with Copilot
@@ -895,7 +895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:copilot-help-pane@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Customer Insights - Data: Copilot help pane
@@ -911,7 +911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-data:copilot-consent-settings@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Customer Insights - Data: Copilot consent settings
@@ -926,7 +926,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:retirement-of-copilot-in-the-designer-for-cloud-flows-a
  nd-agent-flows@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Retirement of Copilot in the designer for cloud fl
@@ -945,7 +945,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:retirement-of-describe-it-to-design-it-in-power-automat
  e@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Retirement of Describe it to design it in Power Au
@@ -962,7 +962,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-ai-generated-descriptions-for-model-driv
  en-apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of AI-generated descriptions for model
@@ -979,7 +979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-ai-generated-descriptions-for-canvas-app
  s@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of AI-generated descriptions for canva
@@ -995,7 +995,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-copresence-in-power-apps-plans@retiremen
  t-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of copresence in Power Apps plans
@@ -1010,7 +1010,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-record-level-copresence-in-model-driven-
  apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Power Platform: Deprecation of record-level copresence in model-dr
@@ -1025,7 +1025,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:supply-chain:asset-management-mobile-app@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Supply Chain Management: Asset Management mobile app
@@ -1042,7 +1042,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fno-platform:export-to-azure-data-lake-deprecated-november-30-2026@ret
  irement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Finance & Operations platform: Export to Azure Data Lake deprecate
@@ -1059,7 +1059,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-data-export-preview@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Power Platform: Deprecation of data export (preview)
@@ -1076,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-service:omnichannel-agent-and-supervisor-dashboard-experience
  s-to-be-deprecated-on-december-1-2025@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Customer Service: Omnichannel agent and supervisor dashboard exper
@@ -1095,7 +1095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:item-substitution-suggestions-with-copilot@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Business Central - Base App: Item substitution suggestions with Co
@@ -1114,7 +1114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-formula-generation-and-power-apps-ideas-
  in-canvas-apps@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Power Platform: Deprecation of formula generation and Power Apps I
@@ -1132,7 +1132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-proactive-control-rename-in-canvas-apps@
  retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Power Platform: Deprecation of proactive control rename in canvas 
@@ -1148,7 +1148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:field-service:dynamics-365-guides-and-remote-assist-applications---dec
  ember-19-2025@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Field Service: Dynamics 365 Guides and Remote Assist applications 
@@ -1166,7 +1166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-side-chat-and-app-skills---no
  vember-23-2026@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Field Service: Dynamics 365 Field Service side chat and App Skills
@@ -1184,7 +1184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:audit-file-nl-electronic-reporting-format-for-netherlands@reti
  rement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Finance: Audit file (NL) Electronic Reporting format for Netherlan
@@ -1200,9 +1200,26 @@ URL:https://learn.microsoft.com/en-us/dynamics365/finance/get-started/remo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:customer-service:microsoft-teams-meeting-integration-is-deprecated@ret
+ irement-radar
+DTSTAMP:20261229T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Customer Service: Microsoft Teams meeting integration is deprecate
+ d
+DESCRIPTION:Removal. Microsoft Teams meeting integration in Dynamics 365 C
+ ustomer Service is deprecated. Support ends on January 8\, 2027\, after w
+ hich the feature will be removed.\nhttps://learn.microsoft.com/en-us/dyna
+ mics365/customer-service/deprecations-customer-service#microsoft-teams-me
+ eting-integration-is-deprecated
+URL:https://learn.microsoft.com/en-us/dynamics365/customer-service/depreca
+ tions-customer-service#microsoft-teams-meeting-integration-is-deprecated
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:power-platform:deprecation-of-cross-environment-comment-import-and-exp
  ort@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Power Platform: Deprecation of cross-environment comment import an
@@ -1219,7 +1236,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-unmanaged-developer-environments-and-the
  -power-apps-developer-plan@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Power Platform: Deprecation of unmanaged developer environments an
@@ -1239,7 +1256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-integration-with-finance-and-
  operations-applications----december-1-2025@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Field Service: Dynamics 365 Field Service integration with finance
@@ -1258,7 +1275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:supply-chain:data-integrator-templates-for-dynamics-365-field-service@
  retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Supply Chain Management: Data Integrator templates for Dynamics 36
@@ -1276,7 +1293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fno-platform:the-data-integrator-templates-for-dynamics-365-field-serv
  ice-will-no-longer-be-available-after-february-28-2027@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Finance & Operations platform: The Data Integrator templates for D
@@ -1296,7 +1313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:amc-fundamentals-app-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Business Central - Base App: AMC Fundamentals app (removal)
@@ -1313,7 +1330,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:peppol-bis-20-and-peppol-bis-21-are-replaced-by-peppol-bis-30@r
  etirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Business Central - Base App: Peppol BIS 2.0 and Peppol BIS 2.1 are
@@ -1331,7 +1348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-app:finance-reports-api-beta-removal@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Business Central - Base App: Finance reports API (beta) (removal)
@@ -1348,7 +1365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc-platform:odata-on-baseapp-pages@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Business Central - Platform: Remove ability to expose a Microsoft 
@@ -1365,7 +1382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc-platform:remove-ability-to-upload-and-install-ptes-from-extension-m
  anagement-page-replacement@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Business Central - Platform: Remove ability to upload and install 
@@ -1385,7 +1402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fno-platform:the-regression-suite-automation-tool-rsat-is-marked-for-d
  eprecation-and-wont-be-supported-after-may-15-2027@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Finance & Operations platform: The Regression Suite Automation Too
@@ -1405,7 +1422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:finance-insights-customer-payment-predictions-and-ai-enhanced-
  cash-flow-forecasting@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Finance: Finance insights: Customer payment predictions and AI-enh
@@ -1423,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:supply-chain:global-inventory-accounting@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Supply Chain Management: Global Inventory Accounting
@@ -1439,7 +1456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-microsoft-dataverse-for-teams-environmen
  ts@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271031
 SUMMARY:Power Platform: Deprecation of Microsoft Dataverse for Teams envir
@@ -1458,7 +1475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:esterometro-formats-in-italy-customers-invoices-it-vendor-invo
  ices-it@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Finance: Esterometro formats in Italy: Customers invoices (IT)\, V
@@ -1475,7 +1492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:whatsapp-channel-through-azure-communication-services-i
  s-deprecated@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20280930
 DTEND;VALUE=DATE:20281001
 SUMMARY:Contact Center: WhatsApp channel through Azure Communication Servi
@@ -1495,7 +1512,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:sms-channel-through-azure-communication-services-is-dep
  recated@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20280930
 DTEND;VALUE=DATE:20281001
 SUMMARY:Contact Center: SMS channel through Azure Communication Services i

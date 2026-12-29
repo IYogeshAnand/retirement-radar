@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-reports-and-features---septem
  ber-3-2024@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20241101
 DTEND;VALUE=DATE:20241102
 SUMMARY:Field Service: Dynamics 365 Field Service reports and features - S

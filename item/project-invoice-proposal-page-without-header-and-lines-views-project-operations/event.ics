@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:project-operations:project-invoice-proposal-page-without-header-and-li
  nes-views@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20230301
 DTEND;VALUE=DATE:20230302
 SUMMARY:Project Operations: Project invoice proposal page without Header a

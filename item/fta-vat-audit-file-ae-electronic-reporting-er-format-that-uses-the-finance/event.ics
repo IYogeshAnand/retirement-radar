@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:finance:fta-vat-audit-file-ae-electronic-reporting-er-format-that-uses
  -the-standard-audit-file-model-mapping-and-faf-declaration-menu-item@reti
  rement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 SUMMARY:Finance: "FTA VAT Audit File (AE)" Electronic reporting (ER) forma

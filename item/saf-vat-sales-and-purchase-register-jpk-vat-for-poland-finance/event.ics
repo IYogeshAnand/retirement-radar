@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
  ent-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland

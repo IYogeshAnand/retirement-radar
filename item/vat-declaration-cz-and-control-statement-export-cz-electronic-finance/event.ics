@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:vat-declaration-cz-and-control-statement-export-cz-electronic-
  reporting-formats-for-czech-republic@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20220122
 DTEND;VALUE=DATE:20220123
 SUMMARY:Finance: "VAT declaration (CZ)" and "Control statement export (CZ)

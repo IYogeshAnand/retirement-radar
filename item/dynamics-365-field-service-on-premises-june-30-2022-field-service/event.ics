@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-on-premises---june-30-2022@re
  tirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20220630
 DTEND;VALUE=DATE:20220701
 SUMMARY:Field Service: Dynamics 365 Field Service (on-premises) - June 30\

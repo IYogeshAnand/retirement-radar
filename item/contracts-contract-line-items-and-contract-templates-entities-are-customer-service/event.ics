@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:contracts-contract-line-items-and-contract-templates-
  entities-are-deprecated@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20201201
 DTEND;VALUE=DATE:20201202
 SUMMARY:Customer Service: Contracts\, Contract Line Items\, and Contract T

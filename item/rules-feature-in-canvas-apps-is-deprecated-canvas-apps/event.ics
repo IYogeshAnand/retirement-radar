@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:canvas-apps:rules-feature-in-canvas-apps-is-deprecated@retirement-rada
  r
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20191014
 DTEND;VALUE=DATE:20191015
 SUMMARY:Canvas apps: Rules feature in canvas apps is deprecated

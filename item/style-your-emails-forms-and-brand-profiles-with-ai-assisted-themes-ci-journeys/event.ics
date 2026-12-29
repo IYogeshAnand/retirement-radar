@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ci-journeys:style-your-emails-forms-and-brand-profiles-with-ai-assiste
  d-themes@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 SUMMARY:Customer Insights - Journeys: Style your emails\, forms\, and bran

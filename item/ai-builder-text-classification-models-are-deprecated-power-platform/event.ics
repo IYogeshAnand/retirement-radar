@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:ai-builder-text-classification-models-are-deprecated@re
  tirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20200515
 DTEND;VALUE=DATE:20200516
 SUMMARY:Power Platform: AI Builder text classification models are deprecat

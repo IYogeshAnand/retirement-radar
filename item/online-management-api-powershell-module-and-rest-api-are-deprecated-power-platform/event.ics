@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:online-management-api-powershell-module-and-rest-api-ar
  e-deprecated@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20201001
 DTEND;VALUE=DATE:20201002
 SUMMARY:Power Platform: Online management API PowerShell module and REST A

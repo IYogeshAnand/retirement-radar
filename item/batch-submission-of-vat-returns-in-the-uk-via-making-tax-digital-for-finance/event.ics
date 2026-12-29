@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:batch-submission-of-vat-returns-in-the-uk-via-making-tax-digit
  al-for-vat-in-cloud-deployments@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
 SUMMARY:Finance: Batch submission of VAT returns in the UK via Making Tax 

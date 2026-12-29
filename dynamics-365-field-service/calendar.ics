@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:field-service:dynamics-365-guides-and-remote-assist-applications---dec
  ember-19-2025@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Field Service: Dynamics 365 Guides and Remote Assist applications 
@@ -27,7 +27,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-side-chat-and-app-skills---no
  vember-23-2026@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Field Service: Dynamics 365 Field Service side chat and App Skills
@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-integration-with-finance-and-
  operations-applications----december-1-2025@retirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Field Service: Dynamics 365 Field Service integration with finance

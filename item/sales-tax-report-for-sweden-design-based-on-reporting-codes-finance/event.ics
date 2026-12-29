@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:sales-tax-report-for-sweden-design-based-on-reporting-codes@re
  tirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20221201
 DTEND;VALUE=DATE:20221202
 SUMMARY:Finance: Sales tax report for Sweden (design based on reporting co

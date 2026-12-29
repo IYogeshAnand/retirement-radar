@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:commerce:internet-explorer-11-support-for-dynamics-365-is-deprecated@r
  etirement-radar
-DTSTAMP:20261218T060000Z
+DTSTAMP:20261229T060000Z
 DTSTART;VALUE=DATE:20210801
 DTEND;VALUE=DATE:20210802
 SUMMARY:Commerce: Internet Explorer 11 support for Dynamics 365 is depreca
