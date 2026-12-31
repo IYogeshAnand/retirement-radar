@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:microsoft-teams-meeting-integration-is-deprecated@ret
  irement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Customer Service: Microsoft Teams meeting integration is deprecate

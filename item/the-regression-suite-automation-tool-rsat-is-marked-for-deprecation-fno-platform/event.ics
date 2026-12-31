@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:the-regression-suite-automation-tool-rsat-is-marked-for-d
  eprecation-and-wont-be-supported-after-may-15-2027@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Finance & Operations platform: The Regression Suite Automation Too

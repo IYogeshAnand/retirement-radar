@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:supply-chain:integration-with-outlook-for-contacts-appointments-and-ta
  sks@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 SUMMARY:Supply Chain Management: Integration with Outlook for contacts\, a

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:bc-platform:expose-a-microsoft-page-as-a-soap-endpoint-removal@retirem
  ent-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Business Central - Platform: Expose a Microsoft page as a SOAP end

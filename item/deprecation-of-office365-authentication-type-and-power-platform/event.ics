@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:deprecation-of-office365-authentication-type-and-organi
  zationserviceproxy-class-for-connecting-to-dataverse@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220401
 DTEND;VALUE=DATE:20220402
 SUMMARY:Power Platform: Deprecation of Office365 authentication type and O

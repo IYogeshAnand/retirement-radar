@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:sales:emails-that-need-follow-ups-in-copilot-in-dynamics-365-sales@ret
  irement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20250901
 DTEND;VALUE=DATE:20250902
 SUMMARY:Sales: Emails that need follow-ups in Copilot in Dynamics 365 Sale

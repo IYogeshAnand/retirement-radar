@@ -8,14 +8,14 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:sales:sales-close-agent@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Sales: Sales Close Agent
-DESCRIPTION:Removal. Effective September 30\, 2026\, you can't create new 
- instances of Sales Close Agent. To continue using agent capabilities\, cr
- eate an instance of Sales Development agent instead.\nhttps://learn.micro
- soft.com/en-us/dynamics365/sales/deprecations-sales#sales-close-agent
+DESCRIPTION:Deprecation. Effective October 30\, 2026\, Sales Close Agent i
+ s deprecated. To continue using agent capabilities after this date\, crea
+ te an instance of Sales Development agent.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/sales/deprecations-sales#sales-close-agent
 URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
  #sales-close-agent
 TRANSP:TRANSPARENT

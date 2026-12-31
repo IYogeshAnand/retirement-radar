@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:isv-licenses-generated-using-sha1-algorithm-signature-ver
  sion-1@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20240201
 DTEND;VALUE=DATE:20240202
 SUMMARY:Finance & Operations platform: ISV Licenses generated using SHA1 a

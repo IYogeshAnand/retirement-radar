@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:multitenant-apps-without-a-service-principal-in-the-micro
  soft-entra-id-tenant@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20240401
 DTEND;VALUE=DATE:20240402
 SUMMARY:Finance & Operations platform: Multitenant apps without a service 

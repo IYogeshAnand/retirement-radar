@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:the-data-integrator-templates-for-dynamics-365-field-serv
  ice-will-no-longer-be-available-after-february-28-2027@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Finance & Operations platform: The Data Integrator templates for D

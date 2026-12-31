@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:visual-studio-add-in-to-apply-metadata-hotfixes@retiremen
  t-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20180701
 DTEND;VALUE=DATE:20180702
 SUMMARY:Finance & Operations platform: Visual Studio add-in to apply metad

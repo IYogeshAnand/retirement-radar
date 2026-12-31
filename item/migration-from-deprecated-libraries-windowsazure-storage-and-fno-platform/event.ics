@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:migration-from-deprecated-libraries--windowsazurestorage-
  and-microsoftazurestorage-to-azurestorageblobs@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20251201
 DTEND;VALUE=DATE:20251202
 SUMMARY:Finance & Operations platform: Migration from deprecated libraries

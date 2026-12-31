@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:gateways-for-desktop-flows-are-deprecated@retirement-ra
  dar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20230930
 DTEND;VALUE=DATE:20231001
 SUMMARY:Power Platform: Gateways for desktop flows are deprecated

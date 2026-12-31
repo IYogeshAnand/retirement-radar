@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-pages:content-delivery-network-for-us-government@retirement-rada
  r
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220101
 DTEND;VALUE=DATE:20220102
 SUMMARY:Power Pages: Content Delivery Network for US Government

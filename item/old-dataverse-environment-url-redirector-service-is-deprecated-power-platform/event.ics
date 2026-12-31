@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:old-dataverse-environment-url-redirector-service-is-dep
  recated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20200331
 DTEND;VALUE=DATE:20200401
 SUMMARY:Power Platform: Old Dataverse environment URL redirector service i

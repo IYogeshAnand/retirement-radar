@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:sales:add-chat-message-to-dynamics-365-record-in-microsoft-teams@retir
  ement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Sales: Add chat message to Dynamics 365 record in Microsoft Teams
@@ -27,7 +27,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sales:link-dynamics-365-records-to-microsoft-teams-channels@retirement
  -radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Sales: Link Dynamics 365 records to Microsoft Teams channels
@@ -42,25 +42,8 @@ URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sales:chat-based-ai-setup-assistant-for-sales-close-agent@retirement-r
- adar
-DTSTAMP:20261229T060000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-SUMMARY:Sales: Chat-based AI setup assistant for Sales Close Agent
-DESCRIPTION:Month only (shown on the 1st). Removal. The setup assistant\, 
- an AI-assisted chat-based setup feature available in preview for Sales Cl
- ose Agent\, will not be available after June 2026. After which\, the feat
- ure will be removed from all environments and no longer appears in the pr
- oduct.\nhttps://learn.microsoft.com/en-us/dynamics365/sales/deprecations-
- sales#chat-based-ai-setup-assistant-for-sales-close-agent
-URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
- #chat-based-ai-setup-assistant-for-sales-close-agent
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:sales:sales-hub-dialer@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Sales: Sales Hub Dialer
@@ -76,7 +59,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sales:sharepoint-mcp-tools@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Sales: SharePoint MCP tools
@@ -93,14 +76,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sales:sales-close-agent@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Sales: Sales Close Agent
-DESCRIPTION:Removal. Effective September 30\, 2026\, you can't create new 
- instances of Sales Close Agent. To continue using agent capabilities\, cr
- eate an instance of Sales Development agent instead.\nhttps://learn.micro
- soft.com/en-us/dynamics365/sales/deprecations-sales#sales-close-agent
+DESCRIPTION:Deprecation. Effective October 30\, 2026\, Sales Close Agent i
+ s deprecated. To continue using agent capabilities after this date\, crea
+ te an instance of Sales Development agent.\nhttps://learn.microsoft.com/e
+ n-us/dynamics365/sales/deprecations-sales#sales-close-agent
 URL:https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales
  #sales-close-agent
 TRANSP:TRANSPARENT

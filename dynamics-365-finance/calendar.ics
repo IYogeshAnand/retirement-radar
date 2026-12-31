@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:finance:saf-vat-sales-and-purchase-register-jpk_vat-for-poland@retirem
  ent-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Finance: SAF VAT sales and purchase register (JPK_VAT) for Poland
@@ -25,7 +25,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:sales-tax-report-for-norway-design-based-on-reporting-codes@re
  tirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Finance: Sales tax report for Norway (design based on reporting co
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 UID:finance:sales-tax-report-for-belgium-purchase-sales-tax-transactions-s
  ales-tax-transactions-re-sales-additional-sales-tax-report-boxes-design-b
  ased-on-reporting-codes-and-belgium-report-layout@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:Finance: Sales tax report for Belgium\, Purchase sales tax transac
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:invoice-list-2016-hungary@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: Invoice list 2016 (Hungary)
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:sie-export-format-se-er-format-sie-export-model-for-sweden@ret
  irement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: SIE export format (SE) ER format\, SIE export model for S
@@ -96,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:italian-fiscal-journal-in-ssrs-format@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: Italian Fiscal journal in SSRS format
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finance:eu-sales-list-for-germany-in-txt-format@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Finance: EU Sales list for Germany in TXT format
@@ -125,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:audit-file-nl-electronic-reporting-format-for-netherlands@reti
  rement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Finance: Audit file (NL) Electronic Reporting format for Netherlan
@@ -143,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:finance-insights-customer-payment-predictions-and-ai-enhanced-
  cash-flow-forecasting@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Finance: Finance insights: Customer payment predictions and AI-enh
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:finance:esterometro-formats-in-italy-customers-invoices-it-vendor-invo
  ices-it@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Finance: Esterometro formats in Italy: Customers invoices (IT)\, V

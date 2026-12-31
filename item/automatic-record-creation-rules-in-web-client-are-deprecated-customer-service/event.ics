@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:automatic-record-creation-rules-in-web-client-are-dep
  recated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20201001
 DTEND;VALUE=DATE:20201002
 SUMMARY:Customer Service: Automatic record creation rules in web client ar

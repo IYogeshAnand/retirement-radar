@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:power-apps-for-windows-8-will-be-deprecated-and-replace
  d-with-a-new-app@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220901
 DTEND;VALUE=DATE:20220902
 SUMMARY:Power Platform: Power Apps for Windows 8 will be deprecated and re

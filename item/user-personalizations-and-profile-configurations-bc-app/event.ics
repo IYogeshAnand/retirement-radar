@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:bc-app:user-personalizations-and-profile-configurations@retirement-rad
  ar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20191001
 DTEND;VALUE=DATE:20191002
 SUMMARY:Business Central - Base App: User Personalizations and Profile Con

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:provisioning-of-omnichannel-for-customer-service-in-p
  ower-platform-admin-center-is-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20241001
 DTEND;VALUE=DATE:20241002
 SUMMARY:Customer Service: Provisioning of Omnichannel for Customer Service

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:auto-summarization-of-ongoing-conversations-is-deprec
  ated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20250416
 DTEND;VALUE=DATE:20250417
 SUMMARY:Customer Service: Auto-summarization of ongoing conversations is d

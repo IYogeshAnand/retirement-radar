@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:bc-platform:client-secret-authentication-in-integrations-between-micro
  soft-hosted-business-central-online-and-microsoft-dataverse@retirement-ra
  dar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220301
 DTEND;VALUE=DATE:20220302
 SUMMARY:Business Central - Platform: Client secret authentication in integ

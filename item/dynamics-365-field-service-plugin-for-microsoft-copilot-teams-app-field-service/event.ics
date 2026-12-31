@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:field-service:dynamics-365-field-service-plugin-for-microsoft-copilot-
  teams-app---january-15-2025@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20250115
 DTEND;VALUE=DATE:20250116
 SUMMARY:Field Service: Dynamics 365 Field Service Plugin for Microsoft Cop

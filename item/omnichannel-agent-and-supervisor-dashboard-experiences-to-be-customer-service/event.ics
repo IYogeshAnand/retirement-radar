@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:omnichannel-agent-and-supervisor-dashboard-experience
  s-to-be-deprecated-on-december-1-2025@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Customer Service: Omnichannel agent and supervisor dashboard exper

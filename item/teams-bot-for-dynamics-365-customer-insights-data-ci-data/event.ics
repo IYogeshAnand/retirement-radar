@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ci-data:teams-bot-for-dynamics-365-customer-insights---data@retirement
  -radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20231031
 DTEND;VALUE=DATE:20231101
 SUMMARY:Customer Insights - Data: Teams bot for Dynamics 365 Customer Insi

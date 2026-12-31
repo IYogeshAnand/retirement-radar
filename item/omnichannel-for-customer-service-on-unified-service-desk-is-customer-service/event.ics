@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:omnichannel-for-customer-service-on-unified-service-d
  esk-is-deprecated-and-will-be-removed-in-october-2025@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20251001
 DTEND;VALUE=DATE:20251002
 SUMMARY:Customer Service: Omnichannel for Customer Service on Unified Serv

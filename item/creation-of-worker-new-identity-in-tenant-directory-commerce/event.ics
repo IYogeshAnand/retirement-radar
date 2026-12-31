@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:commerce:creation-of-worker-new-identity-in-tenant-directory@retiremen
  t-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20250701
 DTEND;VALUE=DATE:20250702
 SUMMARY:Commerce: Creation of worker new identity in tenant directory

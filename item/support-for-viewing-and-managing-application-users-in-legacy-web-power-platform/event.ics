@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:support-for-viewing-and-managing-application-users-in-l
  egacy-web-client-is-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220201
 DTEND;VALUE=DATE:20220202
 SUMMARY:Power Platform: Support for viewing and managing application users

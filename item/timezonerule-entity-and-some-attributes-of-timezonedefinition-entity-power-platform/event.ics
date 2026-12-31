@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:timezonerule-entity-and-some-attributes-of-timezonedefi
  nition-entity-are-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20200924
 DTEND;VALUE=DATE:20200925
 SUMMARY:Power Platform: TimeZoneRule entity and some attributes of TimeZon

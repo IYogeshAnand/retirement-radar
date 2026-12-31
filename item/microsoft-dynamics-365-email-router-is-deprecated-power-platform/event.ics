@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:microsoft-dynamics-365-email-router-is-deprecated@retir
  ement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20210412
 DTEND;VALUE=DATE:20210413
 SUMMARY:Power Platform: Microsoft Dynamics 365 Email Router is deprecated

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:document-suggestions-for-all-entities-except-case-are-d
  eprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20201020
 DTEND;VALUE=DATE:20201021
 SUMMARY:Power Platform: Document suggestions for all entities except case 

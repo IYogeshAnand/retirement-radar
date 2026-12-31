@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:contact-center:apple-messages-for-business-is-deprecated@retirement-ra
  dar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Contact Center: Apple Messages for Business is deprecated
@@ -25,7 +25,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:forecasting-in-contact-center-to-be-deprecated@retireme
  nt-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Contact Center: Forecasting in Contact Center to be deprecated
@@ -43,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:whatsapp-channel-through-azure-communication-services-i
  s-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20280930
 DTEND;VALUE=DATE:20281001
 SUMMARY:Contact Center: WhatsApp channel through Azure Communication Servi
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:contact-center:sms-channel-through-azure-communication-services-is-dep
  recated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20280930
 DTEND;VALUE=DATE:20281001
 SUMMARY:Contact Center: SMS channel through Azure Communication Services i

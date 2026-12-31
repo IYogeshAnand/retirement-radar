@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:field-service:field-service-mobile-xamarin-and-related-solutions---jun
  e-30-2022@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220630
 DTEND;VALUE=DATE:20220701
 SUMMARY:Field Service: Field Service Mobile (Xamarin) and related solution

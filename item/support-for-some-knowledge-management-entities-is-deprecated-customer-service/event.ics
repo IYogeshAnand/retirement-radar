@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:support-for-some-knowledge-management-entities-is-dep
  recated-@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20211001
 DTEND;VALUE=DATE:20211002
 SUMMARY:Customer Service: Support for some knowledge management entities i

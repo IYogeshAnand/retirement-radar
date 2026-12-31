@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:microsoft-power-bi-template-reports-for-customer-serv
  ice-analytics-and-omnichannel-insights-are-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20240228
 DTEND;VALUE=DATE:20240229
 SUMMARY:Customer Service: Microsoft Power BI template reports for Customer

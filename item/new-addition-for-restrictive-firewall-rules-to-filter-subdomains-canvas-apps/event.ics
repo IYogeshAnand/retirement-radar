@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:canvas-apps:new-addition-for-restrictive-firewall-rules-to-filter-subd
  omains@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220214
 DTEND;VALUE=DATE:20220215
 SUMMARY:Canvas apps: New addition for restrictive firewall rules to filter

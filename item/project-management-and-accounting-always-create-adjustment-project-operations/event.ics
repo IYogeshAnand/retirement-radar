@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:project-operations:project-management-and-accounting-always-create-adj
  ustment-transaction-parameter@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20220301
 DTEND;VALUE=DATE:20220302
 SUMMARY:Project Operations: Project management and accounting "Always crea

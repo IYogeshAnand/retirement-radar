@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:power-platform:form-processing-and-object-detection-preview-models-in-
  ai-builder-are-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20200608
 DTEND;VALUE=DATE:20200609
 SUMMARY:Power Platform: Form processing and object detection preview model

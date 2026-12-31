@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:customer-service:internet-explorer-11-support-for-dynamics-365-and-mic
  rosoft-power-platform-is-deprecated@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20221031
 DTEND;VALUE=DATE:20221101
 SUMMARY:Customer Service: Internet Explorer 11 support for Dynamics 365 an

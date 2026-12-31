@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:supply-chain:service-based-authentication-methods-for-the-warehouse-ma
  nagement-mobile-app@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20240715
 DTEND;VALUE=DATE:20240716
 SUMMARY:Supply Chain Management: Service-based authentication methods for 

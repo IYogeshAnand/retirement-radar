@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fno-platform:internet-explorer-11-support-for-dynamics-365-is-deprecat
  ed@retirement-radar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART;VALUE=DATE:20210801
 DTEND;VALUE=DATE:20210802
 SUMMARY:Finance & Operations platform: Internet Explorer 11 support for Dy
